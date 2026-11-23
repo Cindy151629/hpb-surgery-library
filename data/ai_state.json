@@ -1,7 +1,27 @@
 {
-  "last_attempt": "2026-11-16T08:20:12.527781+00:00",
+  "last_attempt": "2026-11-23T10:02:42.352500+00:00",
   "status": "partial",
   "errors": [
+    {
+      "source": "Europe PMC:肝脏外科",
+      "reason": "请求、解析或分页未完成；成功进度保留",
+      "query": "TITLE_ABS:(hepatectomy OR \"liver resection\" OR \"liver surgery\") AND TITLE_ABS:(video OR videos OR laparoscopic OR robotic) AND TITLE_ABS:(segmentation OR tracking OR \"phase recognition\" OR \"workflow recognition\" OR \"action triplet\" OR \"video question answering\") AND TITLE_ABS:(\"deep learning\" OR \"foundation model\" OR \"segment anything\" OR \"vision language\" OR \"large language model\" OR transformer OR \"artificial intelligence\") AND UPDATE_DATE:[2026-10-26 TO 2026-11-23]"
+    },
+    {
+      "source": "Europe PMC:胆囊与胆道外科",
+      "reason": "请求、解析或分页未完成；成功进度保留",
+      "query": "TITLE_ABS:(cholecystectomy OR gallbladder OR biliary) AND TITLE_ABS:(video OR videos OR laparoscopic OR robotic) AND TITLE_ABS:(segmentation OR tracking OR \"phase recognition\" OR \"workflow recognition\" OR \"action triplet\" OR \"video question answering\") AND TITLE_ABS:(\"deep learning\" OR \"foundation model\" OR \"segment anything\" OR \"vision language\" OR \"large language model\" OR transformer OR \"artificial intelligence\") AND UPDATE_DATE:[2026-10-26 TO 2026-11-23]"
+    },
+    {
+      "source": "Europe PMC:胰腺外科",
+      "reason": "请求、解析或分页未完成；成功进度保留",
+      "query": "TITLE_ABS:(pancreatectomy OR pancreaticoduodenectomy OR pancreatoduodenectomy OR pancreaticojejunostomy OR \"pancreatic surgery\") AND TITLE_ABS:(video OR videos OR laparoscopic OR robotic) AND TITLE_ABS:(segmentation OR tracking OR \"phase recognition\" OR \"workflow recognition\" OR \"action triplet\" OR \"video question answering\") AND TITLE_ABS:(\"deep learning\" OR \"foundation model\" OR \"segment anything\" OR \"vision language\" OR \"large language model\" OR transformer OR \"artificial intelligence\") AND UPDATE_DATE:[2026-10-26 TO 2026-11-23]"
+    },
+    {
+      "source": "Europe PMC:可迁移方法",
+      "reason": "请求、解析或分页未完成；成功进度保留",
+      "query": "TITLE_ABS:(surgical OR surgery OR laparoscopic) AND TITLE_ABS:(video OR videos OR laparoscopic OR robotic) AND TITLE_ABS:(segmentation OR tracking OR \"phase recognition\" OR \"workflow recognition\" OR \"action triplet\" OR \"video question answering\") AND TITLE_ABS:(\"deep learning\" OR \"foundation model\" OR \"segment anything\" OR \"vision language\" OR \"large language model\" OR transformer OR \"artificial intelligence\") AND UPDATE_DATE:[2026-10-26 TO 2026-11-23]"
+    },
     {
       "source": "https://huggingface.co/datasets/GAASH-Lab/GroundedSurg",
       "reason": "访问受限/请求失败"
@@ -10,126 +30,142 @@
   "source_progress": {
     "Europe PMC:肝脏外科": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
       "last_success": "2026-11-16T08:20:19.020787+00:00",
       "completed_window": {
         "start": "2026-10-19",
         "end": "2026-11-16"
       },
-      "covered_through": "2026-11-16"
+      "covered_through": "2026-11-16",
+      "pending": {
+        "start": "2026-10-26",
+        "end": "2026-11-23"
+      }
     },
     "Europe PMC:胆囊与胆道外科": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
       "last_success": "2026-11-16T08:20:24.377736+00:00",
       "completed_window": {
         "start": "2026-10-19",
         "end": "2026-11-16"
       },
-      "covered_through": "2026-11-16"
+      "covered_through": "2026-11-16",
+      "pending": {
+        "start": "2026-10-26",
+        "end": "2026-11-23"
+      }
     },
     "Europe PMC:胰腺外科": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
       "last_success": "2026-11-16T08:20:31.873259+00:00",
       "completed_window": {
         "start": "2026-10-19",
         "end": "2026-11-16"
       },
-      "covered_through": "2026-11-16"
+      "covered_through": "2026-11-16",
+      "pending": {
+        "start": "2026-10-26",
+        "end": "2026-11-23"
+      }
     },
     "Europe PMC:可迁移方法": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
       "last_success": "2026-11-16T08:20:42.671583+00:00",
       "covered_through": "2026-11-16",
       "completed_window": {
         "start": "2026-10-19",
         "end": "2026-11-16"
+      },
+      "pending": {
+        "start": "2026-10-26",
+        "end": "2026-11-23"
       }
     },
     "PubMed:肝脏外科": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
-      "last_success": "2026-11-16T08:20:44.291927+00:00",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
+      "last_success": "2026-11-23T10:04:53.359157+00:00",
       "completed_window": {
-        "start": "2026-10-19",
-        "end": "2026-11-16"
+        "start": "2026-10-26",
+        "end": "2026-11-23"
       },
-      "covered_through": "2026-11-16"
+      "covered_through": "2026-11-23"
     },
     "PubMed:胆囊与胆道外科": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
-      "last_success": "2026-11-16T08:20:46.014297+00:00",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
+      "last_success": "2026-11-23T10:04:54.626034+00:00",
       "completed_window": {
-        "start": "2026-10-19",
-        "end": "2026-11-16"
+        "start": "2026-10-26",
+        "end": "2026-11-23"
       },
-      "covered_through": "2026-11-16"
+      "covered_through": "2026-11-23"
     },
     "PubMed:胰腺外科": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
-      "last_success": "2026-11-16T08:20:47.342079+00:00",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
+      "last_success": "2026-11-23T10:04:55.914567+00:00",
       "completed_window": {
-        "start": "2026-10-19",
-        "end": "2026-11-16"
+        "start": "2026-10-26",
+        "end": "2026-11-23"
       },
-      "covered_through": "2026-11-16"
+      "covered_through": "2026-11-23"
     },
     "PubMed:可迁移方法": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
-      "last_success": "2026-11-16T08:20:53.197039+00:00",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
+      "last_success": "2026-11-23T10:05:00.230307+00:00",
       "completed_window": {
-        "start": "2026-10-19",
-        "end": "2026-11-16"
+        "start": "2026-10-26",
+        "end": "2026-11-23"
       },
-      "covered_through": "2026-11-16"
+      "covered_through": "2026-11-23"
     },
     "arXiv:肝脏外科": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
-      "last_success": "2026-11-16T08:20:56.940481+00:00",
-      "covered_through": "2026-11-16",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
+      "last_success": "2026-11-23T10:05:03.993600+00:00",
+      "covered_through": "2026-11-23",
       "completed_window": {
-        "start": "2026-10-19",
-        "end": "2026-11-16"
+        "start": "2026-10-26",
+        "end": "2026-11-23"
       }
     },
     "arXiv:胆囊与胆道外科": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
-      "last_success": "2026-11-16T08:21:01.124153+00:00",
-      "covered_through": "2026-11-16",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
+      "last_success": "2026-11-23T10:05:08.092957+00:00",
+      "covered_through": "2026-11-23",
       "completed_window": {
-        "start": "2026-10-19",
-        "end": "2026-11-16"
+        "start": "2026-10-26",
+        "end": "2026-11-23"
       }
     },
     "arXiv:胰腺外科": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
-      "last_success": "2026-11-16T08:21:04.819915+00:00",
-      "covered_through": "2026-11-16",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
+      "last_success": "2026-11-23T10:05:12.178830+00:00",
+      "covered_through": "2026-11-23",
       "completed_window": {
-        "start": "2026-10-19",
-        "end": "2026-11-16"
+        "start": "2026-10-26",
+        "end": "2026-11-23"
       }
     },
     "arXiv:可迁移方法": {
       "version": "hpb-ai-query-3",
-      "last_attempt": "2026-11-16T08:20:12.527781+00:00",
-      "last_success": "2026-11-16T08:21:09.309860+00:00",
-      "covered_through": "2026-11-16",
+      "last_attempt": "2026-11-23T10:02:42.352500+00:00",
+      "last_success": "2026-11-23T10:05:17.172856+00:00",
+      "covered_through": "2026-11-23",
       "completed_window": {
-        "start": "2026-10-19",
-        "end": "2026-11-16"
+        "start": "2026-10-26",
+        "end": "2026-11-23"
       }
     },
     "Crossref:10.1007/978-3-032-05114-1_11": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "CholecMamba: A Mamba-Based Multimodal Reasoning Model for Cholecystectomy Surgery"
@@ -237,14 +273,22 @@
             ]
           ]
         },
-        "relation": {},
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.1007/978-3-032-05114-1",
+              "asserted-by": "object"
+            }
+          ]
+        },
         "update-to": null,
         "updated-by": null,
         "type": "book-chapter"
       }
     },
     "Crossref:10.1038/s41598-025-11759-4": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "A fine-tuned foundational model SurgiSAM2 for surgical video anatomy segmentation and detection"
@@ -373,7 +417,7 @@
       }
     },
     "Crossref:10.1007/s11548-025-03408-y": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "SASVi: segment any surgical video"
@@ -456,7 +500,7 @@
       }
     },
     "Crossref:10.1007/978-3-032-05127-1_26": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "HRVVS: A High-Resolution Video Vasculature Segmentation Network via Hierarchical Autoregressive Residual Priors"
@@ -600,14 +644,22 @@
             ]
           ]
         },
-        "relation": {},
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.1007/978-3-032-05127-1",
+              "asserted-by": "object"
+            }
+          ]
+        },
         "update-to": null,
         "updated-by": null,
         "type": "book-chapter"
       }
     },
     "Crossref:10.1007/s11548-025-03381-6": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Automated multimodel segmentation and tracking for AR-guided open liver surgery using scene-aware self-prompting"
@@ -726,7 +778,7 @@
       }
     },
     "Crossref:10.1007/978-3-032-05127-1_42": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "ReSurgSAM2: Referring Segment Anything in Surgical Video via Credible Long-Term Tracking"
@@ -842,14 +894,22 @@
             ]
           ]
         },
-        "relation": {},
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.1007/978-3-032-05127-1",
+              "asserted-by": "object"
+            }
+          ]
+        },
         "update-to": null,
         "updated-by": null,
         "type": "book-chapter"
       }
     },
     "Crossref:10.1007/978-3-032-05127-1_32": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Memory-Augmented SAM2 for Training-Free Surgical Video Segmentation"
@@ -941,14 +1001,22 @@
             ]
           ]
         },
-        "relation": {},
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.1007/978-3-032-05127-1",
+              "asserted-by": "object"
+            }
+          ]
+        },
         "update-to": null,
         "updated-by": null,
         "type": "book-chapter"
       }
     },
     "Crossref:10.1038/s44484-025-00002-2": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Systematic evaluation and guidelines for segment anything model in surgical video analysis"
@@ -1149,7 +1217,7 @@
       }
     },
     "Crossref:10.1016/j.media.2025.103644": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Learning multi-modal representations by watching hundreds of surgical video lectures"
@@ -1290,7 +1358,7 @@
       }
     },
     "Crossref:10.1007/978-3-031-72089-5_29": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "HecVL: Hierarchical Video-Language Pretraining for Zero-Shot Surgical Phase Recognition"
@@ -1383,7 +1451,7 @@
       }
     },
     "Crossref:10.52202/079017-3907": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Procedure-Aware Surgical Video-language Pretraining with Hierarchical Knowledge Augmentation"
@@ -1460,7 +1528,7 @@
       }
     },
     "Crossref:10.1038/s41746-026-02403-0": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Large-scale self-supervised video foundation model for intelligent surgery"
@@ -1739,7 +1807,7 @@
       }
     },
     "Crossref:10.1016/j.media.2026.103940": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Depth-induced prompt learning for laparoscopic liver landmark detection"
@@ -1868,7 +1936,7 @@
       }
     },
     "Crossref:10.1007/s11548-026-03674-4": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Subsampled randomized Fourier GaLore for adapting foundation models in depth-driven liver landmark segmentation"
@@ -1975,7 +2043,7 @@
       }
     },
     "Crossref:10.1038/s41746-026-02989-5": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Real-time anatomy recognition in laparoscopic liver resection using video segmentation AI model"
@@ -2128,7 +2196,7 @@
       }
     },
     "Crossref:10.1007/s00464-024-10725-x": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "The development of a deep learning model for automated segmentation of the robotic pancreaticojejunostomy"
@@ -2303,7 +2371,7 @@
       }
     },
     "Crossref:10.1093/bjs/znaf160": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Automated surgical phase recognition for robotic pancreatoduodenectomy using artificial intelligence"
@@ -2539,7 +2607,7 @@
       }
     },
     "Crossref:10.1007/978-3-032-05127-1_56": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00",
+      "last_success": "2026-11-23T10:02:42.352500+00:00",
       "metadata": {
         "title": [
           "Topology-Constrained Learning for Efficient Laparoscopic Liver Landmark Detection"
@@ -2643,80 +2711,88 @@
             ]
           ]
         },
-        "relation": {},
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.1007/978-3-032-05127-1",
+              "asserted-by": "object"
+            }
+          ]
+        },
         "update-to": null,
         "updated-by": null,
         "type": "book-chapter"
       }
     },
     "arXiv-ID:HPBAI-002": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-003": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-004": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-006": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-008": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-009": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-012": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-013": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-014": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-015": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-016": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-017": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-018": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-019": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-028": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-029": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-032": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-033": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-034": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     },
     "arXiv-ID:HPBAI-038": {
-      "last_success": "2026-11-16T08:20:12.527781+00:00"
+      "last_success": "2026-11-23T10:02:42.352500+00:00"
     }
   },
   "counts": {
-    "added": 12,
+    "added": 10,
     "revised": 38,
-    "pending": 6344,
-    "failed": 1
+    "pending": 6359,
+    "failed": 5
   },
-  "last_run_id": "ai-2026-11-16T082012-527781+0000",
+  "last_run_id": "ai-2026-11-23T100242-352500+0000",
   "arxiv_retry_after": "2026-10-05T13:19:25.871904+00:00",
   "last_successful_search": "2026-11-16T08:20:12.527781+00:00",
   "last_monthly_complete": "2026-11"

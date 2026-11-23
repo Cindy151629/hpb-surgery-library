@@ -1,17 +1,1183 @@
 {
   "domain_id": "hpb-surgery",
   "schema_version": 1,
-  "status": "running",
+  "status": "partial",
   "started_at": "2026-11-23T09:09:47.001401+00:00",
-  "finished_at": null,
+  "finished_at": "2026-11-23T10:07:34.499654+00:00",
   "event": "schedule",
   "run_id": "45144511403",
   "run_url": "https://github.com/Cindy151629/hpb-surgery-library/actions/runs/45144511403",
   "observed_scheduled_run": "2026-11-23T09:09:47.001401+00:00",
-  "steps": {},
-  "rollback": {
-    "status": "not_checked"
+  "steps": {
+    "authorization": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "started": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "start_saved": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "dependencies": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "node": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "recovery": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "update": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "tests": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "pages_config": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "upload": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "deployment": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "verification": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "pin": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "recovery_upload": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "rollback": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "rollback_check": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    }
   },
-  "last_errors": [],
-  "last_counts": {}
+  "rollback": {
+    "available": true,
+    "status": "ready",
+    "commit": "0d936fccc6eff37bc17bae15e73557e19acb4671",
+    "data_version": "hpb-4ce0911ff8f0f2fd"
+  },
+  "last_errors": [
+    {
+      "source": "Europe PMC:liver-anatomy",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:liver-resection",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:liver-growth",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:biliary-difficult",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:biliary-stones",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:biliary-repair",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:biliary-gbc",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:pancreas-anastomosis",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:pancreas-vessel",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:pancreas-cancer",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:extended-liver-transplant",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:extended-intervention",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:extended-trauma",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "L036",
+      "record_id": "L036",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28902669/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L061",
+      "record_id": "L061",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40255933/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L015",
+      "record_id": "L015",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41803352/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L012",
+      "record_id": "L012",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38640453/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L035",
+      "record_id": "L035",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37442562/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L061_full_c2f7fd3cbcd5bd7e",
+      "record_id": "L061",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12008670/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "L013",
+      "record_id": "L013",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40060302/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L015_full_ba83bbdac46daf63",
+      "record_id": "L015",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13161259/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "L055",
+      "record_id": "L055",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37553574/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L012_full_40afb98bf8ed3332",
+      "record_id": "L012",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11107897/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "L003",
+      "record_id": "L003",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40568914/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L008",
+      "record_id": "L008",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37701136/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L033",
+      "record_id": "L033",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32635230/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN005_full_efc77b8c2747e7e8",
+      "record_id": "CN005",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/764232d3-30d8-4c4d-bfcb-e6d291e33b20.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "L034_full_0acfa42c1608d2b3",
+      "record_id": "L034",
+      "scope": "fulltext",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3719914/",
+      "reason": "访问验证或限制页面"
+    },
+    {
+      "source": "L029_full_d9adb5d7a60ed11b",
+      "record_id": "L029",
+      "scope": "fulltext",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7052737/",
+      "reason": "访问验证或限制页面"
+    },
+    {
+      "source": "L027_full_87b84496df528566",
+      "record_id": "L027",
+      "scope": "fulltext",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2277487/",
+      "reason": "访问验证或限制页面"
+    },
+    {
+      "source": "L060",
+      "record_id": "L060",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39158894/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L053",
+      "record_id": "L053",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30334152/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN021",
+      "record_id": "CN021",
+      "scope": "main",
+      "url": "https://www.nhc.gov.cn/yzygj/c100067/202604/3371c9cb2f7f4f55b18c709ff2c53ab8/files/%E5%8E%9F%E5%8F%91%E6%80%A7%E8%82%9D%E7%99%8C%E8%AF%8A%E7%96%97%E6%8C%87%E5%8D%97%EF%BC%882026%E7%89%88%EF%BC%89.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "CN022",
+      "record_id": "CN022",
+      "scope": "main",
+      "url": "https://cmab.yiigle.com/uploads/guide_html/%E8%85%B9%E8%85%94%E9%95%9C%E8%82%9D%E5%88%87%E9%99%A4%E6%9C%AF%E6%B2%BB%E7%96%97%E8%82%9D%E7%BB%86%E8%83%9E%E7%99%8C%E4%B8%AD%E5%9B%BD%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86%282020%E7%89%88%29%20-%20%E4%B8%AD%E5%8D%8E%E6%B6%88%E5%8C%96%E5%A4%96%E7%A7%91%E6%9D%82%E5%BF%97.html",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "L008_full_a020a91258d1104d",
+      "record_id": "L008",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10494765/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "L052_full_d8faef616d46f03e",
+      "record_id": "L052",
+      "scope": "fulltext",
+      "url": "https://www.journal-of-hepatology.eu/article/S0168-8278%2816%2930101-5/fulltext",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L052_full_3318329fbcf3a2d9",
+      "record_id": "L052",
+      "scope": "fulltext",
+      "url": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "L007_full_29efcbbbd3c13147",
+      "record_id": "L007",
+      "scope": "fulltext",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1007/s00534-005-0999-7",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L006",
+      "record_id": "L006",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34866349/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN002_full_22ec49a9dba4f894",
+      "record_id": "CN002",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/zngs/8451.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "L059",
+      "record_id": "L059",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28499749/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L042",
+      "record_id": "L042",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29502872/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L039",
+      "record_id": "L039",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22806245/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "L040",
+      "record_id": "L040",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38884781/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "B055",
+      "record_id": "B055",
+      "scope": "main",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5900735/",
+      "reason": "访问验证或限制页面"
+    },
+    {
+      "source": "B001",
+      "record_id": "B001",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32404658/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "B046",
+      "record_id": "B046",
+      "scope": "main",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397793/",
+      "reason": "访问验证或限制页面"
+    },
+    {
+      "source": "B004",
+      "record_id": "B004",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29095575/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN012_full_bce4e46bd66a4d87",
+      "record_id": "CN012",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/de95bc07-7a69-4940-8e7e-e0d0843880f6.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "L033_full_044ac3c12733fdc4",
+      "record_id": "L033",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7407587/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "CN008_full_39e40f602f878bb3",
+      "record_id": "CN008",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/92c2bb60-221c-4f6d-815f-4b4bdce96896.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "B023_full_771edc2e3c00b804",
+      "record_id": "B023",
+      "scope": "fulltext",
+      "url": "https://viszeralchirurgie-zurich.ch/wp-content/uploads/2026/03/Publication_pCCA-Consensus-Conference.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "CN011_full_1ed8f08e42510d4a",
+      "record_id": "CN011",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/0ae864ce-8044-4147-b1b3-d252783f04e8.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "B042_full_c16ecb75e37c5649",
+      "record_id": "B042",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10512167/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "CN016_full_8f1fa280ec6fe5e6",
+      "record_id": "CN016",
+      "scope": "fulltext",
+      "url": "https://www.sciengine.com/doi/pdf/B04E829A0021469FBB0EBC0A5F5CEE0E",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "CN013_full_b434d76323b87227",
+      "record_id": "CN013",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/zngs/9151.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "B016_full_b984dc9ace24cdcb",
+      "record_id": "B016",
+      "scope": "fulltext",
+      "url": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-Gallstones.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "B060",
+      "record_id": "B060",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41266841/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "B061",
+      "record_id": "B061",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41193912/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "B009_full_c0cb32926798e703",
+      "record_id": "B009",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11339699/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "B008_full_25ffe3ce97b084da",
+      "record_id": "B008",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10698555/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "B037",
+      "record_id": "B037",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33268245/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN015_full_326ac59e0081d8ba",
+      "record_id": "CN015",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/zngs/6311.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "B062_full_5d5cd57eb5db75f6",
+      "record_id": "B062",
+      "scope": "fulltext",
+      "url": "https://tjhlib.yuntsg.com/web/detail?id=18626&tid=0&type=service",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "B015_full_6bafbb75f4c79ebe",
+      "record_id": "B015",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10423145/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "CN009_full_4e4e1a77ec6aa636",
+      "record_id": "CN009",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/11a0db00-ab73-4fcf-9337-982a19e23d99.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "B020",
+      "record_id": "B020",
+      "scope": "main",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11128785/",
+      "reason": "访问验证或限制页面"
+    },
+    {
+      "source": "B020_full_bc127cc5aeef7f04",
+      "record_id": "B020",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11128785/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN003_full_9dcd78ef87b73b1f",
+      "record_id": "CN003",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/5cf42a19-276a-4c7b-8a97-2328ed6fcc3d.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "B022_full_67a7561f41a739c8",
+      "record_id": "B022",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10715509/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN007_full_537ac4533ee2c1c3",
+      "record_id": "CN007",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/2043d596-a3cd-45ee-aaf2-216f3b256711.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "P010",
+      "record_id": "P010",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37450702/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P032",
+      "record_id": "P032",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37450701/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN014_full_2ac23f044999833a",
+      "record_id": "CN014",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/zngs/9011.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "P038",
+      "record_id": "P038",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28344786/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P005",
+      "record_id": "P005",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38420108/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN004_full_e62a82da6264a80b",
+      "record_id": "CN004",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/fa241448-90ac-4f54-ab9d-398c190ec80e.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "P010_full_44590720f0be2fff",
+      "record_id": "P010",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10727198/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "P053",
+      "record_id": "P053",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24374513/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P052",
+      "record_id": "P052",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27513157/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P066",
+      "record_id": "P066",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40897878/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P011",
+      "record_id": "P011",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16003309/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P018",
+      "record_id": "P018",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33914473/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P050",
+      "record_id": "P050",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29697455/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN006_full_bc53d021d7bb970d",
+      "record_id": "CN006",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/088689fd-40fa-4c80-9941-6f14c34672b8.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "P064",
+      "record_id": "P064",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37300889/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P023",
+      "record_id": "P023",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29574408/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P032_full_16bc89da763279e3",
+      "record_id": "P032",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10922655/fullTextXML",
+      "reason": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)"
+    },
+    {
+      "source": "CN018_full_331d4a872af2db6e",
+      "record_id": "CN018",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/journal/article/file/2fee16d4-d34b-49a4-bccc-9fb9a23a1582.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "P043",
+      "record_id": "P043",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35834226/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P025_full_26e4e667f9c334db",
+      "record_id": "P025",
+      "scope": "fulltext",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC7029300/unicode",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "P065",
+      "record_id": "P065",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35155544/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P050_full_6712dbaf21ec8c70",
+      "record_id": "P050",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6325750/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P008",
+      "record_id": "P008",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39172725/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P064_full_b078ab5068d4adc3",
+      "record_id": "P064",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10389642/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P033",
+      "record_id": "P033",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31210778/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P023_full_5d89abcc276bbcd3",
+      "record_id": "P023",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5890653/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "P065_full_82532959287f2af5",
+      "record_id": "P065",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8825491/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C005_full_66a8f8f217bcce23",
+      "record_id": "C005",
+      "scope": "fulltext",
+      "url": "https://www.espen.org/files/ESPEN-Guidelines/ESPEN-guideline-on-clinical-nutrition-in-surgery-Update-2025.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "C015_full_169475e6b0c7479e",
+      "record_id": "C015",
+      "scope": "fulltext",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1360123/",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "P008_full_e4fce257a8f62f4d",
+      "record_id": "P008",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11573048/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C004_full_5bb2107f327cb07a",
+      "record_id": "C004",
+      "scope": "fulltext",
+      "url": "https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_in_surgery.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "P033_full_e2926754b249818b",
+      "record_id": "P033",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6567462/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C006_full_50ecb083c295d3f7",
+      "record_id": "C006",
+      "scope": "fulltext",
+      "url": "https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_in_liver_disease.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "C038",
+      "record_id": "C038",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39669074/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C038_full_45efaa85aa29d278",
+      "record_id": "C038",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11634423/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C037",
+      "record_id": "C037",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33332874/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C037_full_149e56749c29a81d",
+      "record_id": "C037",
+      "scope": "fulltext",
+      "url": "https://research.dial.uclouvain.be/bitstreams/7abee265-5969-4463-8a55-4cf948c26a02/download",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "C037_full_9f4f14d258e1e1ff",
+      "record_id": "C037",
+      "scope": "fulltext",
+      "url": "https://research.dial.uclouvain.be/server/api/core/bitstreams/7abee265-5969-4463-8a55-4cf948c26a02/content",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "C039",
+      "record_id": "C039",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37635285/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C040",
+      "record_id": "C040",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37749812/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C041",
+      "record_id": "C041",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37749813/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C045",
+      "record_id": "C045",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36495912/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C044",
+      "record_id": "C044",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33966024/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C022",
+      "record_id": "C022",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24716201/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C033",
+      "record_id": "C033",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38990358/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C033_full_ca920acd4f98f9a1",
+      "record_id": "C033",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11573112/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C034",
+      "record_id": "C034",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34985503/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN010_full_9fa0211c2f355f43",
+      "record_id": "CN010",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/56565cde-77c7-40ea-b6f8-6d64f64956c5.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "C032",
+      "record_id": "C032",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33626248/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C036",
+      "record_id": "C036",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33760791/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C035",
+      "record_id": "C035",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32546694/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C031",
+      "record_id": "C031",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29670285/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C020",
+      "record_id": "C020",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39487043/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C034_full_58200824bca17634",
+      "record_id": "C034",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8733869/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C021",
+      "record_id": "C021",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26597456/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C035_full_fd0869c587a4b35b",
+      "record_id": "C035",
+      "scope": "fulltext",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7298000/fullTextXML",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C023",
+      "record_id": "C023",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23281277/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "C020_full_805371edf03dbecd",
+      "record_id": "C020",
+      "scope": "fulltext",
+      "url": "https://easlcampus.eu/sites/default/files/2024-11/EASL_CPGs_liver_transplantation_2024.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "C042",
+      "record_id": "C042",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34245223/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "CN001_full_bf614e75128f7c40",
+      "record_id": "CN001",
+      "scope": "fulltext",
+      "url": "https://www.lcgdbzz.com/fileLCGDBZZ/cms/news/info/zngs/9777.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "C023_full_caf04084e1bd9d1e",
+      "record_id": "C023",
+      "scope": "fulltext",
+      "url": "https://www.aasld.org/sites/default/files/2022-07/Long-Term%20Management%20of%20the%20Successful%20Adult%20Liver%20Transplant.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "C043",
+      "record_id": "C043",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34245116/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "NEW-LT-001",
+      "record_id": "NEW-LT-001",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41405234/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "NEW-LT-002",
+      "record_id": "NEW-LT-002",
+      "scope": "main",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41405235/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "NEW-NICE-001",
+      "record_id": "NEW-NICE-001",
+      "scope": "main",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK618150/",
+      "reason": "访问验证或限制页面"
+    },
+    {
+      "source": "C021_full_e96dc0a60b633c95",
+      "record_id": "C021",
+      "scope": "fulltext",
+      "url": "https://easl.eu/wp-content/uploads/2018/10/Liver-Transplantation-English-report.pdf",
+      "reason": "取得PDF；身份待核对"
+    },
+    {
+      "source": "NEW-NICE-001_full_86886e7b1ea3cc2f",
+      "record_id": "NEW-NICE-001",
+      "scope": "fulltext",
+      "url": "https://www.ncbi.nlm.nih.gov/books/n/nicecg188guid/pdf/",
+      "reason": "访问验证或限制页面"
+    },
+    {
+      "source": "NEW-NICE-001_full_0824f67ba3d1f195",
+      "record_id": "NEW-NICE-001",
+      "scope": "fulltext",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK618150/pdf/Bookshelf_NBK618150.pdf",
+      "reason": "访问验证或限制页面"
+    },
+    {
+      "source": "VS012",
+      "record_id": "VS012",
+      "scope": "main",
+      "url": "https://www.sages.org/video/masters-at-work-pre-recorded-live-surgery-robotic-right-hepatectomy/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "VS007",
+      "record_id": "VS007",
+      "scope": "main",
+      "url": "https://www.sages.org/video/laparoscopic-reconstituting-subtotal-cholecystectomy-when-the-critical-view-of-safety-cannot-be-obtained/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "VS001",
+      "record_id": "VS001",
+      "scope": "main",
+      "url": "https://www.sages.org/video/robotic-hepaticojejunostomy-for-common-bile-duct-injury/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "VP008",
+      "record_id": "VP008",
+      "scope": "main",
+      "url": "https://www.sages.org/video/robotic-pylorus-preserving-pancreaticoduodenectomy-and-cholecystectomy/",
+      "reason": "受限或请求失败"
+    },
+    {
+      "source": "VT001",
+      "record_id": "VT001",
+      "scope": "main",
+      "url": "https://www.youtube.com/watch?v=C-MqFEWHl2M",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VP002",
+      "record_id": "VP002",
+      "scope": "main",
+      "url": "https://www.sages.org/video/robotic-pancreaticoduodenectomy/",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VLB005",
+      "record_id": "VLB005",
+      "scope": "main",
+      "url": "https://pie.med.utoronto.ca/TVASurg/browse_anatomy/liver/",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VP019",
+      "record_id": "VP019",
+      "scope": "main",
+      "url": "https://jomi.com/categories/general-surgery",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VLB006",
+      "record_id": "VLB006",
+      "scope": "main",
+      "url": "https://pie.med.utoronto.ca/TVASurg/browse_anatomy/gallbladder_bileducts/",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VLB007",
+      "record_id": "VLB007",
+      "scope": "main",
+      "url": "https://www.sages.org/video/",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VP020",
+      "record_id": "VP020",
+      "scope": "main",
+      "url": "https://watch.giblib.com/specialty/667/pancreatic-surgery",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "PORT001",
+      "record_id": "PORT001",
+      "scope": "main",
+      "url": "https://med.stanford.edu/hpb-library.html",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "PORT002",
+      "record_id": "PORT002",
+      "scope": "main",
+      "url": "https://www.webop.com/general-and-visceral-surgery/hepatobiliary-surgery",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VP017",
+      "record_id": "VP017",
+      "scope": "main",
+      "url": "https://pie.med.utoronto.ca/TVASurg/browse_anatomy/pancreas/page/2/",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VR007",
+      "record_id": "VR007",
+      "scope": "main",
+      "url": "https://profed.olympuschina.com/gs/laphpb/",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "PORT003",
+      "record_id": "PORT003",
+      "scope": "main",
+      "url": "https://www.webop.com/general-and-visceral-surgery/pancreas-and-spleen",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VP010",
+      "record_id": "VP010",
+      "scope": "main",
+      "url": "https://websurg.com/en/doi/vd01en5898",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VP011",
+      "record_id": "VP011",
+      "scope": "main",
+      "url": "https://www.youtube.com/watch?v=zFIOojtG7dM",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VP012",
+      "record_id": "VP012",
+      "scope": "main",
+      "url": "https://www.youtube.com/watch?v=4Zxvm3MSb8k",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VP015",
+      "record_id": "VP015",
+      "scope": "main",
+      "url": "https://www.youtube.com/watch?v=9p1Erx1aaTg",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "VP014",
+      "record_id": "VP014",
+      "scope": "main",
+      "url": "https://www.youtube.com/watch?v=Ot4XRcPObwI",
+      "reason": "页面取得；身份待核对"
+    },
+    {
+      "source": "AI topic",
+      "reason": "部分检索或资源巡检未完成；详见AI专题状态"
+    }
+  ],
+  "last_counts": {
+    "added": 708,
+    "revised": 715,
+    "existing": 11,
+    "duplicates": 3388,
+    "pending_total": 42479,
+    "canonical_revised": 166,
+    "pending_changes": 161,
+    "link_checks": 320,
+    "main_link_checks": 200,
+    "fulltext_link_checks": 120,
+    "link_unconfirmed": 147
+  }
 }
