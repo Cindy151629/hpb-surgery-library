@@ -10,22 +10,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:11:13.049135+00:00",
+        "searched_at": "2026-11-30T09:54:58.111020+00:00",
         "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\") AND (TITLE_ABS:\"anatomy\" OR TITLE_ABS:\"assessment\" OR TITLE_ABS:\"nomenclature\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 100,
+        "returned": 100
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:11:15.136018+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"anatomy\"[Title/Abstract] OR \"assessment\"[Title/Abstract] OR \"nomenclature\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:55:00.296042+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"anatomy\"[Title/Abstract] OR \"assessment\"[Title/Abstract] OR \"nomenclature\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 115,
-        "returned": 115
+        "hit_count": 152,
+        "returned": 152
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "肝脏外科",
@@ -38,22 +38,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:11:13.049135+00:00",
+        "searched_at": "2026-11-30T09:54:58.111020+00:00",
         "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\") AND (TITLE_ABS:\"anatomy\" OR TITLE_ABS:\"assessment\" OR TITLE_ABS:\"nomenclature\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 100,
+        "returned": 100
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:11:15.136018+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"anatomy\"[Title/Abstract] OR \"assessment\"[Title/Abstract] OR \"nomenclature\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:55:00.296042+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"anatomy\"[Title/Abstract] OR \"assessment\"[Title/Abstract] OR \"nomenclature\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 115,
-        "returned": 115
+        "hit_count": 152,
+        "returned": 152
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "肝脏外科",
@@ -66,22 +66,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:11:13.049135+00:00",
+        "searched_at": "2026-11-30T09:54:58.111020+00:00",
         "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\") AND (TITLE_ABS:\"anatomy\" OR TITLE_ABS:\"assessment\" OR TITLE_ABS:\"nomenclature\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 100,
+        "returned": 100
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:11:15.136018+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"anatomy\"[Title/Abstract] OR \"assessment\"[Title/Abstract] OR \"nomenclature\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:55:00.296042+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"anatomy\"[Title/Abstract] OR \"assessment\"[Title/Abstract] OR \"nomenclature\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 115,
-        "returned": 115
+        "hit_count": 152,
+        "returned": 152
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "肝脏外科",
@@ -116,22 +116,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:12:26.729634+00:00",
+        "searched_at": "2026-11-30T09:57:27.025999+00:00",
         "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\" OR TITLE_ABS:\"liver surgery\" OR TITLE_ABS:\"hepatic surgery\") AND (TITLE_ABS:\"laparoscopic\" OR TITLE_ABS:\"robotic\" OR TITLE_ABS:\"open\" OR TITLE_ABS:\"segmentectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 365,
+        "returned": 365
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:12:28.647459+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract] OR \"hepatic surgery\"[Title/Abstract]) AND (\"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract] OR \"open\"[Title/Abstract] OR \"segmentectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:57:29.088970+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract] OR \"hepatic surgery\"[Title/Abstract]) AND (\"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract] OR \"open\"[Title/Abstract] OR \"segmentectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 388,
-        "returned": 388
+        "hit_count": 283,
+        "returned": 283
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "肝脏外科",
@@ -144,22 +144,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:12:26.729634+00:00",
+        "searched_at": "2026-11-30T09:57:27.025999+00:00",
         "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\" OR TITLE_ABS:\"liver surgery\" OR TITLE_ABS:\"hepatic surgery\") AND (TITLE_ABS:\"laparoscopic\" OR TITLE_ABS:\"robotic\" OR TITLE_ABS:\"open\" OR TITLE_ABS:\"segmentectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 365,
+        "returned": 365
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:12:28.647459+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract] OR \"hepatic surgery\"[Title/Abstract]) AND (\"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract] OR \"open\"[Title/Abstract] OR \"segmentectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:57:29.088970+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract] OR \"hepatic surgery\"[Title/Abstract]) AND (\"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract] OR \"open\"[Title/Abstract] OR \"segmentectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 388,
-        "returned": 388
+        "hit_count": 283,
+        "returned": 283
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "肝脏外科",
@@ -172,22 +172,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:12:26.729634+00:00",
+        "searched_at": "2026-11-30T09:57:27.025999+00:00",
         "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\" OR TITLE_ABS:\"liver surgery\" OR TITLE_ABS:\"hepatic surgery\") AND (TITLE_ABS:\"laparoscopic\" OR TITLE_ABS:\"robotic\" OR TITLE_ABS:\"open\" OR TITLE_ABS:\"segmentectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 365,
+        "returned": 365
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:12:28.647459+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract] OR \"hepatic surgery\"[Title/Abstract]) AND (\"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract] OR \"open\"[Title/Abstract] OR \"segmentectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:57:29.088970+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract] OR \"hepatic surgery\"[Title/Abstract]) AND (\"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract] OR \"open\"[Title/Abstract] OR \"segmentectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 388,
-        "returned": 388
+        "hit_count": 283,
+        "returned": 283
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "肝脏外科",
@@ -222,22 +222,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:13:40.648160+00:00",
+        "searched_at": "2026-11-30T09:57:34.468917+00:00",
         "query": "((TITLE_ABS:\"ALPPS\" OR TITLE_ABS:\"portal vein embolization\" OR TITLE_ABS:\"portal venous embolization\" OR TITLE_ABS:\"liver venous deprivation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 37,
+        "returned": 37
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:13:42.419748+00:00",
-        "query": "((\"ALPPS\"[Title/Abstract] OR \"portal vein embolization\"[Title/Abstract] OR \"portal venous embolization\"[Title/Abstract] OR \"liver venous deprivation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:57:36.292434+00:00",
+        "query": "((\"ALPPS\"[Title/Abstract] OR \"portal vein embolization\"[Title/Abstract] OR \"portal venous embolization\"[Title/Abstract] OR \"liver venous deprivation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 38,
-        "returned": 38
+        "hit_count": 47,
+        "returned": 47
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "肝脏外科",
@@ -250,22 +250,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:13:40.648160+00:00",
+        "searched_at": "2026-11-30T09:57:34.468917+00:00",
         "query": "((TITLE_ABS:\"ALPPS\" OR TITLE_ABS:\"portal vein embolization\" OR TITLE_ABS:\"portal venous embolization\" OR TITLE_ABS:\"liver venous deprivation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 37,
+        "returned": 37
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:13:42.419748+00:00",
-        "query": "((\"ALPPS\"[Title/Abstract] OR \"portal vein embolization\"[Title/Abstract] OR \"portal venous embolization\"[Title/Abstract] OR \"liver venous deprivation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:57:36.292434+00:00",
+        "query": "((\"ALPPS\"[Title/Abstract] OR \"portal vein embolization\"[Title/Abstract] OR \"portal venous embolization\"[Title/Abstract] OR \"liver venous deprivation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 38,
-        "returned": 38
+        "hit_count": 47,
+        "returned": 47
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "肝脏外科",
@@ -278,22 +278,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:13:40.648160+00:00",
+        "searched_at": "2026-11-30T09:57:34.468917+00:00",
         "query": "((TITLE_ABS:\"ALPPS\" OR TITLE_ABS:\"portal vein embolization\" OR TITLE_ABS:\"portal venous embolization\" OR TITLE_ABS:\"liver venous deprivation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 37,
+        "returned": 37
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:13:42.419748+00:00",
-        "query": "((\"ALPPS\"[Title/Abstract] OR \"portal vein embolization\"[Title/Abstract] OR \"portal venous embolization\"[Title/Abstract] OR \"liver venous deprivation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:57:36.292434+00:00",
+        "query": "((\"ALPPS\"[Title/Abstract] OR \"portal vein embolization\"[Title/Abstract] OR \"portal venous embolization\"[Title/Abstract] OR \"liver venous deprivation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 38,
-        "returned": 38
+        "hit_count": 47,
+        "returned": 47
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "肝脏外科",
@@ -328,19 +328,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:15:19.724780+00:00",
-        "query": "((TITLE_ABS:\"hepatocellular carcinoma\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"hepatectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T09:59:36.126387+00:00",
+        "query": "((TITLE_ABS:\"hepatocellular carcinoma\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"hepatectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 649,
-        "returned": 649
+        "hit_count": 512,
+        "returned": 512
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:15:21.754644+00:00",
-        "query": "((\"hepatocellular carcinoma\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"hepatectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:59:44.623850+00:00",
+        "query": "((\"hepatocellular carcinoma\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"hepatectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 649,
-        "returned": 649
+        "hit_count": 1054,
+        "returned": 1054
       }
     ],
     "gap": ""
@@ -356,19 +356,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:15:19.724780+00:00",
-        "query": "((TITLE_ABS:\"hepatocellular carcinoma\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"hepatectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T09:59:36.126387+00:00",
+        "query": "((TITLE_ABS:\"hepatocellular carcinoma\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"hepatectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 649,
-        "returned": 649
+        "hit_count": 512,
+        "returned": 512
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:15:21.754644+00:00",
-        "query": "((\"hepatocellular carcinoma\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"hepatectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:59:44.623850+00:00",
+        "query": "((\"hepatocellular carcinoma\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"hepatectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 649,
-        "returned": 649
+        "hit_count": 1054,
+        "returned": 1054
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -384,19 +384,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:15:19.724780+00:00",
-        "query": "((TITLE_ABS:\"hepatocellular carcinoma\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"hepatectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T09:59:36.126387+00:00",
+        "query": "((TITLE_ABS:\"hepatocellular carcinoma\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"hepatectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 649,
-        "returned": 649
+        "hit_count": 512,
+        "returned": 512
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:15:21.754644+00:00",
-        "query": "((\"hepatocellular carcinoma\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"hepatectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T09:59:44.623850+00:00",
+        "query": "((\"hepatocellular carcinoma\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"hepatectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 649,
-        "returned": 649
+        "hit_count": 1054,
+        "returned": 1054
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -434,19 +434,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:15:31.264090+00:00",
-        "query": "((TITLE_ABS:\"colorectal liver metastases\" OR TITLE_ABS:\"colorectal liver metastasis\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"ablation\" OR TITLE_ABS:\"surgery\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:00:26.689684+00:00",
+        "query": "((TITLE_ABS:\"colorectal liver metastases\" OR TITLE_ABS:\"colorectal liver metastasis\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"ablation\" OR TITLE_ABS:\"surgery\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 128,
-        "returned": 128
+        "hit_count": 99,
+        "returned": 99
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:15:33.271504+00:00",
-        "query": "((\"colorectal liver metastases\"[Title/Abstract] OR \"colorectal liver metastasis\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"ablation\"[Title/Abstract] OR \"surgery\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:00:29.843316+00:00",
+        "query": "((\"colorectal liver metastases\"[Title/Abstract] OR \"colorectal liver metastasis\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"ablation\"[Title/Abstract] OR \"surgery\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 134,
-        "returned": 134
+        "hit_count": 250,
+        "returned": 250
       }
     ],
     "gap": ""
@@ -462,19 +462,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:15:31.264090+00:00",
-        "query": "((TITLE_ABS:\"colorectal liver metastases\" OR TITLE_ABS:\"colorectal liver metastasis\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"ablation\" OR TITLE_ABS:\"surgery\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:00:26.689684+00:00",
+        "query": "((TITLE_ABS:\"colorectal liver metastases\" OR TITLE_ABS:\"colorectal liver metastasis\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"ablation\" OR TITLE_ABS:\"surgery\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 128,
-        "returned": 128
+        "hit_count": 99,
+        "returned": 99
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:15:33.271504+00:00",
-        "query": "((\"colorectal liver metastases\"[Title/Abstract] OR \"colorectal liver metastasis\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"ablation\"[Title/Abstract] OR \"surgery\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:00:29.843316+00:00",
+        "query": "((\"colorectal liver metastases\"[Title/Abstract] OR \"colorectal liver metastasis\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"ablation\"[Title/Abstract] OR \"surgery\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 134,
-        "returned": 134
+        "hit_count": 250,
+        "returned": 250
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -490,19 +490,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:15:31.264090+00:00",
-        "query": "((TITLE_ABS:\"colorectal liver metastases\" OR TITLE_ABS:\"colorectal liver metastasis\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"ablation\" OR TITLE_ABS:\"surgery\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:00:26.689684+00:00",
+        "query": "((TITLE_ABS:\"colorectal liver metastases\" OR TITLE_ABS:\"colorectal liver metastasis\") AND (TITLE_ABS:\"resection\" OR TITLE_ABS:\"ablation\" OR TITLE_ABS:\"surgery\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 128,
-        "returned": 128
+        "hit_count": 99,
+        "returned": 99
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:15:33.271504+00:00",
-        "query": "((\"colorectal liver metastases\"[Title/Abstract] OR \"colorectal liver metastasis\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"ablation\"[Title/Abstract] OR \"surgery\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:00:29.843316+00:00",
+        "query": "((\"colorectal liver metastases\"[Title/Abstract] OR \"colorectal liver metastasis\"[Title/Abstract]) AND (\"resection\"[Title/Abstract] OR \"ablation\"[Title/Abstract] OR \"surgery\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 134,
-        "returned": 134
+        "hit_count": 250,
+        "returned": 250
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -540,19 +540,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:15:38.205041+00:00",
-        "query": "((TITLE_ABS:\"liver cyst\" OR TITLE_ABS:\"hepatic cyst\" OR TITLE_ABS:\"liver hemangioma\" OR TITLE_ABS:\"hepatic hemangioma\" OR TITLE_ABS:\"hepatic echinococcosis\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:00:55.244521+00:00",
+        "query": "((TITLE_ABS:\"liver cyst\" OR TITLE_ABS:\"hepatic cyst\" OR TITLE_ABS:\"liver hemangioma\" OR TITLE_ABS:\"hepatic hemangioma\" OR TITLE_ABS:\"hepatic echinococcosis\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 28,
-        "returned": 28
+        "hit_count": 26,
+        "returned": 26
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:15:39.335565+00:00",
-        "query": "((\"liver cyst\"[Title/Abstract] OR \"hepatic cyst\"[Title/Abstract] OR \"liver hemangioma\"[Title/Abstract] OR \"hepatic hemangioma\"[Title/Abstract] OR \"hepatic echinococcosis\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:00:57.097900+00:00",
+        "query": "((\"liver cyst\"[Title/Abstract] OR \"hepatic cyst\"[Title/Abstract] OR \"liver hemangioma\"[Title/Abstract] OR \"hepatic hemangioma\"[Title/Abstract] OR \"hepatic echinococcosis\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 30,
-        "returned": 30
+        "hit_count": 35,
+        "returned": 35
       }
     ],
     "gap": ""
@@ -568,19 +568,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:15:38.205041+00:00",
-        "query": "((TITLE_ABS:\"liver cyst\" OR TITLE_ABS:\"hepatic cyst\" OR TITLE_ABS:\"liver hemangioma\" OR TITLE_ABS:\"hepatic hemangioma\" OR TITLE_ABS:\"hepatic echinococcosis\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:00:55.244521+00:00",
+        "query": "((TITLE_ABS:\"liver cyst\" OR TITLE_ABS:\"hepatic cyst\" OR TITLE_ABS:\"liver hemangioma\" OR TITLE_ABS:\"hepatic hemangioma\" OR TITLE_ABS:\"hepatic echinococcosis\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 28,
-        "returned": 28
+        "hit_count": 26,
+        "returned": 26
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:15:39.335565+00:00",
-        "query": "((\"liver cyst\"[Title/Abstract] OR \"hepatic cyst\"[Title/Abstract] OR \"liver hemangioma\"[Title/Abstract] OR \"hepatic hemangioma\"[Title/Abstract] OR \"hepatic echinococcosis\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:00:57.097900+00:00",
+        "query": "((\"liver cyst\"[Title/Abstract] OR \"hepatic cyst\"[Title/Abstract] OR \"liver hemangioma\"[Title/Abstract] OR \"hepatic hemangioma\"[Title/Abstract] OR \"hepatic echinococcosis\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 30,
-        "returned": 30
+        "hit_count": 35,
+        "returned": 35
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -596,19 +596,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:15:38.205041+00:00",
-        "query": "((TITLE_ABS:\"liver cyst\" OR TITLE_ABS:\"hepatic cyst\" OR TITLE_ABS:\"liver hemangioma\" OR TITLE_ABS:\"hepatic hemangioma\" OR TITLE_ABS:\"hepatic echinococcosis\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:00:55.244521+00:00",
+        "query": "((TITLE_ABS:\"liver cyst\" OR TITLE_ABS:\"hepatic cyst\" OR TITLE_ABS:\"liver hemangioma\" OR TITLE_ABS:\"hepatic hemangioma\" OR TITLE_ABS:\"hepatic echinococcosis\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 28,
-        "returned": 28
+        "hit_count": 26,
+        "returned": 26
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:15:39.335565+00:00",
-        "query": "((\"liver cyst\"[Title/Abstract] OR \"hepatic cyst\"[Title/Abstract] OR \"liver hemangioma\"[Title/Abstract] OR \"hepatic hemangioma\"[Title/Abstract] OR \"hepatic echinococcosis\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:00:57.097900+00:00",
+        "query": "((\"liver cyst\"[Title/Abstract] OR \"hepatic cyst\"[Title/Abstract] OR \"liver hemangioma\"[Title/Abstract] OR \"hepatic hemangioma\"[Title/Abstract] OR \"hepatic echinococcosis\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 30,
-        "returned": 30
+        "hit_count": 35,
+        "returned": 35
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -646,19 +646,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:16:29.079536+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\") AND (TITLE_ABS:\"vascular reconstruction\" OR TITLE_ABS:\"Pringle\" OR TITLE_ABS:\"hepatic artery infusion\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:00:59.141752+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\") AND (TITLE_ABS:\"vascular reconstruction\" OR TITLE_ABS:\"Pringle\" OR TITLE_ABS:\"hepatic artery infusion\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 31,
-        "returned": 31
+        "hit_count": 22,
+        "returned": 22
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:16:30.928867+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"vascular reconstruction\"[Title/Abstract] OR \"Pringle\"[Title/Abstract] OR \"hepatic artery infusion\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:01:00.860419+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"vascular reconstruction\"[Title/Abstract] OR \"Pringle\"[Title/Abstract] OR \"hepatic artery infusion\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 39,
-        "returned": 39
+        "hit_count": 32,
+        "returned": 32
       }
     ],
     "gap": ""
@@ -674,19 +674,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:16:29.079536+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\") AND (TITLE_ABS:\"vascular reconstruction\" OR TITLE_ABS:\"Pringle\" OR TITLE_ABS:\"hepatic artery infusion\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:00:59.141752+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\") AND (TITLE_ABS:\"vascular reconstruction\" OR TITLE_ABS:\"Pringle\" OR TITLE_ABS:\"hepatic artery infusion\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 31,
-        "returned": 31
+        "hit_count": 22,
+        "returned": 22
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:16:30.928867+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"vascular reconstruction\"[Title/Abstract] OR \"Pringle\"[Title/Abstract] OR \"hepatic artery infusion\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:01:00.860419+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"vascular reconstruction\"[Title/Abstract] OR \"Pringle\"[Title/Abstract] OR \"hepatic artery infusion\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 39,
-        "returned": 39
+        "hit_count": 32,
+        "returned": 32
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -702,19 +702,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:16:29.079536+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\") AND (TITLE_ABS:\"vascular reconstruction\" OR TITLE_ABS:\"Pringle\" OR TITLE_ABS:\"hepatic artery infusion\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:00:59.141752+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"liver resection\") AND (TITLE_ABS:\"vascular reconstruction\" OR TITLE_ABS:\"Pringle\" OR TITLE_ABS:\"hepatic artery infusion\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 31,
-        "returned": 31
+        "hit_count": 22,
+        "returned": 22
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:16:30.928867+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"vascular reconstruction\"[Title/Abstract] OR \"Pringle\"[Title/Abstract] OR \"hepatic artery infusion\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:01:00.860419+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"liver resection\"[Title/Abstract]) AND (\"vascular reconstruction\"[Title/Abstract] OR \"Pringle\"[Title/Abstract] OR \"hepatic artery infusion\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 39,
-        "returned": 39
+        "hit_count": 32,
+        "returned": 32
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -752,19 +752,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:19:51.774002+00:00",
-        "query": "((TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"cholecystitis\" OR TITLE_ABS:\"gallbladder polyp\" OR TITLE_ABS:\"gallstones\" OR TITLE_ABS:\"gallstone disease\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:02:40.128417+00:00",
+        "query": "((TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"cholecystitis\" OR TITLE_ABS:\"gallbladder polyp\" OR TITLE_ABS:\"gallstones\" OR TITLE_ABS:\"gallstone disease\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 1193,
-        "returned": 1193
+        "hit_count": 973,
+        "returned": 973
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:19:54.624291+00:00",
-        "query": "((\"cholecystectomy\"[Title/Abstract] OR \"cholecystitis\"[Title/Abstract] OR \"gallbladder polyp\"[Title/Abstract] OR \"gallstones\"[Title/Abstract] OR \"gallstone disease\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:02:48.515146+00:00",
+        "query": "((\"cholecystectomy\"[Title/Abstract] OR \"cholecystitis\"[Title/Abstract] OR \"gallbladder polyp\"[Title/Abstract] OR \"gallstones\"[Title/Abstract] OR \"gallstone disease\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 1148,
-        "returned": 1148
+        "hit_count": 1430,
+        "returned": 1430
       }
     ],
     "gap": ""
@@ -780,19 +780,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:19:51.774002+00:00",
-        "query": "((TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"cholecystitis\" OR TITLE_ABS:\"gallbladder polyp\" OR TITLE_ABS:\"gallstones\" OR TITLE_ABS:\"gallstone disease\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:02:40.128417+00:00",
+        "query": "((TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"cholecystitis\" OR TITLE_ABS:\"gallbladder polyp\" OR TITLE_ABS:\"gallstones\" OR TITLE_ABS:\"gallstone disease\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 1193,
-        "returned": 1193
+        "hit_count": 973,
+        "returned": 973
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:19:54.624291+00:00",
-        "query": "((\"cholecystectomy\"[Title/Abstract] OR \"cholecystitis\"[Title/Abstract] OR \"gallbladder polyp\"[Title/Abstract] OR \"gallstones\"[Title/Abstract] OR \"gallstone disease\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:02:48.515146+00:00",
+        "query": "((\"cholecystectomy\"[Title/Abstract] OR \"cholecystitis\"[Title/Abstract] OR \"gallbladder polyp\"[Title/Abstract] OR \"gallstones\"[Title/Abstract] OR \"gallstone disease\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 1148,
-        "returned": 1148
+        "hit_count": 1430,
+        "returned": 1430
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -808,19 +808,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:19:51.774002+00:00",
-        "query": "((TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"cholecystitis\" OR TITLE_ABS:\"gallbladder polyp\" OR TITLE_ABS:\"gallstones\" OR TITLE_ABS:\"gallstone disease\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:02:40.128417+00:00",
+        "query": "((TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"cholecystitis\" OR TITLE_ABS:\"gallbladder polyp\" OR TITLE_ABS:\"gallstones\" OR TITLE_ABS:\"gallstone disease\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 1193,
-        "returned": 1193
+        "hit_count": 973,
+        "returned": 973
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:19:54.624291+00:00",
-        "query": "((\"cholecystectomy\"[Title/Abstract] OR \"cholecystitis\"[Title/Abstract] OR \"gallbladder polyp\"[Title/Abstract] OR \"gallstones\"[Title/Abstract] OR \"gallstone disease\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:02:48.515146+00:00",
+        "query": "((\"cholecystectomy\"[Title/Abstract] OR \"cholecystitis\"[Title/Abstract] OR \"gallbladder polyp\"[Title/Abstract] OR \"gallstones\"[Title/Abstract] OR \"gallstone disease\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 1148,
-        "returned": 1148
+        "hit_count": 1430,
+        "returned": 1430
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -858,22 +858,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:21:05.739107+00:00",
+        "searched_at": "2026-11-30T10:02:58.671821+00:00",
         "query": "((TITLE_ABS:\"subtotal cholecystectomy\" OR TITLE_ABS:\"critical view of safety\" OR TITLE_ABS:\"Mirizzi\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 72,
+        "returned": 72
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:21:06.912457+00:00",
-        "query": "((\"subtotal cholecystectomy\"[Title/Abstract] OR \"critical view of safety\"[Title/Abstract] OR \"Mirizzi\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:02:59.947213+00:00",
+        "query": "((\"subtotal cholecystectomy\"[Title/Abstract] OR \"critical view of safety\"[Title/Abstract] OR \"Mirizzi\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 75,
-        "returned": 75
+        "hit_count": 38,
+        "returned": 38
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "胆囊与胆道外科",
@@ -886,22 +886,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:21:05.739107+00:00",
+        "searched_at": "2026-11-30T10:02:58.671821+00:00",
         "query": "((TITLE_ABS:\"subtotal cholecystectomy\" OR TITLE_ABS:\"critical view of safety\" OR TITLE_ABS:\"Mirizzi\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 72,
+        "returned": 72
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:21:06.912457+00:00",
-        "query": "((\"subtotal cholecystectomy\"[Title/Abstract] OR \"critical view of safety\"[Title/Abstract] OR \"Mirizzi\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:02:59.947213+00:00",
+        "query": "((\"subtotal cholecystectomy\"[Title/Abstract] OR \"critical view of safety\"[Title/Abstract] OR \"Mirizzi\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 75,
-        "returned": 75
+        "hit_count": 38,
+        "returned": 38
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "胆囊与胆道外科",
@@ -914,22 +914,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:21:05.739107+00:00",
+        "searched_at": "2026-11-30T10:02:58.671821+00:00",
         "query": "((TITLE_ABS:\"subtotal cholecystectomy\" OR TITLE_ABS:\"critical view of safety\" OR TITLE_ABS:\"Mirizzi\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 72,
+        "returned": 72
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:21:06.912457+00:00",
-        "query": "((\"subtotal cholecystectomy\"[Title/Abstract] OR \"critical view of safety\"[Title/Abstract] OR \"Mirizzi\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:02:59.947213+00:00",
+        "query": "((\"subtotal cholecystectomy\"[Title/Abstract] OR \"critical view of safety\"[Title/Abstract] OR \"Mirizzi\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 75,
-        "returned": 75
+        "hit_count": 38,
+        "returned": 38
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "胆囊与胆道外科",
@@ -964,22 +964,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:22:13.609713+00:00",
+        "searched_at": "2026-11-30T10:03:38.468252+00:00",
         "query": "((TITLE_ABS:\"common bile duct exploration\" OR TITLE_ABS:\"choledocholithiasis\" OR TITLE_ABS:\"hepatolithiasis\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 198,
+        "returned": 198
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:22:15.475029+00:00",
-        "query": "((\"common bile duct exploration\"[Title/Abstract] OR \"choledocholithiasis\"[Title/Abstract] OR \"hepatolithiasis\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:03:40.336907+00:00",
+        "query": "((\"common bile duct exploration\"[Title/Abstract] OR \"choledocholithiasis\"[Title/Abstract] OR \"hepatolithiasis\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 212,
-        "returned": 212
+        "hit_count": 177,
+        "returned": 177
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "胆囊与胆道外科",
@@ -992,22 +992,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:22:13.609713+00:00",
+        "searched_at": "2026-11-30T10:03:38.468252+00:00",
         "query": "((TITLE_ABS:\"common bile duct exploration\" OR TITLE_ABS:\"choledocholithiasis\" OR TITLE_ABS:\"hepatolithiasis\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 198,
+        "returned": 198
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:22:15.475029+00:00",
-        "query": "((\"common bile duct exploration\"[Title/Abstract] OR \"choledocholithiasis\"[Title/Abstract] OR \"hepatolithiasis\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:03:40.336907+00:00",
+        "query": "((\"common bile duct exploration\"[Title/Abstract] OR \"choledocholithiasis\"[Title/Abstract] OR \"hepatolithiasis\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 212,
-        "returned": 212
+        "hit_count": 177,
+        "returned": 177
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "胆囊与胆道外科",
@@ -1020,22 +1020,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:22:13.609713+00:00",
+        "searched_at": "2026-11-30T10:03:38.468252+00:00",
         "query": "((TITLE_ABS:\"common bile duct exploration\" OR TITLE_ABS:\"choledocholithiasis\" OR TITLE_ABS:\"hepatolithiasis\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 198,
+        "returned": 198
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:22:15.475029+00:00",
-        "query": "((\"common bile duct exploration\"[Title/Abstract] OR \"choledocholithiasis\"[Title/Abstract] OR \"hepatolithiasis\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:03:40.336907+00:00",
+        "query": "((\"common bile duct exploration\"[Title/Abstract] OR \"choledocholithiasis\"[Title/Abstract] OR \"hepatolithiasis\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 212,
-        "returned": 212
+        "hit_count": 177,
+        "returned": 177
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "胆囊与胆道外科",
@@ -1070,22 +1070,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:24:16.288811+00:00",
+        "searched_at": "2026-11-30T10:03:52.727396+00:00",
         "query": "((TITLE_ABS:\"bile duct injury\" OR TITLE_ABS:\"hepaticojejunostomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": 197,
-        "returned": 100
+        "complete": true,
+        "hit_count": 191,
+        "returned": 191
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:24:18.222016+00:00",
-        "query": "((\"bile duct injury\"[Title/Abstract] OR \"hepaticojejunostomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:03:54.592719+00:00",
+        "query": "((\"bile duct injury\"[Title/Abstract] OR \"hepaticojejunostomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 214,
-        "returned": 214
+        "hit_count": 207,
+        "returned": 207
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "胆囊与胆道外科",
@@ -1098,22 +1098,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:24:16.288811+00:00",
+        "searched_at": "2026-11-30T10:03:52.727396+00:00",
         "query": "((TITLE_ABS:\"bile duct injury\" OR TITLE_ABS:\"hepaticojejunostomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": 197,
-        "returned": 100
+        "complete": true,
+        "hit_count": 191,
+        "returned": 191
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:24:18.222016+00:00",
-        "query": "((\"bile duct injury\"[Title/Abstract] OR \"hepaticojejunostomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:03:54.592719+00:00",
+        "query": "((\"bile duct injury\"[Title/Abstract] OR \"hepaticojejunostomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 214,
-        "returned": 214
+        "hit_count": 207,
+        "returned": 207
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "胆囊与胆道外科",
@@ -1126,22 +1126,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:24:16.288811+00:00",
+        "searched_at": "2026-11-30T10:03:52.727396+00:00",
         "query": "((TITLE_ABS:\"bile duct injury\" OR TITLE_ABS:\"hepaticojejunostomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": 197,
-        "returned": 100
+        "complete": true,
+        "hit_count": 191,
+        "returned": 191
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:24:18.222016+00:00",
-        "query": "((\"bile duct injury\"[Title/Abstract] OR \"hepaticojejunostomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:03:54.592719+00:00",
+        "query": "((\"bile duct injury\"[Title/Abstract] OR \"hepaticojejunostomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 214,
-        "returned": 214
+        "hit_count": 207,
+        "returned": 207
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "胆囊与胆道外科",
@@ -1176,22 +1176,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:24:58.583615+00:00",
+        "searched_at": "2026-11-30T10:04:16.597463+00:00",
         "query": "((TITLE_ABS:\"gallbladder cancer\" OR TITLE_ABS:\"gallbladder carcinoma\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 97,
+        "returned": 97
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:25:00.456669+00:00",
-        "query": "((\"gallbladder cancer\"[Title/Abstract] OR \"gallbladder carcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:04:18.459815+00:00",
+        "query": "((\"gallbladder cancer\"[Title/Abstract] OR \"gallbladder carcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 104,
-        "returned": 104
+        "hit_count": 106,
+        "returned": 106
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "胆囊与胆道外科",
@@ -1204,22 +1204,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:24:58.583615+00:00",
+        "searched_at": "2026-11-30T10:04:16.597463+00:00",
         "query": "((TITLE_ABS:\"gallbladder cancer\" OR TITLE_ABS:\"gallbladder carcinoma\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 97,
+        "returned": 97
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:25:00.456669+00:00",
-        "query": "((\"gallbladder cancer\"[Title/Abstract] OR \"gallbladder carcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:04:18.459815+00:00",
+        "query": "((\"gallbladder cancer\"[Title/Abstract] OR \"gallbladder carcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 104,
-        "returned": 104
+        "hit_count": 106,
+        "returned": 106
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "胆囊与胆道外科",
@@ -1232,22 +1232,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:24:58.583615+00:00",
+        "searched_at": "2026-11-30T10:04:16.597463+00:00",
         "query": "((TITLE_ABS:\"gallbladder cancer\" OR TITLE_ABS:\"gallbladder carcinoma\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 97,
+        "returned": 97
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:25:00.456669+00:00",
-        "query": "((\"gallbladder cancer\"[Title/Abstract] OR \"gallbladder carcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:04:18.459815+00:00",
+        "query": "((\"gallbladder cancer\"[Title/Abstract] OR \"gallbladder carcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 104,
-        "returned": 104
+        "hit_count": 106,
+        "returned": 106
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "胆囊与胆道外科",
@@ -1282,19 +1282,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:26:37.161020+00:00",
-        "query": "((TITLE_ABS:\"cholangiocarcinoma\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\" OR TITLE_ABS:\"drainage\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:05:10.192006+00:00",
+        "query": "((TITLE_ABS:\"cholangiocarcinoma\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\" OR TITLE_ABS:\"drainage\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 280,
-        "returned": 280
+        "hit_count": 224,
+        "returned": 224
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:26:39.152523+00:00",
-        "query": "((\"cholangiocarcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract] OR \"drainage\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:05:12.118275+00:00",
+        "query": "((\"cholangiocarcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract] OR \"drainage\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 292,
-        "returned": 292
+        "hit_count": 345,
+        "returned": 345
       }
     ],
     "gap": ""
@@ -1310,19 +1310,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:26:37.161020+00:00",
-        "query": "((TITLE_ABS:\"cholangiocarcinoma\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\" OR TITLE_ABS:\"drainage\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:05:10.192006+00:00",
+        "query": "((TITLE_ABS:\"cholangiocarcinoma\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\" OR TITLE_ABS:\"drainage\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 280,
-        "returned": 280
+        "hit_count": 224,
+        "returned": 224
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:26:39.152523+00:00",
-        "query": "((\"cholangiocarcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract] OR \"drainage\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:05:12.118275+00:00",
+        "query": "((\"cholangiocarcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract] OR \"drainage\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 292,
-        "returned": 292
+        "hit_count": 345,
+        "returned": 345
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -1338,19 +1338,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:26:37.161020+00:00",
-        "query": "((TITLE_ABS:\"cholangiocarcinoma\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\" OR TITLE_ABS:\"drainage\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:05:10.192006+00:00",
+        "query": "((TITLE_ABS:\"cholangiocarcinoma\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\" OR TITLE_ABS:\"resection\" OR TITLE_ABS:\"drainage\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 280,
-        "returned": 280
+        "hit_count": 224,
+        "returned": 224
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:26:39.152523+00:00",
-        "query": "((\"cholangiocarcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract] OR \"drainage\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:05:12.118275+00:00",
+        "query": "((\"cholangiocarcinoma\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract] OR \"resection\"[Title/Abstract] OR \"drainage\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 292,
-        "returned": 292
+        "hit_count": 345,
+        "returned": 345
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -1388,22 +1388,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:29:31.005903+00:00",
-        "query": "((TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"pancreatoduodenectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": true,
-        "hit_count": 524,
-        "returned": 524
+        "searched_at": "2026-11-30T10:07:30.035626+00:00",
+        "query": "((TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"pancreatoduodenectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
+        "complete": false,
+        "hit_count": 406,
+        "returned": 300
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:29:33.002244+00:00",
-        "query": "((\"pancreaticoduodenectomy\"[Title/Abstract] OR \"pancreatoduodenectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:07:33.901863+00:00",
+        "query": "((\"pancreaticoduodenectomy\"[Title/Abstract] OR \"pancreatoduodenectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 541,
-        "returned": 541
+        "hit_count": 585,
+        "returned": 585
       }
     ],
-    "gap": ""
+    "gap": " 部分查询分页或请求未完成。"
   },
   {
     "organ": "胰腺外科",
@@ -1416,22 +1416,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:29:31.005903+00:00",
-        "query": "((TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"pancreatoduodenectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": true,
-        "hit_count": 524,
-        "returned": 524
+        "searched_at": "2026-11-30T10:07:30.035626+00:00",
+        "query": "((TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"pancreatoduodenectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
+        "complete": false,
+        "hit_count": 406,
+        "returned": 300
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:29:33.002244+00:00",
-        "query": "((\"pancreaticoduodenectomy\"[Title/Abstract] OR \"pancreatoduodenectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:07:33.901863+00:00",
+        "query": "((\"pancreaticoduodenectomy\"[Title/Abstract] OR \"pancreatoduodenectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 541,
-        "returned": 541
+        "hit_count": 585,
+        "returned": 585
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。"
+    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
   },
   {
     "organ": "胰腺外科",
@@ -1444,22 +1444,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:29:31.005903+00:00",
-        "query": "((TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"pancreatoduodenectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": true,
-        "hit_count": 524,
-        "returned": 524
+        "searched_at": "2026-11-30T10:07:30.035626+00:00",
+        "query": "((TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"pancreatoduodenectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
+        "complete": false,
+        "hit_count": 406,
+        "returned": 300
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:29:33.002244+00:00",
-        "query": "((\"pancreaticoduodenectomy\"[Title/Abstract] OR \"pancreatoduodenectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:07:33.901863+00:00",
+        "query": "((\"pancreaticoduodenectomy\"[Title/Abstract] OR \"pancreatoduodenectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 541,
-        "returned": 541
+        "hit_count": 585,
+        "returned": 585
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
   },
   {
     "organ": "胰腺外科",
@@ -1494,22 +1494,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:30:47.701141+00:00",
-        "query": "((TITLE_ABS:\"pancreas\" OR TITLE_ABS:\"pancreatic\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"distal pancreatectomy\" OR TITLE_ABS:\"RAMPS\" OR TITLE_ABS:\"spleen preservation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": true,
-        "hit_count": 208,
-        "returned": 208
+        "searched_at": "2026-11-30T10:08:45.493950+00:00",
+        "query": "((TITLE_ABS:\"pancreas\" OR TITLE_ABS:\"pancreatic\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"distal pancreatectomy\" OR TITLE_ABS:\"RAMPS\" OR TITLE_ABS:\"spleen preservation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
+        "complete": false,
+        "hit_count": null,
+        "returned": 0
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:30:49.659986+00:00",
-        "query": "((\"pancreas\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"distal pancreatectomy\"[Title/Abstract] OR \"RAMPS\"[Title/Abstract] OR \"spleen preservation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:08:47.887921+00:00",
+        "query": "((\"pancreas\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"distal pancreatectomy\"[Title/Abstract] OR \"RAMPS\"[Title/Abstract] OR \"spleen preservation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 215,
-        "returned": 215
+        "hit_count": 203,
+        "returned": 203
       }
     ],
-    "gap": ""
+    "gap": " 部分查询分页或请求未完成。"
   },
   {
     "organ": "胰腺外科",
@@ -1522,22 +1522,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:30:47.701141+00:00",
-        "query": "((TITLE_ABS:\"pancreas\" OR TITLE_ABS:\"pancreatic\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"distal pancreatectomy\" OR TITLE_ABS:\"RAMPS\" OR TITLE_ABS:\"spleen preservation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": true,
-        "hit_count": 208,
-        "returned": 208
+        "searched_at": "2026-11-30T10:08:45.493950+00:00",
+        "query": "((TITLE_ABS:\"pancreas\" OR TITLE_ABS:\"pancreatic\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"distal pancreatectomy\" OR TITLE_ABS:\"RAMPS\" OR TITLE_ABS:\"spleen preservation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
+        "complete": false,
+        "hit_count": null,
+        "returned": 0
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:30:49.659986+00:00",
-        "query": "((\"pancreas\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"distal pancreatectomy\"[Title/Abstract] OR \"RAMPS\"[Title/Abstract] OR \"spleen preservation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:08:47.887921+00:00",
+        "query": "((\"pancreas\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"distal pancreatectomy\"[Title/Abstract] OR \"RAMPS\"[Title/Abstract] OR \"spleen preservation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 215,
-        "returned": 215
+        "hit_count": 203,
+        "returned": 203
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。"
+    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
   },
   {
     "organ": "胰腺外科",
@@ -1550,22 +1550,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:30:47.701141+00:00",
-        "query": "((TITLE_ABS:\"pancreas\" OR TITLE_ABS:\"pancreatic\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"distal pancreatectomy\" OR TITLE_ABS:\"RAMPS\" OR TITLE_ABS:\"spleen preservation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": true,
-        "hit_count": 208,
-        "returned": 208
+        "searched_at": "2026-11-30T10:08:45.493950+00:00",
+        "query": "((TITLE_ABS:\"pancreas\" OR TITLE_ABS:\"pancreatic\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"distal pancreatectomy\" OR TITLE_ABS:\"RAMPS\" OR TITLE_ABS:\"spleen preservation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
+        "complete": false,
+        "hit_count": null,
+        "returned": 0
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:30:49.659986+00:00",
-        "query": "((\"pancreas\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"distal pancreatectomy\"[Title/Abstract] OR \"RAMPS\"[Title/Abstract] OR \"spleen preservation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:08:47.887921+00:00",
+        "query": "((\"pancreas\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"distal pancreatectomy\"[Title/Abstract] OR \"RAMPS\"[Title/Abstract] OR \"spleen preservation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 215,
-        "returned": 215
+        "hit_count": 203,
+        "returned": 203
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
   },
   {
     "organ": "胰腺外科",
@@ -1600,19 +1600,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:31:33.342242+00:00",
-        "query": "((TITLE_ABS:\"central pancreatectomy\" OR TITLE_ABS:\"total pancreatectomy\" OR TITLE_ABS:\"pancreatic enucleation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:09:07.121709+00:00",
+        "query": "((TITLE_ABS:\"central pancreatectomy\" OR TITLE_ABS:\"total pancreatectomy\" OR TITLE_ABS:\"pancreatic enucleation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 84,
-        "returned": 84
+        "hit_count": 79,
+        "returned": 79
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:31:35.156583+00:00",
-        "query": "((\"central pancreatectomy\"[Title/Abstract] OR \"total pancreatectomy\"[Title/Abstract] OR \"pancreatic enucleation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:09:08.954352+00:00",
+        "query": "((\"central pancreatectomy\"[Title/Abstract] OR \"total pancreatectomy\"[Title/Abstract] OR \"pancreatic enucleation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 84,
-        "returned": 84
+        "hit_count": 124,
+        "returned": 124
       }
     ],
     "gap": ""
@@ -1628,19 +1628,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:31:33.342242+00:00",
-        "query": "((TITLE_ABS:\"central pancreatectomy\" OR TITLE_ABS:\"total pancreatectomy\" OR TITLE_ABS:\"pancreatic enucleation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:09:07.121709+00:00",
+        "query": "((TITLE_ABS:\"central pancreatectomy\" OR TITLE_ABS:\"total pancreatectomy\" OR TITLE_ABS:\"pancreatic enucleation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 84,
-        "returned": 84
+        "hit_count": 79,
+        "returned": 79
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:31:35.156583+00:00",
-        "query": "((\"central pancreatectomy\"[Title/Abstract] OR \"total pancreatectomy\"[Title/Abstract] OR \"pancreatic enucleation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:09:08.954352+00:00",
+        "query": "((\"central pancreatectomy\"[Title/Abstract] OR \"total pancreatectomy\"[Title/Abstract] OR \"pancreatic enucleation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 84,
-        "returned": 84
+        "hit_count": 124,
+        "returned": 124
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -1656,19 +1656,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:31:33.342242+00:00",
-        "query": "((TITLE_ABS:\"central pancreatectomy\" OR TITLE_ABS:\"total pancreatectomy\" OR TITLE_ABS:\"pancreatic enucleation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:09:07.121709+00:00",
+        "query": "((TITLE_ABS:\"central pancreatectomy\" OR TITLE_ABS:\"total pancreatectomy\" OR TITLE_ABS:\"pancreatic enucleation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 84,
-        "returned": 84
+        "hit_count": 79,
+        "returned": 79
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:31:35.156583+00:00",
-        "query": "((\"central pancreatectomy\"[Title/Abstract] OR \"total pancreatectomy\"[Title/Abstract] OR \"pancreatic enucleation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:09:08.954352+00:00",
+        "query": "((\"central pancreatectomy\"[Title/Abstract] OR \"total pancreatectomy\"[Title/Abstract] OR \"pancreatic enucleation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 84,
-        "returned": 84
+        "hit_count": 124,
+        "returned": 124
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -1706,22 +1706,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:32:44.944412+00:00",
+        "searched_at": "2026-11-30T10:09:48.761862+00:00",
         "query": "((TITLE_ABS:\"pancreaticojejunostomy\" OR TITLE_ABS:\"pancreatojejunostomy\" OR TITLE_ABS:\"pancreaticogastrostomy\" OR TITLE_ABS:\"postoperative pancreatic fistula\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 218,
+        "returned": 218
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:32:46.777144+00:00",
-        "query": "((\"pancreaticojejunostomy\"[Title/Abstract] OR \"pancreatojejunostomy\"[Title/Abstract] OR \"pancreaticogastrostomy\"[Title/Abstract] OR \"postoperative pancreatic fistula\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:09:50.916820+00:00",
+        "query": "((\"pancreaticojejunostomy\"[Title/Abstract] OR \"pancreatojejunostomy\"[Title/Abstract] OR \"pancreaticogastrostomy\"[Title/Abstract] OR \"postoperative pancreatic fistula\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 232,
-        "returned": 232
+        "hit_count": 177,
+        "returned": 177
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "胰腺外科",
@@ -1734,22 +1734,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:32:44.944412+00:00",
+        "searched_at": "2026-11-30T10:09:48.761862+00:00",
         "query": "((TITLE_ABS:\"pancreaticojejunostomy\" OR TITLE_ABS:\"pancreatojejunostomy\" OR TITLE_ABS:\"pancreaticogastrostomy\" OR TITLE_ABS:\"postoperative pancreatic fistula\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 218,
+        "returned": 218
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:32:46.777144+00:00",
-        "query": "((\"pancreaticojejunostomy\"[Title/Abstract] OR \"pancreatojejunostomy\"[Title/Abstract] OR \"pancreaticogastrostomy\"[Title/Abstract] OR \"postoperative pancreatic fistula\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:09:50.916820+00:00",
+        "query": "((\"pancreaticojejunostomy\"[Title/Abstract] OR \"pancreatojejunostomy\"[Title/Abstract] OR \"pancreaticogastrostomy\"[Title/Abstract] OR \"postoperative pancreatic fistula\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 232,
-        "returned": 232
+        "hit_count": 177,
+        "returned": 177
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "胰腺外科",
@@ -1762,22 +1762,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:32:44.944412+00:00",
+        "searched_at": "2026-11-30T10:09:48.761862+00:00",
         "query": "((TITLE_ABS:\"pancreaticojejunostomy\" OR TITLE_ABS:\"pancreatojejunostomy\" OR TITLE_ABS:\"pancreaticogastrostomy\" OR TITLE_ABS:\"postoperative pancreatic fistula\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 218,
+        "returned": 218
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:32:46.777144+00:00",
-        "query": "((\"pancreaticojejunostomy\"[Title/Abstract] OR \"pancreatojejunostomy\"[Title/Abstract] OR \"pancreaticogastrostomy\"[Title/Abstract] OR \"postoperative pancreatic fistula\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:09:50.916820+00:00",
+        "query": "((\"pancreaticojejunostomy\"[Title/Abstract] OR \"pancreatojejunostomy\"[Title/Abstract] OR \"pancreaticogastrostomy\"[Title/Abstract] OR \"postoperative pancreatic fistula\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 232,
-        "returned": 232
+        "hit_count": 177,
+        "returned": 177
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "胰腺外科",
@@ -1812,22 +1812,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:33:37.253181+00:00",
+        "searched_at": "2026-11-30T10:10:12.935440+00:00",
         "query": "((TITLE_ABS:\"pancreatectomy\" OR TITLE_ABS:\"pancreatic cancer\") AND (TITLE_ABS:\"vascular resection\" OR TITLE_ABS:\"lymphadenectomy\" OR TITLE_ABS:\"arterial resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 24,
+        "returned": 24
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:33:38.451404+00:00",
-        "query": "((\"pancreatectomy\"[Title/Abstract] OR \"pancreatic cancer\"[Title/Abstract]) AND (\"vascular resection\"[Title/Abstract] OR \"lymphadenectomy\"[Title/Abstract] OR \"arterial resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:10:14.739584+00:00",
+        "query": "((\"pancreatectomy\"[Title/Abstract] OR \"pancreatic cancer\"[Title/Abstract]) AND (\"vascular resection\"[Title/Abstract] OR \"lymphadenectomy\"[Title/Abstract] OR \"arterial resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 35,
-        "returned": 35
+        "hit_count": 28,
+        "returned": 28
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "胰腺外科",
@@ -1840,22 +1840,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:33:37.253181+00:00",
+        "searched_at": "2026-11-30T10:10:12.935440+00:00",
         "query": "((TITLE_ABS:\"pancreatectomy\" OR TITLE_ABS:\"pancreatic cancer\") AND (TITLE_ABS:\"vascular resection\" OR TITLE_ABS:\"lymphadenectomy\" OR TITLE_ABS:\"arterial resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 24,
+        "returned": 24
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:33:38.451404+00:00",
-        "query": "((\"pancreatectomy\"[Title/Abstract] OR \"pancreatic cancer\"[Title/Abstract]) AND (\"vascular resection\"[Title/Abstract] OR \"lymphadenectomy\"[Title/Abstract] OR \"arterial resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:10:14.739584+00:00",
+        "query": "((\"pancreatectomy\"[Title/Abstract] OR \"pancreatic cancer\"[Title/Abstract]) AND (\"vascular resection\"[Title/Abstract] OR \"lymphadenectomy\"[Title/Abstract] OR \"arterial resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 35,
-        "returned": 35
+        "hit_count": 28,
+        "returned": 28
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "胰腺外科",
@@ -1868,22 +1868,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:33:37.253181+00:00",
+        "searched_at": "2026-11-30T10:10:12.935440+00:00",
         "query": "((TITLE_ABS:\"pancreatectomy\" OR TITLE_ABS:\"pancreatic cancer\") AND (TITLE_ABS:\"vascular resection\" OR TITLE_ABS:\"lymphadenectomy\" OR TITLE_ABS:\"arterial resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 24,
+        "returned": 24
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:33:38.451404+00:00",
-        "query": "((\"pancreatectomy\"[Title/Abstract] OR \"pancreatic cancer\"[Title/Abstract]) AND (\"vascular resection\"[Title/Abstract] OR \"lymphadenectomy\"[Title/Abstract] OR \"arterial resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:10:14.739584+00:00",
+        "query": "((\"pancreatectomy\"[Title/Abstract] OR \"pancreatic cancer\"[Title/Abstract]) AND (\"vascular resection\"[Title/Abstract] OR \"lymphadenectomy\"[Title/Abstract] OR \"arterial resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 35,
-        "returned": 35
+        "hit_count": 28,
+        "returned": 28
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "胰腺外科",
@@ -1918,22 +1918,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:33:46.846885+00:00",
+        "searched_at": "2026-11-30T10:11:16.071177+00:00",
         "query": "((TITLE_ABS:\"pancreatic cancer\" OR TITLE_ABS:\"pancreatic adenocarcinoma\") AND (TITLE_ABS:\"neoadjuvant\" OR TITLE_ABS:\"resectable\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 317,
+        "returned": 317
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:33:49.161754+00:00",
-        "query": "((\"pancreatic cancer\"[Title/Abstract] OR \"pancreatic adenocarcinoma\"[Title/Abstract]) AND (\"neoadjuvant\"[Title/Abstract] OR \"resectable\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:20.995875+00:00",
+        "query": "((\"pancreatic cancer\"[Title/Abstract] OR \"pancreatic adenocarcinoma\"[Title/Abstract]) AND (\"neoadjuvant\"[Title/Abstract] OR \"resectable\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 425,
-        "returned": 425
+        "hit_count": 549,
+        "returned": 549
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "胰腺外科",
@@ -1946,22 +1946,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:33:46.846885+00:00",
+        "searched_at": "2026-11-30T10:11:16.071177+00:00",
         "query": "((TITLE_ABS:\"pancreatic cancer\" OR TITLE_ABS:\"pancreatic adenocarcinoma\") AND (TITLE_ABS:\"neoadjuvant\" OR TITLE_ABS:\"resectable\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 317,
+        "returned": 317
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:33:49.161754+00:00",
-        "query": "((\"pancreatic cancer\"[Title/Abstract] OR \"pancreatic adenocarcinoma\"[Title/Abstract]) AND (\"neoadjuvant\"[Title/Abstract] OR \"resectable\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:20.995875+00:00",
+        "query": "((\"pancreatic cancer\"[Title/Abstract] OR \"pancreatic adenocarcinoma\"[Title/Abstract]) AND (\"neoadjuvant\"[Title/Abstract] OR \"resectable\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 425,
-        "returned": 425
+        "hit_count": 549,
+        "returned": 549
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "胰腺外科",
@@ -1974,22 +1974,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:33:46.846885+00:00",
+        "searched_at": "2026-11-30T10:11:16.071177+00:00",
         "query": "((TITLE_ABS:\"pancreatic cancer\" OR TITLE_ABS:\"pancreatic adenocarcinoma\") AND (TITLE_ABS:\"neoadjuvant\" OR TITLE_ABS:\"resectable\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 317,
+        "returned": 317
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:33:49.161754+00:00",
-        "query": "((\"pancreatic cancer\"[Title/Abstract] OR \"pancreatic adenocarcinoma\"[Title/Abstract]) AND (\"neoadjuvant\"[Title/Abstract] OR \"resectable\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:20.995875+00:00",
+        "query": "((\"pancreatic cancer\"[Title/Abstract] OR \"pancreatic adenocarcinoma\"[Title/Abstract]) AND (\"neoadjuvant\"[Title/Abstract] OR \"resectable\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 425,
-        "returned": 425
+        "hit_count": 549,
+        "returned": 549
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "胰腺外科",
@@ -2024,19 +2024,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:35:05.376146+00:00",
-        "query": "((TITLE_ABS:\"pancreatic\") AND (TITLE_ABS:\"IPMN\" OR TITLE_ABS:\"cystic neoplasm\" OR TITLE_ABS:\"neuroendocrine\") AND (TITLE_ABS:\"guideline\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:11:24.733007+00:00",
+        "query": "((TITLE_ABS:\"pancreatic\") AND (TITLE_ABS:\"IPMN\" OR TITLE_ABS:\"cystic neoplasm\" OR TITLE_ABS:\"neuroendocrine\") AND (TITLE_ABS:\"guideline\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 156,
-        "returned": 156
+        "hit_count": 138,
+        "returned": 138
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:35:07.415276+00:00",
-        "query": "((\"pancreatic\"[Title/Abstract]) AND (\"IPMN\"[Title/Abstract] OR \"cystic neoplasm\"[Title/Abstract] OR \"neuroendocrine\"[Title/Abstract]) AND (\"guideline\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:27.617411+00:00",
+        "query": "((\"pancreatic\"[Title/Abstract]) AND (\"IPMN\"[Title/Abstract] OR \"cystic neoplasm\"[Title/Abstract] OR \"neuroendocrine\"[Title/Abstract]) AND (\"guideline\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 160,
-        "returned": 160
+        "hit_count": 248,
+        "returned": 248
       }
     ],
     "gap": ""
@@ -2052,19 +2052,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:35:05.376146+00:00",
-        "query": "((TITLE_ABS:\"pancreatic\") AND (TITLE_ABS:\"IPMN\" OR TITLE_ABS:\"cystic neoplasm\" OR TITLE_ABS:\"neuroendocrine\") AND (TITLE_ABS:\"guideline\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:11:24.733007+00:00",
+        "query": "((TITLE_ABS:\"pancreatic\") AND (TITLE_ABS:\"IPMN\" OR TITLE_ABS:\"cystic neoplasm\" OR TITLE_ABS:\"neuroendocrine\") AND (TITLE_ABS:\"guideline\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 156,
-        "returned": 156
+        "hit_count": 138,
+        "returned": 138
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:35:07.415276+00:00",
-        "query": "((\"pancreatic\"[Title/Abstract]) AND (\"IPMN\"[Title/Abstract] OR \"cystic neoplasm\"[Title/Abstract] OR \"neuroendocrine\"[Title/Abstract]) AND (\"guideline\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:27.617411+00:00",
+        "query": "((\"pancreatic\"[Title/Abstract]) AND (\"IPMN\"[Title/Abstract] OR \"cystic neoplasm\"[Title/Abstract] OR \"neuroendocrine\"[Title/Abstract]) AND (\"guideline\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 160,
-        "returned": 160
+        "hit_count": 248,
+        "returned": 248
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -2080,19 +2080,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:35:05.376146+00:00",
-        "query": "((TITLE_ABS:\"pancreatic\") AND (TITLE_ABS:\"IPMN\" OR TITLE_ABS:\"cystic neoplasm\" OR TITLE_ABS:\"neuroendocrine\") AND (TITLE_ABS:\"guideline\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:11:24.733007+00:00",
+        "query": "((TITLE_ABS:\"pancreatic\") AND (TITLE_ABS:\"IPMN\" OR TITLE_ABS:\"cystic neoplasm\" OR TITLE_ABS:\"neuroendocrine\") AND (TITLE_ABS:\"guideline\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"resection\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 156,
-        "returned": 156
+        "hit_count": 138,
+        "returned": 138
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:35:07.415276+00:00",
-        "query": "((\"pancreatic\"[Title/Abstract]) AND (\"IPMN\"[Title/Abstract] OR \"cystic neoplasm\"[Title/Abstract] OR \"neuroendocrine\"[Title/Abstract]) AND (\"guideline\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:27.617411+00:00",
+        "query": "((\"pancreatic\"[Title/Abstract]) AND (\"IPMN\"[Title/Abstract] OR \"cystic neoplasm\"[Title/Abstract] OR \"neuroendocrine\"[Title/Abstract]) AND (\"guideline\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"resection\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 160,
-        "returned": 160
+        "hit_count": 248,
+        "returned": 248
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -2130,19 +2130,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:36:05.045626+00:00",
-        "query": "((TITLE_ABS:\"pancreatitis\") AND (TITLE_ABS:\"necrosectomy\" OR TITLE_ABS:\"drainage\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"step-up\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:11:39.099371+00:00",
+        "query": "((TITLE_ABS:\"pancreatitis\") AND (TITLE_ABS:\"necrosectomy\" OR TITLE_ABS:\"drainage\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"step-up\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 238,
-        "returned": 238
+        "hit_count": 191,
+        "returned": 191
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:36:06.923302+00:00",
-        "query": "((\"pancreatitis\"[Title/Abstract]) AND (\"necrosectomy\"[Title/Abstract] OR \"drainage\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"step-up\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:41.095581+00:00",
+        "query": "((\"pancreatitis\"[Title/Abstract]) AND (\"necrosectomy\"[Title/Abstract] OR \"drainage\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"step-up\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 245,
-        "returned": 245
+        "hit_count": 223,
+        "returned": 223
       }
     ],
     "gap": ""
@@ -2158,19 +2158,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:36:05.045626+00:00",
-        "query": "((TITLE_ABS:\"pancreatitis\") AND (TITLE_ABS:\"necrosectomy\" OR TITLE_ABS:\"drainage\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"step-up\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:11:39.099371+00:00",
+        "query": "((TITLE_ABS:\"pancreatitis\") AND (TITLE_ABS:\"necrosectomy\" OR TITLE_ABS:\"drainage\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"step-up\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 238,
-        "returned": 238
+        "hit_count": 191,
+        "returned": 191
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:36:06.923302+00:00",
-        "query": "((\"pancreatitis\"[Title/Abstract]) AND (\"necrosectomy\"[Title/Abstract] OR \"drainage\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"step-up\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:41.095581+00:00",
+        "query": "((\"pancreatitis\"[Title/Abstract]) AND (\"necrosectomy\"[Title/Abstract] OR \"drainage\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"step-up\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 245,
-        "returned": 245
+        "hit_count": 223,
+        "returned": 223
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -2186,19 +2186,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:36:05.045626+00:00",
-        "query": "((TITLE_ABS:\"pancreatitis\") AND (TITLE_ABS:\"necrosectomy\" OR TITLE_ABS:\"drainage\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"step-up\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:11:39.099371+00:00",
+        "query": "((TITLE_ABS:\"pancreatitis\") AND (TITLE_ABS:\"necrosectomy\" OR TITLE_ABS:\"drainage\" OR TITLE_ABS:\"surgery\" OR TITLE_ABS:\"step-up\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 238,
-        "returned": 238
+        "hit_count": 191,
+        "returned": 191
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:36:06.923302+00:00",
-        "query": "((\"pancreatitis\"[Title/Abstract]) AND (\"necrosectomy\"[Title/Abstract] OR \"drainage\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"step-up\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:41.095581+00:00",
+        "query": "((\"pancreatitis\"[Title/Abstract]) AND (\"necrosectomy\"[Title/Abstract] OR \"drainage\"[Title/Abstract] OR \"surgery\"[Title/Abstract] OR \"step-up\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 245,
-        "returned": 245
+        "hit_count": 223,
+        "returned": 223
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -2236,19 +2236,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:36:23.966333+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"indocyanine\" OR TITLE_ABS:\"navigation\" OR TITLE_ABS:\"intraoperative ultrasound\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:11:56.941083+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"indocyanine\" OR TITLE_ABS:\"navigation\" OR TITLE_ABS:\"intraoperative ultrasound\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 54,
-        "returned": 54
+        "hit_count": 46,
+        "returned": 46
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:36:25.180242+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"indocyanine\"[Title/Abstract] OR \"navigation\"[Title/Abstract] OR \"intraoperative ultrasound\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:59.099147+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"indocyanine\"[Title/Abstract] OR \"navigation\"[Title/Abstract] OR \"intraoperative ultrasound\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 57,
-        "returned": 57
+        "hit_count": 55,
+        "returned": 55
       }
     ],
     "gap": ""
@@ -2264,19 +2264,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:36:23.966333+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"indocyanine\" OR TITLE_ABS:\"navigation\" OR TITLE_ABS:\"intraoperative ultrasound\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:11:56.941083+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"indocyanine\" OR TITLE_ABS:\"navigation\" OR TITLE_ABS:\"intraoperative ultrasound\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 54,
-        "returned": 54
+        "hit_count": 46,
+        "returned": 46
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:36:25.180242+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"indocyanine\"[Title/Abstract] OR \"navigation\"[Title/Abstract] OR \"intraoperative ultrasound\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:59.099147+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"indocyanine\"[Title/Abstract] OR \"navigation\"[Title/Abstract] OR \"intraoperative ultrasound\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 57,
-        "returned": 57
+        "hit_count": 55,
+        "returned": 55
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -2292,19 +2292,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:36:23.966333+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"indocyanine\" OR TITLE_ABS:\"navigation\" OR TITLE_ABS:\"intraoperative ultrasound\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:11:56.941083+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"cholecystectomy\" OR TITLE_ABS:\"pancreatectomy\") AND (TITLE_ABS:\"indocyanine\" OR TITLE_ABS:\"navigation\" OR TITLE_ABS:\"intraoperative ultrasound\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 54,
-        "returned": 54
+        "hit_count": 46,
+        "returned": 46
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:36:25.180242+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"indocyanine\"[Title/Abstract] OR \"navigation\"[Title/Abstract] OR \"intraoperative ultrasound\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:11:59.099147+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract]) AND (\"indocyanine\"[Title/Abstract] OR \"navigation\"[Title/Abstract] OR \"intraoperative ultrasound\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 57,
-        "returned": 57
+        "hit_count": 55,
+        "returned": 55
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -2342,22 +2342,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:36:40.713594+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"liver surgery\") AND (TITLE_ABS:\"enhanced recovery\" OR TITLE_ABS:\"nutrition\" OR TITLE_ABS:\"prehabilitation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": true,
-        "hit_count": 34,
-        "returned": 34
+        "searched_at": "2026-11-30T10:13:10.286737+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"liver surgery\") AND (TITLE_ABS:\"enhanced recovery\" OR TITLE_ABS:\"nutrition\" OR TITLE_ABS:\"prehabilitation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
+        "complete": false,
+        "hit_count": null,
+        "returned": 0
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:36:42.097556+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract]) AND (\"enhanced recovery\"[Title/Abstract] OR \"nutrition\"[Title/Abstract] OR \"prehabilitation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:13:12.378693+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract]) AND (\"enhanced recovery\"[Title/Abstract] OR \"nutrition\"[Title/Abstract] OR \"prehabilitation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 39,
-        "returned": 39
+        "hit_count": 34,
+        "returned": 34
       }
     ],
-    "gap": ""
+    "gap": " 部分查询分页或请求未完成。"
   },
   {
     "organ": "共同技术与围手术期",
@@ -2370,22 +2370,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:36:40.713594+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"liver surgery\") AND (TITLE_ABS:\"enhanced recovery\" OR TITLE_ABS:\"nutrition\" OR TITLE_ABS:\"prehabilitation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": true,
-        "hit_count": 34,
-        "returned": 34
+        "searched_at": "2026-11-30T10:13:10.286737+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"liver surgery\") AND (TITLE_ABS:\"enhanced recovery\" OR TITLE_ABS:\"nutrition\" OR TITLE_ABS:\"prehabilitation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
+        "complete": false,
+        "hit_count": null,
+        "returned": 0
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:36:42.097556+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract]) AND (\"enhanced recovery\"[Title/Abstract] OR \"nutrition\"[Title/Abstract] OR \"prehabilitation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:13:12.378693+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract]) AND (\"enhanced recovery\"[Title/Abstract] OR \"nutrition\"[Title/Abstract] OR \"prehabilitation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 39,
-        "returned": 39
+        "hit_count": 34,
+        "returned": 34
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。"
+    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
   },
   {
     "organ": "共同技术与围手术期",
@@ -2398,22 +2398,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:36:40.713594+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"liver surgery\") AND (TITLE_ABS:\"enhanced recovery\" OR TITLE_ABS:\"nutrition\" OR TITLE_ABS:\"prehabilitation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": true,
-        "hit_count": 34,
-        "returned": 34
+        "searched_at": "2026-11-30T10:13:10.286737+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"liver surgery\") AND (TITLE_ABS:\"enhanced recovery\" OR TITLE_ABS:\"nutrition\" OR TITLE_ABS:\"prehabilitation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
+        "complete": false,
+        "hit_count": null,
+        "returned": 0
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:36:42.097556+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract]) AND (\"enhanced recovery\"[Title/Abstract] OR \"nutrition\"[Title/Abstract] OR \"prehabilitation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:13:12.378693+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"liver surgery\"[Title/Abstract]) AND (\"enhanced recovery\"[Title/Abstract] OR \"nutrition\"[Title/Abstract] OR \"prehabilitation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 39,
-        "returned": 39
+        "hit_count": 34,
+        "returned": 34
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
   },
   {
     "organ": "共同技术与围手术期",
@@ -2448,19 +2448,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:37:31.645928+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreatectomy\" OR TITLE_ABS:\"postpancreatectomy\" OR TITLE_ABS:\"posthepatectomy\") AND (TITLE_ABS:\"complication\" OR TITLE_ABS:\"ISGLS\" OR TITLE_ABS:\"ISGPS\" OR TITLE_ABS:\"postoperative hemorrhage\" OR TITLE_ABS:\"hemorrhage\" OR TITLE_ABS:\"definition\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:14:41.213898+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreatectomy\" OR TITLE_ABS:\"postpancreatectomy\" OR TITLE_ABS:\"posthepatectomy\") AND (TITLE_ABS:\"complication\" OR TITLE_ABS:\"ISGLS\" OR TITLE_ABS:\"ISGPS\" OR TITLE_ABS:\"postoperative hemorrhage\" OR TITLE_ABS:\"hemorrhage\" OR TITLE_ABS:\"definition\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 203,
-        "returned": 203
+        "hit_count": 162,
+        "returned": 162
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:37:33.449720+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract] OR \"postpancreatectomy\"[Title/Abstract] OR \"posthepatectomy\"[Title/Abstract]) AND (\"complication\"[Title/Abstract] OR \"ISGLS\"[Title/Abstract] OR \"ISGPS\"[Title/Abstract] OR \"postoperative hemorrhage\"[Title/Abstract] OR \"hemorrhage\"[Title/Abstract] OR \"definition\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:14:43.051566+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract] OR \"postpancreatectomy\"[Title/Abstract] OR \"posthepatectomy\"[Title/Abstract]) AND (\"complication\"[Title/Abstract] OR \"ISGLS\"[Title/Abstract] OR \"ISGPS\"[Title/Abstract] OR \"postoperative hemorrhage\"[Title/Abstract] OR \"hemorrhage\"[Title/Abstract] OR \"definition\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 224,
-        "returned": 224
+        "hit_count": 214,
+        "returned": 214
       }
     ],
     "gap": ""
@@ -2476,19 +2476,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:37:31.645928+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreatectomy\" OR TITLE_ABS:\"postpancreatectomy\" OR TITLE_ABS:\"posthepatectomy\") AND (TITLE_ABS:\"complication\" OR TITLE_ABS:\"ISGLS\" OR TITLE_ABS:\"ISGPS\" OR TITLE_ABS:\"postoperative hemorrhage\" OR TITLE_ABS:\"hemorrhage\" OR TITLE_ABS:\"definition\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:14:41.213898+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreatectomy\" OR TITLE_ABS:\"postpancreatectomy\" OR TITLE_ABS:\"posthepatectomy\") AND (TITLE_ABS:\"complication\" OR TITLE_ABS:\"ISGLS\" OR TITLE_ABS:\"ISGPS\" OR TITLE_ABS:\"postoperative hemorrhage\" OR TITLE_ABS:\"hemorrhage\" OR TITLE_ABS:\"definition\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 203,
-        "returned": 203
+        "hit_count": 162,
+        "returned": 162
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:37:33.449720+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract] OR \"postpancreatectomy\"[Title/Abstract] OR \"posthepatectomy\"[Title/Abstract]) AND (\"complication\"[Title/Abstract] OR \"ISGLS\"[Title/Abstract] OR \"ISGPS\"[Title/Abstract] OR \"postoperative hemorrhage\"[Title/Abstract] OR \"hemorrhage\"[Title/Abstract] OR \"definition\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:14:43.051566+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract] OR \"postpancreatectomy\"[Title/Abstract] OR \"posthepatectomy\"[Title/Abstract]) AND (\"complication\"[Title/Abstract] OR \"ISGLS\"[Title/Abstract] OR \"ISGPS\"[Title/Abstract] OR \"postoperative hemorrhage\"[Title/Abstract] OR \"hemorrhage\"[Title/Abstract] OR \"definition\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 224,
-        "returned": 224
+        "hit_count": 214,
+        "returned": 214
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -2504,19 +2504,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:37:31.645928+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreatectomy\" OR TITLE_ABS:\"postpancreatectomy\" OR TITLE_ABS:\"posthepatectomy\") AND (TITLE_ABS:\"complication\" OR TITLE_ABS:\"ISGLS\" OR TITLE_ABS:\"ISGPS\" OR TITLE_ABS:\"postoperative hemorrhage\" OR TITLE_ABS:\"hemorrhage\" OR TITLE_ABS:\"definition\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:14:41.213898+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreatectomy\" OR TITLE_ABS:\"postpancreatectomy\" OR TITLE_ABS:\"posthepatectomy\") AND (TITLE_ABS:\"complication\" OR TITLE_ABS:\"ISGLS\" OR TITLE_ABS:\"ISGPS\" OR TITLE_ABS:\"postoperative hemorrhage\" OR TITLE_ABS:\"hemorrhage\" OR TITLE_ABS:\"definition\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 203,
-        "returned": 203
+        "hit_count": 162,
+        "returned": 162
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:37:33.449720+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract] OR \"postpancreatectomy\"[Title/Abstract] OR \"posthepatectomy\"[Title/Abstract]) AND (\"complication\"[Title/Abstract] OR \"ISGLS\"[Title/Abstract] OR \"ISGPS\"[Title/Abstract] OR \"postoperative hemorrhage\"[Title/Abstract] OR \"hemorrhage\"[Title/Abstract] OR \"definition\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:14:43.051566+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreatectomy\"[Title/Abstract] OR \"postpancreatectomy\"[Title/Abstract] OR \"posthepatectomy\"[Title/Abstract]) AND (\"complication\"[Title/Abstract] OR \"ISGLS\"[Title/Abstract] OR \"ISGPS\"[Title/Abstract] OR \"postoperative hemorrhage\"[Title/Abstract] OR \"hemorrhage\"[Title/Abstract] OR \"definition\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 224,
-        "returned": 224
+        "hit_count": 214,
+        "returned": 214
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -2554,19 +2554,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:37:38.528765+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"cholecystectomy\") AND (TITLE_ABS:\"learning curve\" OR TITLE_ABS:\"benchmark\" OR TITLE_ABS:\"quality indicator\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:15:49.710221+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"cholecystectomy\") AND (TITLE_ABS:\"learning curve\" OR TITLE_ABS:\"benchmark\" OR TITLE_ABS:\"quality indicator\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 45,
-        "returned": 45
+        "hit_count": 36,
+        "returned": 36
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:37:39.802454+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract]) AND (\"learning curve\"[Title/Abstract] OR \"benchmark\"[Title/Abstract] OR \"quality indicator\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:15:50.933723+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract]) AND (\"learning curve\"[Title/Abstract] OR \"benchmark\"[Title/Abstract] OR \"quality indicator\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 53,
-        "returned": 53
+        "hit_count": 36,
+        "returned": 36
       }
     ],
     "gap": ""
@@ -2582,19 +2582,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:37:38.528765+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"cholecystectomy\") AND (TITLE_ABS:\"learning curve\" OR TITLE_ABS:\"benchmark\" OR TITLE_ABS:\"quality indicator\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:15:49.710221+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"cholecystectomy\") AND (TITLE_ABS:\"learning curve\" OR TITLE_ABS:\"benchmark\" OR TITLE_ABS:\"quality indicator\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 45,
-        "returned": 45
+        "hit_count": 36,
+        "returned": 36
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:37:39.802454+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract]) AND (\"learning curve\"[Title/Abstract] OR \"benchmark\"[Title/Abstract] OR \"quality indicator\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:15:50.933723+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract]) AND (\"learning curve\"[Title/Abstract] OR \"benchmark\"[Title/Abstract] OR \"quality indicator\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 53,
-        "returned": 53
+        "hit_count": 36,
+        "returned": 36
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -2610,19 +2610,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:37:38.528765+00:00",
-        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"cholecystectomy\") AND (TITLE_ABS:\"learning curve\" OR TITLE_ABS:\"benchmark\" OR TITLE_ABS:\"quality indicator\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:15:49.710221+00:00",
+        "query": "((TITLE_ABS:\"hepatectomy\" OR TITLE_ABS:\"pancreaticoduodenectomy\" OR TITLE_ABS:\"cholecystectomy\") AND (TITLE_ABS:\"learning curve\" OR TITLE_ABS:\"benchmark\" OR TITLE_ABS:\"quality indicator\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 45,
-        "returned": 45
+        "hit_count": 36,
+        "returned": 36
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:37:39.802454+00:00",
-        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract]) AND (\"learning curve\"[Title/Abstract] OR \"benchmark\"[Title/Abstract] OR \"quality indicator\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:15:50.933723+00:00",
+        "query": "((\"hepatectomy\"[Title/Abstract] OR \"pancreaticoduodenectomy\"[Title/Abstract] OR \"cholecystectomy\"[Title/Abstract]) AND (\"learning curve\"[Title/Abstract] OR \"benchmark\"[Title/Abstract] OR \"quality indicator\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 53,
-        "returned": 53
+        "hit_count": 36,
+        "returned": 36
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -2660,22 +2660,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:40:36.935356+00:00",
+        "searched_at": "2026-11-30T10:19:37.956354+00:00",
         "query": "((TITLE_ABS:\"liver transplantation\" OR TITLE_ABS:\"liver transplant\" OR TITLE_ABS:\"living donor hepatectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": 1696,
-        "returned": 200
+        "complete": true,
+        "hit_count": 1575,
+        "returned": 1579
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:40:42.795458+00:00",
-        "query": "((\"liver transplantation\"[Title/Abstract] OR \"liver transplant\"[Title/Abstract] OR \"living donor hepatectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:20:32.426685+00:00",
+        "query": "((\"liver transplantation\"[Title/Abstract] OR \"liver transplant\"[Title/Abstract] OR \"living donor hepatectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 1769,
-        "returned": 1769
+        "hit_count": 5691,
+        "returned": 5691
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "移植及扩展专题",
@@ -2688,22 +2688,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:40:36.935356+00:00",
+        "searched_at": "2026-11-30T10:19:37.956354+00:00",
         "query": "((TITLE_ABS:\"liver transplantation\" OR TITLE_ABS:\"liver transplant\" OR TITLE_ABS:\"living donor hepatectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": 1696,
-        "returned": 200
+        "complete": true,
+        "hit_count": 1575,
+        "returned": 1579
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:40:42.795458+00:00",
-        "query": "((\"liver transplantation\"[Title/Abstract] OR \"liver transplant\"[Title/Abstract] OR \"living donor hepatectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:20:32.426685+00:00",
+        "query": "((\"liver transplantation\"[Title/Abstract] OR \"liver transplant\"[Title/Abstract] OR \"living donor hepatectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 1769,
-        "returned": 1769
+        "hit_count": 5691,
+        "returned": 5691
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "移植及扩展专题",
@@ -2716,22 +2716,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:40:36.935356+00:00",
+        "searched_at": "2026-11-30T10:19:37.956354+00:00",
         "query": "((TITLE_ABS:\"liver transplantation\" OR TITLE_ABS:\"liver transplant\" OR TITLE_ABS:\"living donor hepatectomy\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": 1696,
-        "returned": 200
+        "complete": true,
+        "hit_count": 1575,
+        "returned": 1579
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:40:42.795458+00:00",
-        "query": "((\"liver transplantation\"[Title/Abstract] OR \"liver transplant\"[Title/Abstract] OR \"living donor hepatectomy\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:20:32.426685+00:00",
+        "query": "((\"liver transplantation\"[Title/Abstract] OR \"liver transplant\"[Title/Abstract] OR \"living donor hepatectomy\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 1769,
-        "returned": 1769
+        "hit_count": 5691,
+        "returned": 5691
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "移植及扩展专题",
@@ -2766,19 +2766,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:41:12.557751+00:00",
-        "query": "((TITLE_ABS:\"pancreas transplantation\" OR TITLE_ABS:\"pancreatic transplantation\" OR TITLE_ABS:\"islet autotransplantation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:20:53.277806+00:00",
+        "query": "((TITLE_ABS:\"pancreas transplantation\" OR TITLE_ABS:\"pancreatic transplantation\" OR TITLE_ABS:\"islet autotransplantation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 46,
-        "returned": 46
+        "hit_count": 52,
+        "returned": 52
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:41:14.358774+00:00",
-        "query": "((\"pancreas transplantation\"[Title/Abstract] OR \"pancreatic transplantation\"[Title/Abstract] OR \"islet autotransplantation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:20:55.606266+00:00",
+        "query": "((\"pancreas transplantation\"[Title/Abstract] OR \"pancreatic transplantation\"[Title/Abstract] OR \"islet autotransplantation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 51,
-        "returned": 51
+        "hit_count": 82,
+        "returned": 82
       }
     ],
     "gap": ""
@@ -2794,19 +2794,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:41:12.557751+00:00",
-        "query": "((TITLE_ABS:\"pancreas transplantation\" OR TITLE_ABS:\"pancreatic transplantation\" OR TITLE_ABS:\"islet autotransplantation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:20:53.277806+00:00",
+        "query": "((TITLE_ABS:\"pancreas transplantation\" OR TITLE_ABS:\"pancreatic transplantation\" OR TITLE_ABS:\"islet autotransplantation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 46,
-        "returned": 46
+        "hit_count": 52,
+        "returned": 52
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:41:14.358774+00:00",
-        "query": "((\"pancreas transplantation\"[Title/Abstract] OR \"pancreatic transplantation\"[Title/Abstract] OR \"islet autotransplantation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:20:55.606266+00:00",
+        "query": "((\"pancreas transplantation\"[Title/Abstract] OR \"pancreatic transplantation\"[Title/Abstract] OR \"islet autotransplantation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 51,
-        "returned": 51
+        "hit_count": 82,
+        "returned": 82
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -2822,19 +2822,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:41:12.557751+00:00",
-        "query": "((TITLE_ABS:\"pancreas transplantation\" OR TITLE_ABS:\"pancreatic transplantation\" OR TITLE_ABS:\"islet autotransplantation\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:20:53.277806+00:00",
+        "query": "((TITLE_ABS:\"pancreas transplantation\" OR TITLE_ABS:\"pancreatic transplantation\" OR TITLE_ABS:\"islet autotransplantation\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 46,
-        "returned": 46
+        "hit_count": 52,
+        "returned": 52
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:41:14.358774+00:00",
-        "query": "((\"pancreas transplantation\"[Title/Abstract] OR \"pancreatic transplantation\"[Title/Abstract] OR \"islet autotransplantation\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:20:55.606266+00:00",
+        "query": "((\"pancreas transplantation\"[Title/Abstract] OR \"pancreatic transplantation\"[Title/Abstract] OR \"islet autotransplantation\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 51,
-        "returned": 51
+        "hit_count": 82,
+        "returned": 82
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -2872,19 +2872,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:42:05.038388+00:00",
-        "query": "((TITLE_ABS:\"biliary atresia\" OR TITLE_ABS:\"choledochal cyst\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:20:57.754154+00:00",
+        "query": "((TITLE_ABS:\"biliary atresia\" OR TITLE_ABS:\"choledochal cyst\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 93,
-        "returned": 93
+        "hit_count": 72,
+        "returned": 72
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:42:06.294718+00:00",
-        "query": "((\"biliary atresia\"[Title/Abstract] OR \"choledochal cyst\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:20:59.861627+00:00",
+        "query": "((\"biliary atresia\"[Title/Abstract] OR \"choledochal cyst\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 101,
-        "returned": 101
+        "hit_count": 74,
+        "returned": 74
       }
     ],
     "gap": ""
@@ -2900,19 +2900,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:42:05.038388+00:00",
-        "query": "((TITLE_ABS:\"biliary atresia\" OR TITLE_ABS:\"choledochal cyst\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:20:57.754154+00:00",
+        "query": "((TITLE_ABS:\"biliary atresia\" OR TITLE_ABS:\"choledochal cyst\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 93,
-        "returned": 93
+        "hit_count": 72,
+        "returned": 72
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:42:06.294718+00:00",
-        "query": "((\"biliary atresia\"[Title/Abstract] OR \"choledochal cyst\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:20:59.861627+00:00",
+        "query": "((\"biliary atresia\"[Title/Abstract] OR \"choledochal cyst\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 101,
-        "returned": 101
+        "hit_count": 74,
+        "returned": 74
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -2928,19 +2928,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:42:05.038388+00:00",
-        "query": "((TITLE_ABS:\"biliary atresia\" OR TITLE_ABS:\"choledochal cyst\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:20:57.754154+00:00",
+        "query": "((TITLE_ABS:\"biliary atresia\" OR TITLE_ABS:\"choledochal cyst\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 93,
-        "returned": 93
+        "hit_count": 72,
+        "returned": 72
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:42:06.294718+00:00",
-        "query": "((\"biliary atresia\"[Title/Abstract] OR \"choledochal cyst\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:20:59.861627+00:00",
+        "query": "((\"biliary atresia\"[Title/Abstract] OR \"choledochal cyst\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 101,
-        "returned": 101
+        "hit_count": 74,
+        "returned": 74
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
@@ -2978,22 +2978,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:43:13.143949+00:00",
+        "searched_at": "2026-11-30T10:22:16.571326+00:00",
         "query": "((TITLE_ABS:\"biliary\" OR TITLE_ABS:\"liver\" OR TITLE_ABS:\"pancreatic\") AND (TITLE_ABS:\"ablation\" OR TITLE_ABS:\"interventional\" OR TITLE_ABS:\"endoscopic drainage\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 672,
+        "returned": 672
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:43:16.752766+00:00",
-        "query": "((\"biliary\"[Title/Abstract] OR \"liver\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract]) AND (\"ablation\"[Title/Abstract] OR \"interventional\"[Title/Abstract] OR \"endoscopic drainage\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:22:31.499854+00:00",
+        "query": "((\"biliary\"[Title/Abstract] OR \"liver\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract]) AND (\"ablation\"[Title/Abstract] OR \"interventional\"[Title/Abstract] OR \"endoscopic drainage\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 821,
-        "returned": 821
+        "hit_count": 1721,
+        "returned": 1721
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "移植及扩展专题",
@@ -3006,22 +3006,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:43:13.143949+00:00",
+        "searched_at": "2026-11-30T10:22:16.571326+00:00",
         "query": "((TITLE_ABS:\"biliary\" OR TITLE_ABS:\"liver\" OR TITLE_ABS:\"pancreatic\") AND (TITLE_ABS:\"ablation\" OR TITLE_ABS:\"interventional\" OR TITLE_ABS:\"endoscopic drainage\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 672,
+        "returned": 672
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:43:16.752766+00:00",
-        "query": "((\"biliary\"[Title/Abstract] OR \"liver\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract]) AND (\"ablation\"[Title/Abstract] OR \"interventional\"[Title/Abstract] OR \"endoscopic drainage\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:22:31.499854+00:00",
+        "query": "((\"biliary\"[Title/Abstract] OR \"liver\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract]) AND (\"ablation\"[Title/Abstract] OR \"interventional\"[Title/Abstract] OR \"endoscopic drainage\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 821,
-        "returned": 821
+        "hit_count": 1721,
+        "returned": 1721
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "移植及扩展专题",
@@ -3034,22 +3034,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:43:13.143949+00:00",
+        "searched_at": "2026-11-30T10:22:16.571326+00:00",
         "query": "((TITLE_ABS:\"biliary\" OR TITLE_ABS:\"liver\" OR TITLE_ABS:\"pancreatic\") AND (TITLE_ABS:\"ablation\" OR TITLE_ABS:\"interventional\" OR TITLE_ABS:\"endoscopic drainage\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
+        "complete": true,
+        "hit_count": 672,
+        "returned": 672
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:43:16.752766+00:00",
-        "query": "((\"biliary\"[Title/Abstract] OR \"liver\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract]) AND (\"ablation\"[Title/Abstract] OR \"interventional\"[Title/Abstract] OR \"endoscopic drainage\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:22:31.499854+00:00",
+        "query": "((\"biliary\"[Title/Abstract] OR \"liver\"[Title/Abstract] OR \"pancreatic\"[Title/Abstract]) AND (\"ablation\"[Title/Abstract] OR \"interventional\"[Title/Abstract] OR \"endoscopic drainage\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 821,
-        "returned": 821
+        "hit_count": 1721,
+        "returned": 1721
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "移植及扩展专题",
@@ -3084,22 +3084,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:44:29.851225+00:00",
+        "searched_at": "2026-11-30T10:22:58.104805+00:00",
         "query": "((TITLE_ABS:\"liver trauma\" OR TITLE_ABS:\"pancreatic trauma\" OR TITLE_ABS:\"duodenal trauma\" OR TITLE_ABS:\"pancreatic injury\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
-      },
-      {
-        "source": "PubMed",
-        "searched_at": "2026-11-23T09:44:31.738298+00:00",
-        "query": "((\"liver trauma\"[Title/Abstract] OR \"pancreatic trauma\"[Title/Abstract] OR \"duodenal trauma\"[Title/Abstract] OR \"pancreatic injury\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
         "complete": true,
         "hit_count": 29,
         "returned": 29
+      },
+      {
+        "source": "PubMed",
+        "searched_at": "2026-11-30T10:23:00.156492+00:00",
+        "query": "((\"liver trauma\"[Title/Abstract] OR \"pancreatic trauma\"[Title/Abstract] OR \"duodenal trauma\"[Title/Abstract] OR \"pancreatic injury\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
+        "complete": true,
+        "hit_count": 28,
+        "returned": 28
       }
     ],
-    "gap": " 部分查询分页或请求未完成。"
+    "gap": ""
   },
   {
     "organ": "移植及扩展专题",
@@ -3112,22 +3112,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:44:29.851225+00:00",
+        "searched_at": "2026-11-30T10:22:58.104805+00:00",
         "query": "((TITLE_ABS:\"liver trauma\" OR TITLE_ABS:\"pancreatic trauma\" OR TITLE_ABS:\"duodenal trauma\" OR TITLE_ABS:\"pancreatic injury\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
-      },
-      {
-        "source": "PubMed",
-        "searched_at": "2026-11-23T09:44:31.738298+00:00",
-        "query": "((\"liver trauma\"[Title/Abstract] OR \"pancreatic trauma\"[Title/Abstract] OR \"duodenal trauma\"[Title/Abstract] OR \"pancreatic injury\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
         "complete": true,
         "hit_count": 29,
         "returned": 29
+      },
+      {
+        "source": "PubMed",
+        "searched_at": "2026-11-30T10:23:00.156492+00:00",
+        "query": "((\"liver trauma\"[Title/Abstract] OR \"pancreatic trauma\"[Title/Abstract] OR \"duodenal trauma\"[Title/Abstract] OR \"pancreatic injury\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
+        "complete": true,
+        "hit_count": 28,
+        "returned": 28
       }
     ],
-    "gap": "综述历史检索以系统综述为重点。 部分查询分页或请求未完成。"
+    "gap": "综述历史检索以系统综述为重点。"
   },
   {
     "organ": "移植及扩展专题",
@@ -3140,22 +3140,22 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:44:29.851225+00:00",
+        "searched_at": "2026-11-30T10:22:58.104805+00:00",
         "query": "((TITLE_ABS:\"liver trauma\" OR TITLE_ABS:\"pancreatic trauma\" OR TITLE_ABS:\"duodenal trauma\" OR TITLE_ABS:\"pancreatic injury\") AND (TITLE_ABS:\"surgery\" OR TITLE_ABS:\"surgical\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
-        "complete": false,
-        "hit_count": null,
-        "returned": 0
-      },
-      {
-        "source": "PubMed",
-        "searched_at": "2026-11-23T09:44:31.738298+00:00",
-        "query": "((\"liver trauma\"[Title/Abstract] OR \"pancreatic trauma\"[Title/Abstract] OR \"duodenal trauma\"[Title/Abstract] OR \"pancreatic injury\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
         "complete": true,
         "hit_count": 29,
         "returned": 29
+      },
+      {
+        "source": "PubMed",
+        "searched_at": "2026-11-30T10:23:00.156492+00:00",
+        "query": "((\"liver trauma\"[Title/Abstract] OR \"pancreatic trauma\"[Title/Abstract] OR \"duodenal trauma\"[Title/Abstract] OR \"pancreatic injury\"[Title/Abstract]) AND (\"surgery\"[Title/Abstract] OR \"surgical\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
+        "complete": true,
+        "hit_count": 28,
+        "returned": 28
       }
     ],
-    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。 部分查询分页或请求未完成。"
+    "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"
   },
   {
     "organ": "移植及扩展专题",
@@ -3190,19 +3190,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:45:38.608828+00:00",
-        "query": "((TITLE_ABS:\"pancreatic surgery\" OR TITLE_ABS:\"pancreas surgery\") AND (TITLE_ABS:\"minimally invasive\" OR TITLE_ABS:\"guideline\" OR TITLE_ABS:\"consensus\" OR TITLE_ABS:\"laparoscopic\" OR TITLE_ABS:\"robotic\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:23:06.906430+00:00",
+        "query": "((TITLE_ABS:\"pancreatic surgery\" OR TITLE_ABS:\"pancreas surgery\") AND (TITLE_ABS:\"minimally invasive\" OR TITLE_ABS:\"guideline\" OR TITLE_ABS:\"consensus\" OR TITLE_ABS:\"laparoscopic\" OR TITLE_ABS:\"robotic\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 57,
-        "returned": 57
+        "hit_count": 42,
+        "returned": 42
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:45:39.887840+00:00",
-        "query": "((\"pancreatic surgery\"[Title/Abstract] OR \"pancreas surgery\"[Title/Abstract]) AND (\"minimally invasive\"[Title/Abstract] OR \"guideline\"[Title/Abstract] OR \"consensus\"[Title/Abstract] OR \"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:23:09.013658+00:00",
+        "query": "((\"pancreatic surgery\"[Title/Abstract] OR \"pancreas surgery\"[Title/Abstract]) AND (\"minimally invasive\"[Title/Abstract] OR \"guideline\"[Title/Abstract] OR \"consensus\"[Title/Abstract] OR \"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 79,
-        "returned": 79
+        "hit_count": 71,
+        "returned": 71
       }
     ],
     "gap": ""
@@ -3218,19 +3218,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:45:38.608828+00:00",
-        "query": "((TITLE_ABS:\"pancreatic surgery\" OR TITLE_ABS:\"pancreas surgery\") AND (TITLE_ABS:\"minimally invasive\" OR TITLE_ABS:\"guideline\" OR TITLE_ABS:\"consensus\" OR TITLE_ABS:\"laparoscopic\" OR TITLE_ABS:\"robotic\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:23:06.906430+00:00",
+        "query": "((TITLE_ABS:\"pancreatic surgery\" OR TITLE_ABS:\"pancreas surgery\") AND (TITLE_ABS:\"minimally invasive\" OR TITLE_ABS:\"guideline\" OR TITLE_ABS:\"consensus\" OR TITLE_ABS:\"laparoscopic\" OR TITLE_ABS:\"robotic\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 57,
-        "returned": 57
+        "hit_count": 42,
+        "returned": 42
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:45:39.887840+00:00",
-        "query": "((\"pancreatic surgery\"[Title/Abstract] OR \"pancreas surgery\"[Title/Abstract]) AND (\"minimally invasive\"[Title/Abstract] OR \"guideline\"[Title/Abstract] OR \"consensus\"[Title/Abstract] OR \"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:23:09.013658+00:00",
+        "query": "((\"pancreatic surgery\"[Title/Abstract] OR \"pancreas surgery\"[Title/Abstract]) AND (\"minimally invasive\"[Title/Abstract] OR \"guideline\"[Title/Abstract] OR \"consensus\"[Title/Abstract] OR \"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 79,
-        "returned": 79
+        "hit_count": 71,
+        "returned": 71
       }
     ],
     "gap": "综述历史检索以系统综述为重点。"
@@ -3246,19 +3246,19 @@
     "searches": [
       {
         "source": "Europe PMC",
-        "searched_at": "2026-11-23T09:45:38.608828+00:00",
-        "query": "((TITLE_ABS:\"pancreatic surgery\" OR TITLE_ABS:\"pancreas surgery\") AND (TITLE_ABS:\"minimally invasive\" OR TITLE_ABS:\"guideline\" OR TITLE_ABS:\"consensus\" OR TITLE_ABS:\"laparoscopic\" OR TITLE_ABS:\"robotic\")) AND SRC:MED AND (CREATION_DATE:[2026-10-26 TO 2026-11-23] OR UPDATE_DATE:[2026-10-26 TO 2026-11-23])",
+        "searched_at": "2026-11-30T10:23:06.906430+00:00",
+        "query": "((TITLE_ABS:\"pancreatic surgery\" OR TITLE_ABS:\"pancreas surgery\") AND (TITLE_ABS:\"minimally invasive\" OR TITLE_ABS:\"guideline\" OR TITLE_ABS:\"consensus\" OR TITLE_ABS:\"laparoscopic\" OR TITLE_ABS:\"robotic\")) AND SRC:MED AND (CREATION_DATE:[2026-11-02 TO 2026-11-30] OR UPDATE_DATE:[2026-11-02 TO 2026-11-30])",
         "complete": true,
-        "hit_count": 57,
-        "returned": 57
+        "hit_count": 42,
+        "returned": 42
       },
       {
         "source": "PubMed",
-        "searched_at": "2026-11-23T09:45:39.887840+00:00",
-        "query": "((\"pancreatic surgery\"[Title/Abstract] OR \"pancreas surgery\"[Title/Abstract]) AND (\"minimally invasive\"[Title/Abstract] OR \"guideline\"[Title/Abstract] OR \"consensus\"[Title/Abstract] OR \"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract])) AND (\"2026-10-26\"[EDAT] : \"2026-11-23\"[EDAT] OR \"2026-10-26\"[MDAT] : \"2026-11-23\"[MDAT])",
+        "searched_at": "2026-11-30T10:23:09.013658+00:00",
+        "query": "((\"pancreatic surgery\"[Title/Abstract] OR \"pancreas surgery\"[Title/Abstract]) AND (\"minimally invasive\"[Title/Abstract] OR \"guideline\"[Title/Abstract] OR \"consensus\"[Title/Abstract] OR \"laparoscopic\"[Title/Abstract] OR \"robotic\"[Title/Abstract])) AND (\"2026-11-02\"[EDAT] : \"2026-11-30\"[EDAT] OR \"2026-11-02\"[MDAT] : \"2026-11-30\"[MDAT])",
         "complete": true,
-        "hit_count": 79,
-        "returned": 79
+        "hit_count": 71,
+        "returned": 71
       }
     ],
     "gap": "原始研究历史检索以随机试验为重点，非随机原始研究仍有缺口。"

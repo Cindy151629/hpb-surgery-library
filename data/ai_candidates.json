@@ -1856,12 +1856,12 @@
     "doi": "10.3390/s26092695",
     "pmid": "42122417",
     "year": "2026",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42122417/",
+    "url": "https://europepmc.org/article/MED/42122417",
     "id": "HPBAI-CAND-911598b9404c8fbf",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:39:58.330322+00:00",
-    "last_seen": "2026-11-02T08:25:07.333546+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -2883,12 +2883,12 @@
     "doi": "10.1007/s00464-024-11331-7",
     "pmid": "39557646",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/39557646/",
+    "url": "https://europepmc.org/article/MED/39557646",
     "id": "HPBAI-CAND-079c3c76497e2d1c",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:39:58.330322+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -3014,12 +3014,12 @@
     "doi": "10.1007/s00464-023-10637-2",
     "pmid": "38216749",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38216749/",
+    "url": "https://europepmc.org/article/MED/38216749",
     "id": "HPBAI-CAND-02a83cd0cb865581",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:39:58.330322+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -3148,7 +3148,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:39:58.330322+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -3200,7 +3200,7 @@
       "entrez": "2025-9-23"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663993+00:00"
+    "checked_at": "2026-11-30T10:46:21.936440+00:00"
   },
   "HPBAI-CAND-7161240172557754": {
     "title": "Turning the Tide-Artificial Intelligence in the Evolving Landscape of Liver Cancer.",
@@ -20798,7 +20798,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:39:58.330322+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -20851,7 +20851,7 @@
       "pmc-release": "2017-4-11"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.633095+00:00"
+    "checked_at": "2026-11-30T10:46:22.626406+00:00"
   },
   "HPBAI-CAND-15d9d92353f1e9cd": {
     "title": "Potential of Radiomics, Dosiomics, and Dose Volume Histograms for Tumor Response Prediction in Hepatocellular Carcinoma following &lt;sup&gt;90&lt;/sup&gt;Y-SIRT.",
@@ -30675,7 +30675,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -30730,7 +30730,7 @@
       "pmc-release": "2026-7-15"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662393+00:00"
+    "checked_at": "2026-11-30T10:46:21.935363+00:00"
   },
   "HPBAI-CAND-8d658b9162adc179": {
     "title": "Applications of Reinforcement Learning for Autonomous Surgical Robotics: A Systematic Review.",
@@ -31187,7 +31187,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -31223,7 +31223,7 @@
       "entrez": "2026-2-19"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663408+00:00"
+    "checked_at": "2026-11-30T10:46:21.936060+00:00"
   },
   "HPBAI-CAND-b8ea4483fb761b40": {
     "title": "Intraoperative surgical anatomy through the eyes of artificial intelligence: the silent tutor.",
@@ -31546,7 +31546,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-09-15T11:21:05.466797+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -31574,7 +31574,8 @@
       }
     ],
     "article_types": [
-      "Journal Article"
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
     ],
     "corrections": [],
     "dates": {
@@ -31586,7 +31587,7 @@
       "pmc-release": "2025-12-8"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-09-15T11:21:32.505510+00:00"
+    "checked_at": "2026-11-30T10:46:19.012503+00:00"
   },
   "HPBAI-CAND-0b7cbe25d2919bdd": {
     "title": "Specialized foundation models for intelligent operating rooms.",
@@ -32415,7 +32416,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -32463,7 +32464,7 @@
       "entrez": "2026-5-25"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662896+00:00"
+    "checked_at": "2026-11-30T10:46:21.935713+00:00"
   },
   "HPBAI-CAND-c8536ca4fb7f1903": {
     "title": "Deep learning-based surgical phase recognition in laparoscopic cholecystectomy.",
@@ -33672,7 +33673,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -33720,7 +33721,7 @@
       "entrez": "2026-6-14"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662783+00:00"
+    "checked_at": "2026-11-30T10:46:21.935628+00:00"
   },
   "HPBAI-CAND-6bbb294064ca82e3": {
     "title": "Surgeons vs. Computer Vision: A comparative analysis on surgical phase recognition capabilities",
@@ -33801,7 +33802,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -33850,7 +33851,7 @@
       "entrez": "2026-2-18"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663447+00:00"
+    "checked_at": "2026-11-30T10:46:21.936090+00:00"
   },
   "HPBAI-CAND-59f280a047dea354": {
     "title": "A surgical activity model of laparoscopic cholecystectomy for co-operation with collaborative robots.",
@@ -33999,7 +34000,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -34055,7 +34056,7 @@
       "entrez": "2025-7-3"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664331+00:00"
+    "checked_at": "2026-11-30T10:46:21.936690+00:00"
   },
   "HPBAI-CAND-4cd3c751515f896d": {
     "title": "The Intraoperative Role of Artificial Intelligence Within General Surgery: A Systematic Review.",
@@ -35506,7 +35507,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -35543,7 +35544,7 @@
       "entrez": "2025-12-3"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663832+00:00"
+    "checked_at": "2026-11-30T10:46:21.936324+00:00"
   },
   "HPBAI-CAND-2f041732af019a4b": {
     "title": "Colour-Guided Surgery: A Conceptual Framework for Multimodal Intraoperative Visualisation-A Narrative Review.",
@@ -39618,12 +39619,12 @@
     "doi": "10.1007/s11548-022-02811-z",
     "pmid": "36542253",
     "year": "2023",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/36542253/",
+    "url": "https://europepmc.org/article/MED/36542253",
     "id": "HPBAI-CAND-c07f07ed68fecedc",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -40452,12 +40453,12 @@
     "doi": "10.1007/s00464-023-10482-3",
     "pmid": "37945709",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/37945709/",
+    "url": "https://europepmc.org/article/MED/37945709",
     "id": "HPBAI-CAND-f4502fbab2e2f915",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -41792,12 +41793,12 @@
     "doi": "10.1007/s00464-023-10306-4",
     "pmid": "37491657",
     "year": "2023",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/37491657/",
+    "url": "https://europepmc.org/article/MED/37491657",
     "id": "HPBAI-CAND-0d1de9da8ce633df",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -43998,7 +43999,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:44:51.355861+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -44053,7 +44054,7 @@
       "pmc-release": "2023-1-17"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.632434+00:00"
+    "checked_at": "2026-11-30T10:46:22.626221+00:00"
   },
   "HPBAI-CAND-cee5a08178f99630": {
     "title": "Digital pathology, deep learning, and cancer: a narrative review.",
@@ -57694,12 +57695,12 @@
     "doi": "10.1007/s00464-024-10916-6",
     "pmid": "38958719",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38958719/",
+    "url": "https://europepmc.org/article/MED/38958719",
     "id": "HPBAI-CAND-dd81eab277476b4f",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -59818,7 +59819,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -59880,7 +59881,7 @@
       "entrez": "2026-6-22"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662748+00:00"
+    "checked_at": "2026-11-30T10:46:21.935601+00:00"
   },
   "HPBAI-CAND-040900fe88804ada": {
     "title": "A High-Quality Endoscopic Image Dataset with Annotated Recurrent Laryngeal Nerve for AI-Assisted Thyroid Surgery.",
@@ -60022,7 +60023,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -60081,7 +60082,7 @@
       "entrez": "2026-7-27"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662272+00:00"
+    "checked_at": "2026-11-30T10:46:21.935270+00:00"
   },
   "HPBAI-CAND-2d7e5882386352aa": {
     "title": "Video-based assessment tool for workflow analysis in minimally invasive colorectal surgery: expert consensus-based development and multicentre validation of ColoWorkflow.",
@@ -60524,7 +60525,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -60564,7 +60565,7 @@
       "entrez": "2026-7-20"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662558+00:00"
+    "checked_at": "2026-11-30T10:46:21.935490+00:00"
   },
   "HPBAI-CAND-d18d850805cc67f0": {
     "title": "Ghost in the Machine: Leveraging artificial intelligence in the trauma bay.",
@@ -60959,12 +60960,12 @@
     "doi": "10.1038/s41746-026-02976-w",
     "pmid": "42414567",
     "year": "2026",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42414567/",
+    "url": "https://europepmc.org/article/MED/42414567",
     "id": "HPBAI-CAND-a8b9a52e4ba7777a",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -61020,7 +61021,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -61058,7 +61059,7 @@
       "entrez": "2026-8-28"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661850+00:00"
+    "checked_at": "2026-11-30T10:46:21.934952+00:00"
   },
   "HPBAI-CAND-b99610795b16f435": {
     "title": "Innovations in Gastric Cancer Surgery During Early Minimally Invasive Era and Future Perspectives.",
@@ -61108,7 +61109,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-16T08:20:12.527781+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -61283,7 +61284,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -61322,7 +61323,7 @@
       "entrez": "2026-7-26"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662347+00:00"
+    "checked_at": "2026-11-30T10:46:21.935328+00:00"
   },
   "HPBAI-CAND-317bcc14c7453c8e": {
     "title": "Using deep vision-language models improves multi-task performance in assistance applications for endoscopic ENT surgery.",
@@ -61468,7 +61469,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed",
@@ -61522,7 +61523,7 @@
       "pmc-release": "2026-4-27"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663036+00:00",
+    "checked_at": "2026-11-30T10:46:21.935791+00:00",
     "arxiv": "2605.14253",
     "updated": "2026-05-14T01:42:56Z",
     "publication_date": "2026-05-14T01:42:56Z",
@@ -62428,7 +62429,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -62462,7 +62463,7 @@
       "pmc-release": "2026-12-31"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663206+00:00"
+    "checked_at": "2026-11-30T10:46:21.935916+00:00"
   },
   "HPBAI-CAND-2d64de9589b40969": {
     "title": "Autonomous RCM-less endoscope control: integrating force-based pivoting with deep learning visual servoing.",
@@ -62599,7 +62600,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -62640,7 +62641,7 @@
       "entrez": "2026-8-20"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662051+00:00"
+    "checked_at": "2026-11-30T10:46:21.935109+00:00"
   },
   "HPBAI-CAND-a8d702bb70aad928": {
     "title": "Artificial Intelligence in Oral and Maxillofacial Surgery—A Narrative Review",
@@ -62829,7 +62830,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -62883,7 +62884,7 @@
       "entrez": "2026-8-13"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662092+00:00"
+    "checked_at": "2026-11-30T10:46:21.935139+00:00"
   },
   "HPBAI-CAND-48f3544f0f041430": {
     "title": "AI-driven perioperative risk stratification and complication management in craniomaxillofacial surgery: current progress and future directions.",
@@ -63455,7 +63456,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -63511,7 +63512,7 @@
       "entrez": "2026-7-21"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662483+00:00"
+    "checked_at": "2026-11-30T10:46:21.935433+00:00"
   },
   "HPBAI-CAND-d9a87342bbe55fb9": {
     "title": "Depthwise-Dilated Convolutional Adapters for Medical Object Tracking and Segmentation Using the Segment Anything Model 2.",
@@ -64728,7 +64729,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -64779,7 +64780,7 @@
       "entrez": "2025-9-2"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664071+00:00"
+    "checked_at": "2026-11-30T10:46:21.936502+00:00"
   },
   "HPBAI-CAND-15936456b3556e27": {
     "title": "Benchmarking complete-to-partial point cloud registration techniques for laparoscopic surgery.",
@@ -65440,7 +65441,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -65478,7 +65479,7 @@
       "entrez": "2026-8-11"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662128+00:00"
+    "checked_at": "2026-11-30T10:46:21.935167+00:00"
   },
   "HPBAI-CAND-fd48504aa55b0dd9": {
     "title": "BlinkNet-Q: A Deep Learning-Based Software for Real-Time Blink Rate Quantification and Incomplete-Blink Pattern Recognition.",
@@ -65636,7 +65637,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -65686,7 +65687,7 @@
       "entrez": "2025-4-22"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630542+00:00"
+    "checked_at": "2026-11-30T10:46:22.625664+00:00"
   },
   "HPBAI-CAND-fd4a3c8180bb65a5": {
     "title": "Artificial Intelligence and Digital Biomarkers for Early Detection and Monitoring of Neurological Disorders: A Narrative Review",
@@ -66817,7 +66818,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -66865,7 +66866,7 @@
       "entrez": "2026-5-28"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662857+00:00"
+    "checked_at": "2026-11-30T10:46:21.935684+00:00"
   },
   "HPBAI-CAND-006a792ee27250af": {
     "title": "Real-time deep learning for tumor segmentation and tool tracking: development and validation of an AI navigation system in vacuum-assisted breast biopsy.",
@@ -67138,7 +67139,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -67172,7 +67173,7 @@
       "pmc-release": "2027-1-9"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663242+00:00"
+    "checked_at": "2026-11-30T10:46:21.935941+00:00"
   },
   "HPBAI-CAND-191b68ed8f99a863": {
     "title": "Multimodal Large Language Models in Medical Imaging: Current State and Future Directions.",
@@ -67503,7 +67504,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -67536,7 +67537,7 @@
       "pmc-release": "2026-5-29"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662816+00:00"
+    "checked_at": "2026-11-30T10:46:21.935655+00:00"
   },
   "HPBAI-CAND-8f72bb4c77c8a036": {
     "title": "Artificial Intelligence in Predicting Systemic Complications From Retinal Findings: A New Frontier in Precision Medicine",
@@ -69073,7 +69074,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -69116,7 +69117,7 @@
       "entrez": "2026-4-13"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663173+00:00"
+    "checked_at": "2026-11-30T10:46:21.935892+00:00"
   },
   "HPBAI-CAND-17c2d0c9fac4bcec": {
     "title": "\"Slow Is Smooth, Smooth Is Fast\": Artificial Intelligence-Driven Suturing Simulation for Cardiothoracic Surgical Training.",
@@ -69451,7 +69452,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -69501,7 +69502,7 @@
       "entrez": "2026-3-4"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663332+00:00"
+    "checked_at": "2026-11-30T10:46:21.936002+00:00"
   },
   "HPBAI-CAND-45729a92d0e26ff9": {
     "title": "Artificial Intelligence Application in Cornea and External Diseases.",
@@ -72360,7 +72361,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -72414,7 +72415,7 @@
       "pmc-release": "2026-7-22"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662438+00:00"
+    "checked_at": "2026-11-30T10:46:21.935397+00:00"
   },
   "HPBAI-CAND-caec177e6b1231f7": {
     "title": "A Review of Deep Learning Approaches Based on Segment Anything Model for Medical Image Segmentation.",
@@ -72877,7 +72878,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -72947,7 +72948,7 @@
       "pmc-release": "2025-3-14"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630431+00:00"
+    "checked_at": "2026-11-30T10:46:22.625561+00:00"
   },
   "HPBAI-CAND-eea09d346b390672": {
     "title": "The current status of foundation models in decoding inner speech from non-invasive brain signals: a mini review.",
@@ -74656,7 +74657,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -74691,7 +74692,7 @@
       "entrez": "2026-8-26"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661884+00:00"
+    "checked_at": "2026-11-30T10:46:21.934978+00:00"
   },
   "HPBAI-CAND-ef6dd207876489c4": {
     "title": "The role of emerging technology in expanding regional anesthesia education and patient access.",
@@ -74836,7 +74837,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -74891,7 +74892,7 @@
       "entrez": "2026-4-24"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663083+00:00"
+    "checked_at": "2026-11-30T10:46:21.935826+00:00"
   },
   "HPBAI-CAND-d2e399d9ea9fafa9": {
     "title": "Endo-MedSAM: a promptable vision foundation model adaptation for uterus segmentation on pelvic MRI in endometriosis.",
@@ -75249,7 +75250,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -75291,7 +75292,7 @@
       "entrez": "2026-2-11"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663485+00:00"
+    "checked_at": "2026-11-30T10:46:21.936119+00:00"
   },
   "HPBAI-CAND-a394529340bf0a40": {
     "title": "Federated Gastrointestinal Lesion Classification with Clinical-Entropy Guided Quantum-Inspired Token Pruning in Vision Transformers.",
@@ -76249,7 +76250,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -76309,7 +76310,7 @@
       "entrez": "2026-5-24"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662946+00:00"
+    "checked_at": "2026-11-30T10:46:21.935750+00:00"
   },
   "HPBAI-CAND-09fd9756393537e7": {
     "title": "Artificial Intelligence in Non-Surgical Cosmetic Procedures: A Multi-Stakeholder Revolution.",
@@ -77101,7 +77102,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -77143,7 +77144,7 @@
       "entrez": "2025-3-31"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630617+00:00"
+    "checked_at": "2026-11-30T10:46:22.625734+00:00"
   },
   "HPBAI-CAND-e73559dfea197ab9": {
     "title": "Enhanced vertebrae localization in CT volumes: a two-stage deep learning framework.",
@@ -77269,7 +77270,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -77315,7 +77316,7 @@
       "entrez": "2025-7-2"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664365+00:00"
+    "checked_at": "2026-11-30T10:46:21.936717+00:00"
   },
   "HPBAI-CAND-2ac4b1fdc57dc114": {
     "title": "Artificial Intelligence in Orthopedic Surgery: Current Applications, Challenges, and Future Directions.",
@@ -78240,7 +78241,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -78284,7 +78285,7 @@
       "pmc-release": "2024-5-17"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.631128+00:00"
+    "checked_at": "2026-11-30T10:46:22.625895+00:00"
   },
   "HPBAI-CAND-40e0163cef0c60df": {
     "title": "Integrating Spatial Proteogenomics in Cancer Research.",
@@ -79815,12 +79816,12 @@
     "doi": "10.1007/s11548-023-03027-5",
     "pmid": "37914911",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/37914911/",
+    "url": "https://europepmc.org/article/MED/37914911",
     "id": "HPBAI-CAND-f3dcf5a2d437a0a9",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -81646,7 +81647,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -81698,7 +81699,7 @@
       "entrez": "2026-1-21"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663558+00:00"
+    "checked_at": "2026-11-30T10:46:21.936177+00:00"
   },
   "HPBAI-CAND-d8c26ae89e4dc7b9": {
     "title": "Advancements and challenges in autonomous endovascular interventional robotics: A comprehensive review.",
@@ -81805,7 +81806,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -81857,7 +81858,7 @@
       "pmc-release": "2025-4-29"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630506+00:00"
+    "checked_at": "2026-11-30T10:46:22.625629+00:00"
   },
   "HPBAI-CAND-76d9b3a598bc29af": {
     "title": "The Operative Role of Artificial Intelligence in Vascular Surgery: A Systematic Review of Literature.",
@@ -83194,15 +83195,15 @@
   },
   "HPBAI-CAND-8a0f87250270c30f": {
     "title": "Segment Anything Model 2: An Application to 2D and 3D Medical Images.",
-    "doi": "10.1109/TBME.2026.3653267",
+    "doi": "10.1109/tbme.2026.3653267",
     "pmid": "41525616",
     "year": "2026",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/41525616/",
+    "url": "https://europepmc.org/article/MED/41525616",
     "id": "HPBAI-CAND-8a0f87250270c30f",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -84679,7 +84680,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -84731,7 +84732,7 @@
       "entrez": "2026-1-21"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663598+00:00"
+    "checked_at": "2026-11-30T10:46:21.936208+00:00"
   },
   "HPBAI-CAND-12f89b42f6088000": {
     "title": "Appendiceal abscess mimicking a painless abdominal wall mass in an adolescent: a case report.",
@@ -85426,7 +85427,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -85480,7 +85481,7 @@
       "entrez": "2025-8-2"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664200+00:00"
+    "checked_at": "2026-11-30T10:46:21.936597+00:00"
   },
   "HPBAI-CAND-dbfa24626e4e94fa": {
     "title": "Scaling Early Detection for Developmental Dysplasia of the Hip With Artificial Intelligence-Assisted Imaging.",
@@ -85675,7 +85676,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -85736,7 +85737,7 @@
       "pmc-release": "2026-7-30"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662180+00:00"
+    "checked_at": "2026-11-30T10:46:21.935205+00:00"
   },
   "HPBAI-CAND-70d9759505ad9083": {
     "title": "Artificial intelligence in contrast enhanced ultrasound: A new era for liver lesion assessment.",
@@ -85854,7 +85855,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -85903,7 +85904,7 @@
       "entrez": "2025-6-30"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664401+00:00"
+    "checked_at": "2026-11-30T10:46:21.936743+00:00"
   },
   "HPBAI-CAND-999e1801e2246f5a": {
     "title": "[Robotic autonomous surgery in gastrointestinal practice: a viable pathway or an aspirational vision in the artificial intelligence era?].",
@@ -87388,7 +87389,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -87448,7 +87449,7 @@
       "pmc-release": "2026-6-10"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662701+00:00"
+    "checked_at": "2026-11-30T10:46:21.935564+00:00"
   },
   "HPBAI-CAND-c3f97cb711647874": {
     "title": "Digital and Remote Interventions for Musculoskeletal Aging: Real-Time Muscle Strain Severity Detection Using Artificial Intelligence.",
@@ -88055,7 +88056,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -88100,7 +88101,7 @@
       "entrez": "2025-11-20"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663871+00:00"
+    "checked_at": "2026-11-30T10:46:21.936351+00:00"
   },
   "HPBAI-CAND-f05053bfa30142c3": {
     "title": "Machine learning and artificial intelligence for delirium prediction with Electronic Health Records (EHR): a scoping review.",
@@ -91169,12 +91170,12 @@
     "doi": "10.1007/s10120-023-01450-w",
     "pmid": "38038811",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38038811/",
+    "url": "https://europepmc.org/article/MED/38038811",
     "id": "HPBAI-CAND-2583d344ce7c90ec",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -91536,12 +91537,12 @@
     "doi": "10.1007/s00464-024-11117-x",
     "pmid": "39093411",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/39093411/",
+    "url": "https://europepmc.org/article/MED/39093411",
     "id": "HPBAI-CAND-eab7dc621bf0653e",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -91942,12 +91943,12 @@
     "doi": "10.1007/s00464-023-10322-4",
     "pmid": "37580578",
     "year": "2023",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/37580578/",
+    "url": "https://europepmc.org/article/MED/37580578",
     "id": "HPBAI-CAND-ab10f6c59ea00683",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -93784,7 +93785,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -93821,7 +93822,7 @@
       "entrez": "2025-11-19"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663908+00:00"
+    "checked_at": "2026-11-30T10:46:21.936381+00:00"
   },
   "HPBAI-CAND-526a7c5592047288": {
     "title": "Predictive model for sphincter preservation in lower rectal cancer.",
@@ -94150,7 +94151,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -94199,7 +94200,7 @@
       "entrez": "2025-10-21"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663950+00:00"
+    "checked_at": "2026-11-30T10:46:21.936410+00:00"
   },
   "HPBAI-CAND-5b8750f693ef9679": {
     "title": "Intracardiac Echocardiography during Invasive Electrophysiological Procedures: a Scientific Statement of the European Heart Rhythm Association of the ESC, and the European Association of Percutaneous Cardiovascular Interventions of the ESC.",
@@ -95269,7 +95270,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -95307,7 +95308,7 @@
       "entrez": "2025-7-6"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664285+00:00"
+    "checked_at": "2026-11-30T10:46:21.936657+00:00"
   },
   "HPBAI-CAND-4b154fa0876854e2": {
     "title": "From Big Data to AI-Driven Decisions in Obstructive Sleep Apnea: A Narrative Review Integrating the DDPP Framework.",
@@ -96555,7 +96556,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -96605,7 +96606,7 @@
       "entrez": "2025-6-9"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630272+00:00"
+    "checked_at": "2026-11-30T10:46:22.625406+00:00"
   },
   "HPBAI-CAND-73949a1d0b162b4a": {
     "title": "Fluorescence localization and tracking imaging with a spectral-splitting perovskite single-pixel detector.",
@@ -96650,12 +96651,12 @@
     "doi": "10.1007/s00464-023-10524-w",
     "pmid": "37950028",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/37950028/",
+    "url": "https://europepmc.org/article/MED/37950028",
     "id": "HPBAI-CAND-ccfed98bb35999ef",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -98702,12 +98703,12 @@
     "doi": "10.1007/s00464-024-11208-9",
     "pmid": "39214877",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/39214877/",
+    "url": "https://europepmc.org/article/MED/39214877",
     "id": "HPBAI-CAND-1a951fa274a57907",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -100948,7 +100949,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -100988,7 +100989,7 @@
       "pmc-release": "2027-12-1"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661923+00:00"
+    "checked_at": "2026-11-30T10:46:21.935008+00:00"
   },
   "HPBAI-CAND-240b2d3d16a6d0c1": {
     "title": "Analyzing Surgical Technique in Diverse Open Surgical Videos With Multitask Machine Learning.",
@@ -102765,7 +102766,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -102805,7 +102806,7 @@
       "pmc-release": "2025-8-9"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.631233+00:00"
+    "checked_at": "2026-11-30T10:46:22.625927+00:00"
   },
   "HPBAI-CAND-b0f5b52b4466f4ba": {
     "title": "A snare technique for valve-in-valve transcatheter aortic valve replacement in a stented coarctation of the aorta: a case report.",
@@ -107840,7 +107841,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -107892,7 +107893,7 @@
       "pmc-release": "2027-8-21"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662011+00:00"
+    "checked_at": "2026-11-30T10:46:21.935078+00:00"
   },
   "HPBAI-CAND-5d9d17de1d7c2a38": {
     "title": "Curative-Intent Multimodality Treatment for NSCLC: Will Global Healthcare Systems Rise to the Challenge? A Perspective From the United Kingdom.",
@@ -108392,12 +108393,12 @@
     "doi": "10.1007/s10029-022-02621-x",
     "pmid": "35536371",
     "year": "2022",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/35536371/",
+    "url": "https://europepmc.org/article/MED/35536371",
     "id": "HPBAI-CAND-405a89875749588c",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -111376,7 +111377,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -111426,7 +111427,7 @@
       "entrez": "2026-1-30"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663524+00:00"
+    "checked_at": "2026-11-30T10:46:21.936149+00:00"
   },
   "HPBAI-CAND-532ec36c6f0d249e": {
     "title": "PhacoTrainer: Deep Learning for Cataract Surgical Videos to Track Surgical Tools.",
@@ -111438,7 +111439,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -111491,7 +111492,7 @@
       "pmc-release": "2023-3-22"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.632281+00:00"
+    "checked_at": "2026-11-30T10:46:22.626190+00:00"
   },
   "HPBAI-CAND-14001fb77ced47d6": {
     "title": "Artificial Intelligence and Machine Learning in Sexual Health and Dysfunction Across the Cancer Care Continuum: A Systematic Review.",
@@ -112018,12 +112019,12 @@
     "doi": "10.1007/s10143-024-02437-6",
     "pmid": "38722409",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38722409/",
+    "url": "https://europepmc.org/article/MED/38722409",
     "id": "HPBAI-CAND-1d34ddea0aa63371",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -113913,7 +113914,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -113965,7 +113966,7 @@
       "pmc-release": "2027-1-2"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663639+00:00"
+    "checked_at": "2026-11-30T10:46:21.936238+00:00"
   },
   "HPBAI-CAND-de9f081824cc4a89": {
     "title": "Predicting breast cancer treatment response and prognosis using AI-based image classification.",
@@ -116078,7 +116079,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -116115,7 +116116,7 @@
       "entrez": "2025-9-8"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664030+00:00"
+    "checked_at": "2026-11-30T10:46:21.936470+00:00"
   },
   "HPBAI-CAND-868c5adf65403cb3": {
     "title": "Artificial intelligence in interventional cardiology: a review of its role in diagnosis, decision-making, and procedural precision.",
@@ -118840,13 +118841,13 @@
       "entrez": "2025-12-4"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663793+00:00",
+    "checked_at": "2026-11-30T10:46:21.936296+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41342915/",
     "id": "HPBAI-CAND-0c5fc30fc2403b9c",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -118879,7 +118880,8 @@
       }
     ],
     "article_types": [
-      "Journal Article"
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
     ],
     "corrections": [],
     "dates": {
@@ -118888,13 +118890,13 @@
       "entrez": "2025-3-5"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-09-15T11:21:45.508550+00:00",
+    "checked_at": "2026-11-30T10:46:22.625809+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40039871/",
     "id": "HPBAI-CAND-2a105af06cc902ef",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-09-15T11:21:05.466797+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -119021,13 +119023,13 @@
       "entrez": "2024-3-8"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.631425+00:00",
+    "checked_at": "2026-11-30T10:46:22.625955+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38454663/",
     "id": "HPBAI-CAND-f8950069aa0d381d",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -119251,13 +119253,13 @@
       "entrez": "2020-5-20"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-09-15T11:21:58.260834+00:00",
+    "checked_at": "2026-11-30T10:46:22.626340+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32426934/",
     "id": "HPBAI-CAND-a91d3f356119135a",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-09-15T11:21:05.466797+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -119357,13 +119359,13 @@
       "pmc-release": "2027-7-29"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662218+00:00",
+    "checked_at": "2026-11-30T10:46:21.935235+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42525407/",
     "id": "HPBAI-CAND-ff291d876527dbcf",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -119414,13 +119416,13 @@
       "pmc-release": "2026-4-21"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663131+00:00",
+    "checked_at": "2026-11-30T10:46:21.935861+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42010992/",
     "id": "HPBAI-CAND-48357f346b86caaf",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -120197,13 +120199,13 @@
       "pmc-release": "2026-11-1"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661810+00:00",
+    "checked_at": "2026-11-30T10:46:21.934922+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42675993/",
     "id": "HPBAI-CAND-fc852b5f82eb15e9",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -120368,13 +120370,13 @@
       "entrez": "2026-8-22"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661966+00:00",
+    "checked_at": "2026-11-30T10:46:21.935043+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42631886/",
     "id": "HPBAI-CAND-2d77c25a3c96d50f",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -120738,13 +120740,13 @@
       "entrez": "2026-7-27"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662310+00:00",
+    "checked_at": "2026-11-30T10:46:21.935298+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42507084/",
     "id": "HPBAI-CAND-0f1c8f3e82ea6d65",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -120850,13 +120852,13 @@
       "entrez": "2026-7-20"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.662519+00:00",
+    "checked_at": "2026-11-30T10:46:21.935462+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42474865/",
     "id": "HPBAI-CAND-36daaf55da775e8f",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -122195,13 +122197,13 @@
       "entrez": "2026-3-10"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663290+00:00",
+    "checked_at": "2026-11-30T10:46:21.935971+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41803602/",
     "id": "HPBAI-CAND-da8f93c638c73b3d",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -122822,13 +122824,13 @@
       "pmc-release": "2026-11-28"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663756+00:00",
+    "checked_at": "2026-11-30T10:46:21.936269+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41396972/",
     "id": "HPBAI-CAND-6740b5cd7ab6e04f",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -124257,13 +124259,13 @@
       "entrez": "2025-8-27"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664115+00:00",
+    "checked_at": "2026-11-30T10:46:21.936534+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40864309/",
     "id": "HPBAI-CAND-67df53597daef7e4",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -124440,13 +124442,13 @@
       "entrez": "2025-8-6"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664156+00:00",
+    "checked_at": "2026-11-30T10:46:21.936565+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40767924/",
     "id": "HPBAI-CAND-b3d46e4e2e0a7f86",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -124575,13 +124577,13 @@
       "entrez": "2025-7-24"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.664240+00:00",
+    "checked_at": "2026-11-30T10:46:21.936628+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40707744/",
     "id": "HPBAI-CAND-ca84322fe6e289ee",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -125363,13 +125365,13 @@
       "entrez": "2025-6-25"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630203+00:00",
+    "checked_at": "2026-11-30T10:46:21.936767+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40560442/",
     "id": "HPBAI-CAND-290c35ce95c6bd4b",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "arXiv"
@@ -125887,13 +125889,13 @@
       "entrez": "2025-6-4"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630310+00:00",
+    "checked_at": "2026-11-30T10:46:22.625455+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40464927/",
     "id": "HPBAI-CAND-4f884c8805ef319d",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -126054,13 +126056,13 @@
       "entrez": "2025-5-29"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630348+00:00",
+    "checked_at": "2026-11-30T10:46:22.625490+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40439827/",
     "id": "HPBAI-CAND-8af172bdd37bbb54",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -126112,13 +126114,13 @@
       "entrez": "2025-5-22"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630385+00:00",
+    "checked_at": "2026-11-30T10:46:22.625522+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40402354/",
     "id": "HPBAI-CAND-a7d188f04dd6a0c1",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -126387,13 +126389,13 @@
       "entrez": "2025-5-6"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630466+00:00",
+    "checked_at": "2026-11-30T10:46:22.625592+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40327186/",
     "id": "HPBAI-CAND-bc33e6595ec4d2d0",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -126848,13 +126850,13 @@
       "entrez": "2025-4-8"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630577+00:00",
+    "checked_at": "2026-11-30T10:46:22.625697+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40198466/",
     "id": "HPBAI-CAND-c14c449446cf4b6e",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -127344,13 +127346,13 @@
       "entrez": "2025-3-12"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630659+00:00",
+    "checked_at": "2026-11-30T10:46:22.625769+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40072587/",
     "id": "HPBAI-CAND-122f08c1e29a97d2",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -127470,7 +127472,8 @@
       }
     ],
     "article_types": [
-      "Journal Article"
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
     ],
     "corrections": [],
     "dates": {
@@ -127479,13 +127482,13 @@
       "entrez": "2025-3-5"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-09-15T11:21:45.508657+00:00",
+    "checked_at": "2026-11-30T10:46:22.625837+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40039170/",
     "id": "HPBAI-CAND-f36f2e5a974ba16d",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-09-15T11:21:05.466797+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -127827,13 +127830,13 @@
       "entrez": "2025-2-17"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.630691+00:00",
+    "checked_at": "2026-11-30T10:46:22.625865+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39961823/",
     "id": "HPBAI-CAND-817bf6783e6a4cac",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -129010,12 +129013,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.630821+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/39460835/",
+    "url": "https://europepmc.org/article/MED/39460835",
     "id": "HPBAI-CAND-fcb54650a2fdf141",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -132308,12 +132311,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.631355+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38573374/",
+    "url": "https://europepmc.org/article/MED/38573374",
     "id": "HPBAI-CAND-cb2735088e40967a",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -133133,13 +133136,13 @@
       "pmc-release": "2024-2-21"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.631500+00:00",
+    "checked_at": "2026-11-30T10:46:22.625991+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38383805/",
     "id": "HPBAI-CAND-be128b8461cd1441",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -133487,7 +133490,8 @@
     ],
     "article_types": [
       "Journal Article",
-      "Review"
+      "Review",
+      "Research Support, Non-U.S. Gov't"
     ],
     "corrections": [],
     "dates": {
@@ -133499,13 +133503,13 @@
       "pmc-release": "2024-8-12"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.631584+00:00",
+    "checked_at": "2026-11-30T10:46:22.626072+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38347141/",
     "id": "HPBAI-CAND-ea337577bddfeea7",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -133601,7 +133605,9 @@
     ],
     "article_types": [
       "Journal Article",
-      "Review"
+      "Review",
+      "Research Support, Non-U.S. Gov't",
+      "Research Support, N.I.H., Extramural"
     ],
     "corrections": [
       {
@@ -133620,13 +133626,13 @@
       "pmc-release": "2024-8-14"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.631669+00:00",
+    "checked_at": "2026-11-30T10:46:22.626159+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38347140/",
     "id": "HPBAI-CAND-3e6e08b759736dea",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -137723,12 +137729,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.631978+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/37278834/",
+    "url": "https://europepmc.org/article/MED/37278834",
     "id": "HPBAI-CAND-10b2fa0d92f816e0",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -139861,12 +139867,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.632324+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/36729231/",
+    "url": "https://europepmc.org/article/MED/36729231",
     "id": "HPBAI-CAND-e2670efc928c300d",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -140084,12 +140090,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.632357+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/36683136/",
+    "url": "https://europepmc.org/article/MED/36683136",
     "id": "HPBAI-CAND-01a09920a95f62db",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -140838,12 +140844,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.632554+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/36536082/",
+    "url": "https://europepmc.org/article/MED/36536082",
     "id": "HPBAI-CAND-a6477121a16d913c",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -140958,13 +140964,13 @@
       "pmc-release": "2022-11-30"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.632594+00:00",
+    "checked_at": "2026-11-30T10:46:22.626261+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36532130/",
     "id": "HPBAI-CAND-0320f9a72079ff0f",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -141675,12 +141681,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.632633+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/36331795/",
+    "url": "https://europepmc.org/article/MED/36331795",
     "id": "HPBAI-CAND-5d86d3ac1a98b7ed",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -142691,12 +142697,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.632671+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/36129573/",
+    "url": "https://europepmc.org/article/MED/36129573",
     "id": "HPBAI-CAND-d411a603c4f54288",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -143463,12 +143469,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.632715+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/35941310/",
+    "url": "https://europepmc.org/article/MED/35941310",
     "id": "HPBAI-CAND-c8439a8e7f459a9e",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -143821,12 +143827,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.632754+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/35764837/",
+    "url": "https://europepmc.org/article/MED/35764837",
     "id": "HPBAI-CAND-31998d2d01c3cfc8",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -147127,12 +147133,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-23T10:04:58.632974+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/34480674/",
+    "url": "https://europepmc.org/article/MED/34480674",
     "id": "HPBAI-CAND-8275cf4631390386",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -147688,13 +147694,13 @@
       "pmc-release": "2021-6-1"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.633018+00:00",
+    "checked_at": "2026-11-30T10:46:22.626302+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34221648/",
     "id": "HPBAI-CAND-80e913273e71a1e3",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -152622,13 +152628,13 @@
       "pmc-release": "2019-10-1"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:58.633055+00:00",
+    "checked_at": "2026-11-30T10:46:22.626372+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31646047/",
     "id": "HPBAI-CAND-2307d52b8fa0fea9",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-15T10:54:41.611553+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -159117,13 +159123,13 @@
       "entrez": "2026-9-15"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661774+00:00",
+    "checked_at": "2026-11-30T10:46:21.934863+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42742868/",
     "id": "HPBAI-CAND-e882688851fd20f4",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-21T06:37:18.767898+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -159180,13 +159186,13 @@
       "entrez": "2026-2-25"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.663375+00:00",
+    "checked_at": "2026-11-30T10:46:21.936034+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41739357/",
     "id": "HPBAI-CAND-349c04e4ea6fb293",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-21T06:37:18.767898+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -169874,13 +169880,13 @@
       "entrez": "2026-9-25"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661693+00:00",
+    "checked_at": "2026-11-30T10:46:21.934799+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42791408/",
     "id": "HPBAI-CAND-2eb9edc07f07677f",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-28T07:07:30.551481+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -169942,13 +169948,13 @@
       "entrez": "2026-9-25"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661740+00:00",
+    "checked_at": "2026-11-30T10:46:21.934835+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42789066/",
     "id": "HPBAI-CAND-0e76a1f689c93be6",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-28T07:07:30.551481+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -170164,12 +170170,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-16T08:20:49.318774+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42777601/",
+    "url": "https://europepmc.org/article/MED/42777601",
     "id": "HPBAI-CAND-aad8ab451cd37af7",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-09-28T07:07:30.551481+00:00",
-    "last_seen": "2026-11-16T08:20:12.527781+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -170364,12 +170370,12 @@
     "doi": "10.1007/s11102-026-01762-x",
     "pmid": "42829367",
     "year": "2026",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42829367/",
+    "url": "https://europepmc.org/article/MED/42829367",
     "id": "HPBAI-CAND-c5fb1670fc10d90e",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-10-05T07:19:25.871904+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -170440,7 +170446,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-10-05T07:19:25.871904+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -170476,7 +170482,7 @@
       "entrez": "2026-10-1"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661613+00:00"
+    "checked_at": "2026-11-30T10:46:21.934731+00:00"
   },
   "HPBAI-CAND-ccdf87ea844424c2": {
     "title": "Artificial intelligence-based anatomical segmentation in transabdominal preperitoneal repair of groin hernia.",
@@ -170488,7 +170494,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-10-05T07:19:25.871904+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -170540,7 +170546,7 @@
       "entrez": "2026-10-1"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661656+00:00"
+    "checked_at": "2026-11-30T10:46:21.934763+00:00"
   },
   "HPBAI-CAND-250c468e7f14e62b": {
     "pmid": "42828618",
@@ -170576,13 +170582,13 @@
       "entrez": "2026-10-3"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661577+00:00",
+    "checked_at": "2026-11-30T10:46:21.934704+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42828618/",
     "id": "HPBAI-CAND-250c468e7f14e62b",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-10-05T07:19:25.871904+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -171738,7 +171744,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-10-26T06:29:36.479982+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -171776,7 +171782,7 @@
       "entrez": "2026-10-23"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661483+00:00"
+    "checked_at": "2026-11-30T10:46:21.934674+00:00"
   },
   "HPBAI-CAND-29e3322fb53718bc": {
     "title": "Automated phase recognition in the cardiac catheterization laboratory with deep learning.",
@@ -171848,12 +171854,12 @@
     "doi": "10.1055/s-0046-1825800",
     "pmid": "42921646",
     "year": "2026",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42921646/",
+    "url": "https://europepmc.org/article/MED/42921646",
     "id": "HPBAI-CAND-a287dabc2001dbb2",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-10-26T06:29:36.479982+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -171924,12 +171930,12 @@
     },
     "source": "PubMed EFetch XML",
     "checked_at": "2026-11-16T08:20:49.317801+00:00",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42927942/",
+    "url": "https://europepmc.org/article/MED/42927942",
     "id": "HPBAI-CAND-f3347f571434f13a",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-10-26T06:29:36.479982+00:00",
-    "last_seen": "2026-11-16T08:20:12.527781+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -172055,7 +172061,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-02T08:25:07.333546+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -172112,19 +172118,19 @@
       "entrez": "2026-10-26"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661364+00:00"
+    "checked_at": "2026-11-30T10:46:21.934647+00:00"
   },
   "HPBAI-CAND-a59b4e704c6f33f5": {
     "title": "Bridging the Translational Gap in Artificial Intelligence for Otology and Neurotology: Clinical Readiness, Limitations, and Research Priorities.",
     "doi": "10.3390/medicina62101895",
     "pmid": "42942426",
     "year": "2026",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42942426/",
+    "url": "https://europepmc.org/article/MED/42942426",
     "id": "HPBAI-CAND-a59b4e704c6f33f5",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-02T08:25:07.333546+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -172323,13 +172329,13 @@
       "entrez": "2026-10-29"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661123+00:00",
+    "checked_at": "2026-11-30T10:46:21.934588+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42955488/",
     "id": "HPBAI-CAND-e532e2f37aa7079b",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-02T08:25:07.333546+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -172437,13 +172443,13 @@
       "entrez": "2026-10-28"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661192+00:00",
+    "checked_at": "2026-11-30T10:46:21.934612+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42949170/",
     "id": "HPBAI-CAND-e1830475724bce12",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-02T08:25:07.333546+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -172603,7 +172609,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-09T08:21:17.712541+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -172650,7 +172656,7 @@
       "entrez": "2026-11-2"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661084+00:00"
+    "checked_at": "2026-11-30T10:46:21.934557+00:00"
   },
   "HPBAI-CAND-1dd5f49bada08e27": {
     "title": "Evaluation of deep learning-based surface reconstruction and tracking of surgical scenes for minimally invasive intervention.",
@@ -172662,7 +172668,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-09T08:21:17.712541+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -172697,7 +172703,7 @@
       "pmc-release": "2026-11-3"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661003+00:00"
+    "checked_at": "2026-11-30T10:46:21.934497+00:00"
   },
   "HPBAI-CAND-af02d624bee7f6ea": {
     "title": "Hybrid U-Net Model with Transformer-Enhanced Skip Connections for Abdominal Organ Segmentation in Laparoscopic Images",
@@ -172709,7 +172715,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-09T08:21:17.712541+00:00",
-    "last_seen": "2026-11-16T08:20:12.527781+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC"
     ],
@@ -172770,13 +172776,13 @@
       "pmc-release": "2026-10-22"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660966+00:00",
+    "checked_at": "2026-11-30T10:46:21.934469+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42991531/",
     "id": "HPBAI-CAND-8a63b585991202bb",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-09T08:21:17.712541+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed",
       "Europe PMC"
@@ -172821,13 +172827,13 @@
       "pmc-release": "2026-11-1"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.661045+00:00",
+    "checked_at": "2026-11-30T10:46:21.934528+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42973764/",
     "id": "HPBAI-CAND-db8a7f7927d4ebb9",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-09T08:21:17.712541+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -172849,7 +172855,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-09T08:21:17.712541+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
@@ -172871,7 +172877,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-09T08:21:17.712541+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
@@ -172893,7 +172899,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-09T08:21:17.712541+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
@@ -172912,7 +172918,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -172949,7 +172955,7 @@
       "pmc-release": "2026-11-9"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660640+00:00"
+    "checked_at": "2026-11-30T10:46:21.934215+00:00"
   },
   "HPBAI-CAND-6e3ac14fd56685db": {
     "title": "Artificial Intelligence in Thoracic Surgical Oncology: Technical Foundations and Applications in Lung and Esophageal Cancer Surgery.",
@@ -172961,7 +172967,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -173012,7 +173018,7 @@
       "pmc-release": "2026-10-24"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660725+00:00"
+    "checked_at": "2026-11-30T10:46:21.934279+00:00"
   },
   "HPBAI-CAND-a2149d2247b083ce": {
     "title": "OSS: Open suturing skills vision-based assessment challenge 2024-2025.",
@@ -173024,7 +173030,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -173113,7 +173119,7 @@
       "entrez": "2026-11-12"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660802+00:00"
+    "checked_at": "2026-11-30T10:46:21.934340+00:00"
   },
   "HPBAI-CAND-91472a410a345e6e": {
     "title": "Deep Learning for Real-Time Image Interpretation in Arthroscopy: A Systematic Review of Classification, Segmentation, and Detection Tasks.",
@@ -173125,7 +173131,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "Europe PMC",
       "PubMed"
@@ -173176,7 +173182,7 @@
       "pmc-release": "2026-11-5"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660840+00:00"
+    "checked_at": "2026-11-30T10:46:21.934372+00:00"
   },
   "HPBAI-CAND-a77ec45c74698ddd": {
     "pmid": "43013215",
@@ -173210,13 +173216,13 @@
       "entrez": "2026-11-11"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660875+00:00",
+    "checked_at": "2026-11-30T10:46:21.934401+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43013215/",
     "id": "HPBAI-CAND-a77ec45c74698ddd",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -173259,13 +173265,13 @@
       "pmc-release": "2026-11-10"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660600+00:00",
+    "checked_at": "2026-11-30T10:46:21.934186+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43032703/",
     "id": "HPBAI-CAND-a097cecb0978bb3d",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -173310,13 +173316,13 @@
       "pmc-release": "2026-10-26"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660683+00:00",
+    "checked_at": "2026-11-30T10:46:21.934247+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43029571/",
     "id": "HPBAI-CAND-f2de3ee0c01830fd",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -173363,13 +173369,13 @@
       "entrez": "2026-11-10"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660919+00:00",
+    "checked_at": "2026-11-30T10:46:21.934434+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43008056/",
     "id": "HPBAI-CAND-d3639de48d05b4a1",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -173391,7 +173397,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
@@ -173413,7 +173419,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
@@ -173435,7 +173441,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
@@ -173457,7 +173463,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-16T08:20:12.527781+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
@@ -173519,15 +173525,16 @@
       "entrez": "2026-11-19"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660279+00:00",
+    "checked_at": "2026-11-30T10:46:21.933948+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43057056/",
     "id": "HPBAI-CAND-b112f619dee68498",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
-      "PubMed"
+      "PubMed",
+      "Europe PMC"
     ],
     "search_organs": [
       "肝脏外科",
@@ -173593,13 +173600,13 @@
       "pmc-release": "2026-10-15"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660346+00:00",
+    "checked_at": "2026-11-30T10:46:21.933985+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43047875/",
     "id": "HPBAI-CAND-46b062fa8fcb08c6",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -173643,15 +173650,16 @@
       "entrez": "2026-11-17"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660388+00:00",
+    "checked_at": "2026-11-30T10:46:21.934017+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43045581/",
     "id": "HPBAI-CAND-1309c0fba074c1b8",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
-      "PubMed"
+      "PubMed",
+      "Europe PMC"
     ],
     "search_organs": [
       "可迁移方法"
@@ -173688,13 +173696,13 @@
       "pmc-release": "2026-11-17"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660427+00:00",
+    "checked_at": "2026-11-30T10:46:21.934048+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43043508/",
     "id": "HPBAI-CAND-821eb1ef44634cda",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -173751,13 +173759,13 @@
       "pmc-release": "2026-8-21"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660469+00:00",
+    "checked_at": "2026-11-30T10:46:21.934083+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43040293/",
     "id": "HPBAI-CAND-4c796154daa7c43f",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -173802,15 +173810,16 @@
       "entrez": "2026-11-16"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660503+00:00",
+    "checked_at": "2026-11-30T10:46:21.934110+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43038320/",
     "id": "HPBAI-CAND-53b10932a4dd6e86",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
-      "PubMed"
+      "PubMed",
+      "Europe PMC"
     ],
     "search_organs": [
       "可迁移方法"
@@ -173876,13 +173885,13 @@
       "entrez": "2026-11-16"
     },
     "source": "PubMed EFetch XML",
-    "checked_at": "2026-11-23T10:04:57.660561+00:00",
+    "checked_at": "2026-11-30T10:46:21.934156+00:00",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43037703/",
     "id": "HPBAI-CAND-81e341f4d832ae61",
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "PubMed"
     ],
@@ -173904,7 +173913,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
@@ -173927,7 +173936,7 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
@@ -173949,7 +173958,590 @@
     "kind": "candidate",
     "collection_id": "hpb-ai-video",
     "first_discovered": "2026-11-23T10:02:42.352500+00:00",
-    "last_seen": "2026-11-23T10:02:42.352500+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "arXiv"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-eaebe76b511ef914": {
+    "title": "Cross-Platform Validation of Artificial Intelligence-Based Vascular Anatomy and Phase Recognition in Robotic Pancreatoduodenectomy on the da Vinci 5: A Single-Institution Study.",
+    "doi": "10.1002/jhbp.70231",
+    "pmid": "43104604",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104604/",
+    "id": "HPBAI-CAND-eaebe76b511ef914",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "Europe PMC",
+      "PubMed"
+    ],
+    "search_organs": [
+      "胰腺外科",
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对",
+    "pmcid": "",
+    "journal": "Journal of hepato-biliary-pancreatic sciences",
+    "authors": [
+      "Broderick Joseph C",
+      "Tomita Koichi",
+      "Takayama Maho",
+      "Takeuchi Masashi",
+      "Gamboa Adriana C",
+      "Kim Michael P",
+      "Maxwell Jessica E",
+      "Snyder Rebecca A",
+      "Tzeng Ching-Wei D",
+      "Katz Matthew H G",
+      "Ikoma Naruhiko"
+    ],
+    "abstract": [],
+    "article_types": [
+      "Journal Article"
+    ],
+    "corrections": [],
+    "dates": {
+      "revised": "2026-10-29",
+      "received": "2026-6-30",
+      "accepted": "2026-11-17",
+      "medline": "2026-11-28",
+      "pubmed": "2026-11-28",
+      "entrez": "2026-11-28"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.933769+00:00"
+  },
+  "HPBAI-CAND-91154a3f3770d336": {
+    "title": "Hybrid Video and Instance Segmentation for Surgical Scene Understanding in Robotic Mitral Valve Surgery",
+    "doi": "10.64898/2026.11.16.26367936",
+    "pmid": "",
+    "year": "2026",
+    "url": "https://europepmc.org/article/PPR/PPR1372249",
+    "id": "HPBAI-CAND-91154a3f3770d336",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "Europe PMC"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-455227963d07730f": {
+    "pmid": "43109055",
+    "title": "Artificial Intelligence-Based Segmentation of Local Anesthetic Spread During Ultrasound-Guided Rectus Sheath Block: An Exploratory Observational Study.",
+    "doi": "10.7759/cureus.118811",
+    "pmcid": "PMC13816557",
+    "journal": "Cureus",
+    "year": "2026",
+    "authors": [
+      "Ono Sae",
+      "Mizukami Takuya",
+      "Shakuo Tomoharu",
+      "Hirai Ken",
+      "Tanimoto Shota",
+      "Inoue Yukiko",
+      "Imamura Ko",
+      "Kawasaki Masayoshi",
+      "Miwa Takuya",
+      "Mochizuki Seiji",
+      "Hashimoto Megumi",
+      "Uchida Naoki",
+      "Shida Kenji"
+    ],
+    "abstract": [
+      {
+        "label": "",
+        "text": "Introduction Ultrasound-guided rectus sheath block (RSB) requires local anesthetic spread between the posterior surface of the rectus abdominis muscle and the posterior rectus sheath. Injectate distribution is usually assessed visually, and standardized quantitative assessment methods have not yet been established. Previous artificial intelligence (AI) applications in regional anesthesia have primarily targeted anatomical structures; automatic segmentation of dynamic local anesthetic spread remains underexplored. This exploratory study aimed to develop an AI model for automatic segmentation of local anesthetic spread during RSB and evaluate its performance. Materials and methods This prospective, single-center observational study included 40 adults who underwent abdominal surgery and received ultrasound-guided RSB between April 2025 and February 2026. Still images were extracted at 10 frames per second from left-sided RSB videos. Cases were divided equally between training and test datasets. Experienced anesthesiologists manually segmented the local anesthetic distribution area to create manually annotated reference masks. A Mask R-CNN (region-based convolutional neural network) model implemented in Detectron2 was trained on the training dataset. Predicted masks were compared with reference masks. The primary outcome was the case-level mean Dice coefficient; secondary outcomes were case-level mean sensitivity and precision. Differences in the Dice coefficient among area groups were assessed using a linear mixed-effects model with case as a random effect, followed by pairwise comparisons of estimated marginal means with Holm adjustment. Results The training and test datasets contained 3,808 and 4,218 still images from 20 cases each, respectively. In the test dataset, the median case-level mean Dice coefficient, sensitivity, and precision were 0.822, 0.867, and 0.874, with interquartile ranges (IQRs) of 0.662-0.865, 0.703-0.929, and 0.796-0.911, respectively. The Dice coefficient differed significantly among area groups (p<0.001), with significantly higher values in the medium- and large-area groups than in the small-area group and in the large-area group than in the medium-area group after Holm adjustment. Conclusion The AI model demonstrated promising segmentation performance for the local anesthetic distribution area on ultrasound images obtained during RSB. These findings support the feasibility of AI-based segmentation of dynamically changing injectate spread and provide a basis for further technical and clinical investigation."
+      }
+    ],
+    "article_types": [
+      "Journal Article"
+    ],
+    "corrections": [],
+    "dates": {
+      "medline": "2026-11-30",
+      "pubmed": "2026-11-30",
+      "accepted": "2026-10-29",
+      "entrez": "2026-11-30"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.933625+00:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109055/",
+    "id": "HPBAI-CAND-455227963d07730f",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "PubMed"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-79c24488574bc075": {
+    "pmid": "43107059",
+    "title": "Spinal functional reconstruction: Demand-driven evolution from mechanical fixation to intelligent and biologically integrated surgery.",
+    "doi": "10.1016/j.jot.2026.101229",
+    "pmcid": "PMC13815572",
+    "journal": "Journal of orthopaedic translation",
+    "year": "2026",
+    "authors": [
+      "Ge Jun",
+      "Zhang Yijian",
+      "Liu Hao",
+      "Zhang Zimin",
+      "Qian Yilan",
+      "Zhu Xuesong",
+      "Zou Jun",
+      "Yang Huilin"
+    ],
+    "abstract": [
+      {
+        "label": "UNLABELLED",
+        "text": "Spinal functional reconstruction is more than vertebral fixation. It aims to restore load transfer, neural protection, three-dimensional alignment, fusion or controlled motion when required, and the capacity for early return to function. From this perspective, the history of spine surgery reflects a repeated negotiation between changing disease spectra and unmet clinical needs. Poliomyelitis-related deformity exposed the limits of bracing, traction and plaster immobilisation, prompting internal instrumentation and later three-dimensional deformity correction. High-energy thoracolumbar trauma required reduction, three-column stability and early rehabilitation, leading to pedicle-based screw-rod systems and locally adapted fixation strategies that converted the pedicle into a force-transmission corridor. In ageing societies, osteoporotic vertebral compression fractures have shifted reconstruction toward low-trauma stabilisation, analgesia, cement-bone anchoring, early mobilisation and full-course osteoporosis management. This Perspective reframes these transitions as a movement from empirical immobilisation to function-oriented reconstruction, from long-segment constructs to short-segment balanced fixation, and from purely mechanical devices to intelligent and biologically integrated systems. We focus not only on when each milestone occurred, but also on why each transition became necessary. On this basis, we propose a translational framework for future innovation in robotic navigation, artificial intelligence-assisted planning, patient-specific implants, bioactive cements, osteoporosis-care pathways, and neural regeneration-oriented reconstruction."
+      },
+      {
+        "label": "THE TRANSLATIONAL POTENTIAL OF THIS ARTICLE",
+        "text": "This Perspective offers a demand-driven framework for translating clinical need into spine technologies. By linking disease-spectrum changes with deformity instrumentation, pedicle-based fixation, minimally invasive vertebral augmentation, biological materials and intelligent planning, it shows how implant design, surgical indications, enhanced recovery pathways and chronic disease management can be organised around restoration of patient function rather than device novelty alone."
+      }
+    ],
+    "article_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "corrections": [],
+    "dates": {
+      "received": "2026-2-27",
+      "revised": "2026-9-1",
+      "accepted": "2026-9-10",
+      "medline": "2026-11-29",
+      "pubmed": "2026-11-29",
+      "entrez": "2026-11-29",
+      "pmc-release": "2026-11-19"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.933678+00:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107059/",
+    "id": "HPBAI-CAND-79c24488574bc075",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "PubMed"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-60bdbe2299bdb84f": {
+    "pmid": "43106364",
+    "title": "Recognising the pelvic autonomic nerves during robotic and laparoscopic nerve-sparing gynecologic surgery: a narrative review of artificial intelligence evidence and a framework for validation.",
+    "doi": "10.1007/s11701-026-04246-z",
+    "pmcid": "",
+    "journal": "Journal of robotic surgery",
+    "year": "2026",
+    "authors": [
+      "Ashour Ahmed S",
+      "Alhafnawi Hussein",
+      "Alalfy Mahmoud",
+      "Helal Shadw",
+      "Potu Bhagath Kumar"
+    ],
+    "abstract": [
+      {
+        "label": "",
+        "text": "Nerve-sparing radical hysterectomy and deep endometriosis surgery depend on preserving the hypogastric nerves (HNs), pelvic splanchnic nerves (PSNs) and inferior hypogastric plexus (IHP), which are difficult to identify intraoperatively. We examined whether artificial intelligence (AI) evidence supports their recognition during robotic and laparoscopic gynecologic surgery. Narrative review informed by SANRA. PubMed, Scopus and Web of Science were searched on 15 October 2026 (983 unique records); citation tracking extended coverage to 30 October 2026. In gynecologic surgical video, AI has segmented the ureter, uterine artery and bladder, and one dataset included a generic nerve class; no model has been validated for the HN, PSN or IHP. In colorectal surgery, superior hypogastric plexus and HN segmentation reached Dice 0.49-0.56. When trainees initially missed a nerve, an AI display was followed by recognition in 6/29 (20.7%) pelvic visceral and 68/76 (89.5%) lumbar splanchnic nerve scenarios; these rates do not measure model accuracy. A colorectal randomised trial (90 patients) found faster recognition of the HNs and aortic plexus; PSNs were not targeted. Urinary dysfunction at 1 month was reported despite its exclusion in the published protocol (2/43 without AI vs. 1/43 with AI), with no statistically significant difference. Near-infrared fluorescence without AI identified the HN in 38/41 robotic endometriosis operations and bilaterally in 51/63 radical hysterectomies. No study has shown that AI assistance improves nerve preservation or function. AI recognition of the HN, PSN and IHP in gynecologic surgery remains unvalidated. We propose a staged framework covering anatomical validity, technical validation, human-AI decision impact and safety, and clinical effectiveness with functional and oncological endpoints."
+      }
+    ],
+    "article_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "corrections": [],
+    "dates": {
+      "received": "2026-11-4",
+      "accepted": "2026-11-19",
+      "medline": "2026-11-29",
+      "pubmed": "2026-11-29",
+      "entrez": "2026-11-28"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.933708+00:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106364/",
+    "id": "HPBAI-CAND-60bdbe2299bdb84f",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "PubMed"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-86735e6e87b07b8b": {
+    "pmid": "43104741",
+    "title": "Automated Simultaneous Segmentation of the Median Nerve, Carpal Tunnel and Flexor Carpi Radialis in Dynamic Ultrasound Videos Using Deep Learning Models: A Comparison of Model Accuracies.",
+    "doi": "10.1142/S2424835526500608",
+    "pmcid": "",
+    "journal": "The journal of hand surgery Asian-Pacific volume",
+    "year": "2026",
+    "authors": [
+      "Higashi Takanobu",
+      "Inui Atsuyuki",
+      "Mifune Yutaka",
+      "Yamaura Kohei",
+      "Shinohara Issei",
+      "Kuroda Ryosuke"
+    ],
+    "abstract": [
+      {
+        "label": "",
+        "text": "Background: Dynamic ultrasonography (US) is valuable for assessing median nerve (MN) mobility in carpal tunnel syndrome (CTS). Although deep learning (DL) has been applied to MN segmentation, the simultaneous recognition of the carpal tunnel and adjacent landmarks such as the flexor carpi radialis (FCR) tendon in US videos remains unexplored. This study aimed to develop and compare DL models for the simultaneous segmentation of these three structures in dynamic US, contrasting a Transformer-based model with CNN-based and platform-hosted models. Methods: Dynamic US videos at the carpal tunnel inlet were collected from 50 healthy hands and 50 CTS hands during active finger movements. A total of 1,000 images (10 images/hand) were extracted and manually annotated. The dataset was split into training, validation, and testing sets at a 7:2:1 ratio on a patient level. Four models (RF-DETR, YOLO26-seg, YOLOv11-seg and Roboflow 3.0) were compared, with mAP@50 as the primary outcome measure and mAP@[0.50:0.95], precision, recall, F1-score and region-level Dice and intersection over union (IoU) as secondary measures. Results: The Transformer-based RF-DETR model showed the highest values across the metrics examined (mAP@50, 96.1%; mAP@[0.50:0.95], 66.5%; mean Dice, 84.6%; mean IoU, 78.0%). Its advantage was greatest for the smaller MN and FCR tendon, whereas all models segmented the larger carpal tunnel accurately. For RF-DETR, the per-structure mAP@50 was 100.0% (carpal tunnel), 93.8% (MN) and 94.3% (FCR). Qualitatively, RF-DETR produced the most anatomically consistent boundaries. Conclusions: The Transformer-based RF-DETR model achieved accurate, simultaneous segmentation of the MN, carpal tunnel and FCR in dynamic US. Its global-context modelling appears advantageous for overcoming motion artefacts, providing a reliable coordinate system for fully automated kinematic analysis of the MN in patients with CTS. Level of Evidence: Level IV (Diagnostic)."
+      }
+    ],
+    "article_types": [
+      "Journal Article"
+    ],
+    "corrections": [],
+    "dates": {
+      "medline": "2026-11-28",
+      "pubmed": "2026-11-28",
+      "entrez": "2026-11-28"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.933735+00:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104741/",
+    "id": "HPBAI-CAND-86735e6e87b07b8b",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "PubMed"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-a863e6d788394520": {
+    "pmid": "43102240",
+    "title": "Artificial Intelligence-Assisted Digital Workflow for Dental Implant Planning, Guided Surgery, and CAD/CAM Restoration: A Step-by-Step Protocol.",
+    "doi": "10.3791/74764",
+    "pmcid": "",
+    "journal": "Journal of visualized experiments : JoVE",
+    "year": "2026",
+    "authors": [
+      "Panahi Omid"
+    ],
+    "abstract": [
+      {
+        "label": "",
+        "text": "Digital implant dentistry combines the use of intraoral scanning, cone-beam computed tomography (CBCT), virtual planning, static guided surgery, and computer-aided design/computer-aided manufacturing (CAD/CAM). Artificial intelligence (AI) is increasingly being integrated into these platforms, but AI-generated outputs should be distinguished from deterministic software functions and clinician-controlled decisions. This methods article describes a step-by-step protocol for single-tooth and short-span partially edentulous cases, from data acquisition to definitive restoration. The workflow includes intraoral scanning, clinically indicated CBCT acquisition, surface-to-volume registration, AI-assisted anatomical segmentation with clinician verification, prosthetically driven implant planning, and surgical guide fabrication. Guided implant placement is followed by digital implant impression, AI-assisted crown proposal generation, clinician refinement, CAD/CAM fabrication, and delivery of the definitive restoration. The two cases are presented descriptively, with the first a single-implant maxillary restoration and the second consisting of a three-unit implant-supported fixed dental prosthesis (FDP) in the posterior mandible supported by two implants. Patient reported satisfaction scores were 9.2/10 and 8.8/10 for Cases 1 and 2 respectively. No records were available to define the metric for the positional-deviation values previously stated; thus, the values are not interpreted as entry-point, apical or depth deviations. The cases illustrate the clinical workflow but do not establish comparative accuracy, efficiency, or superiority; all suggestions made by the AI must be validated by the clinician and not replace clinical judgment."
+      }
+    ],
+    "article_types": [
+      "Journal Article",
+      "Video-Audio Media"
+    ],
+    "corrections": [],
+    "dates": {
+      "medline": "2026-11-27",
+      "pubmed": "2026-11-27",
+      "entrez": "2026-11-27"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.933802+00:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43102240/",
+    "id": "HPBAI-CAND-a863e6d788394520",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "PubMed"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-110b96df39bd0808": {
+    "pmid": "43099649",
+    "title": "Assessing quality in minimally invasive D2 lymphadenectomy: from technical difficulty to AI-enabled audit.",
+    "doi": "10.1186/s12957-026-04540-y",
+    "pmcid": "PMC13810987",
+    "journal": "World journal of surgical oncology",
+    "year": "2026",
+    "authors": [
+      "Xue Yasheng",
+      "Dai Xiaoyun",
+      "Wang Xi",
+      "Zhang Haiqiao",
+      "Zheng Zhi",
+      "Liu Xiaoye",
+      "Yin Jie",
+      "Zhang Jun"
+    ],
+    "abstract": [
+      {
+        "label": "",
+        "text": "Minimally invasive D2 lymphadenectomy for gastric cancer is technically demanding, and its quality varies across patients, surgeons, platforms, and institutions. Conventional endpoints, including lymph node yield, margin status, operative time, blood loss, postoperative morbidity, and survival, remain essential but do not consistently capture intraoperative procedural fidelity, safety-critical deviations, or case complexity. This narrative framework review synthesized evidence from MEDLINE, Embase, and Web of Science from inception to May 10, 2026, focusing on technical difficulty, surgical quality assessment, pathology-centered oncologic adequacy, risk-adjusted outcomes, and artificial intelligence (AI)-enabled audit. Technical difficulty was conceptualized as a case- and context-dependent risk-adjustment layer shaped by anatomical complexity, vascular variation, therapy-altered tissue planes, visceral adiposity, operative platform, team workflow, and learning stage. Surgical quality was defined as a multidomain construct integrating process metrics, pathology metrics, and risk-adjusted clinical outcomes. The proposed framework provides audit-oriented guidance for identifying a simplified minimum dataset, prioritizing high-risk D2 segments for selective process review, and interpreting process, pathology, and outcome indicators together after adjustment for technical difficulty. AI may support scalable audit through video indexing, phase and step recognition, extraction of high-risk operative segments, assisted event logging, and structured feedback. However, AI outputs should be treated as candidate measurement signals requiring human confirmation, expert surgical review, pathology-based assessment, external validation, governance, and post-deployment monitoring. Future validation should proceed stepwise, from feasibility testing and inter-rater reliability assessment to prospective workflow evaluation and multicenter assessment of audit efficiency, benchmarking validity, and process- or patient-level outcomes. Quality assessment in minimally invasive D2 lymphadenectomy should shift from isolated surrogate endpoints toward an auditable, difficulty-adjusted framework that makes \"D2 achieved\" more measurable, reviewable, and clinically meaningful."
+      }
+    ],
+    "article_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "corrections": [],
+    "dates": {
+      "received": "2026-6-7",
+      "accepted": "2026-8-14",
+      "medline": "2026-11-27",
+      "pubmed": "2026-11-27",
+      "entrez": "2026-11-27",
+      "pmc-release": "2026-9-5"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.933835+00:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43099649/",
+    "id": "HPBAI-CAND-110b96df39bd0808",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "PubMed"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-850aa0a5987e2294": {
+    "pmid": "43099445",
+    "title": "A 2.5D Transformer-based multi-modal fusion framework for differentiating between brucellar spondylitis and spinal tuberculosis: a multicenter study.",
+    "doi": "10.1186/s12880-026-02762-w",
+    "pmcid": "PMC13813501",
+    "journal": "BMC medical imaging",
+    "year": "2026",
+    "authors": [
+      "Alimujiang Abudusalamu",
+      "Zheng Hao",
+      "Lin Jie",
+      "Jienbai Wulan",
+      "Guo Jian",
+      "Wang Xi",
+      "Zhao Meng",
+      "Jin Dian",
+      "Ma Junchao",
+      "Xie Songsong",
+      "Jia Qiyu",
+      "Ma Chuang"
+    ],
+    "abstract": [
+      {
+        "label": "PURPOSE",
+        "text": "Differentiating Brucellar Spondylitis (BS) from Spinal Tuberculosis (STB) remains a clinical conundrum due to their overlapping radiological and clinical manifestations. Accurate early diagnosis is critical for determining appropriate antibiotic regimens and surgical interventions. This study aims to develop a non-invasive, multi-modal diagnostic framework utilizing 2.5D deep learning and Transformer mechanisms as a potential adjunct to assist differentiation."
+      },
+      {
+        "label": "PATIENTS AND METHODS",
+        "text": "In this retrospective multicenter study, clinical and MRI data from 238 patients (169 BS, 69 STB) were analyzed, with class imbalance addressed during model development. Data from Center A (n = 198) were divided into training (n = 138) and internal validation (n = 60) sets; Center B provided an external test set (n = 40). We developed a multimodal differential diagnosis model that integrated clinical features, MRI radiomics, and a 2.5D deep learning network. Lesions were segmented (3D Slicer), radiomic features were extracted and screened, and a 2.5D model was constructed. A Transformer architecture then achieved deep fusion of multimodal features. Performance was evaluated using metrics such as the area under the curve (AUC), sensitivity, and specificity."
+      },
+      {
+        "label": "RESULTS",
+        "text": "ResNet18 demonstrated the best performance in slice-level prediction, achieving AUCs of 0.863, 0.766, and 0.791 in the training, validation, and test cohorts, respectively. The Transformer fusion model showed outstanding performance, achieving AUCs of 0.901 in the validation cohort, significantly outperforming multiple instance learning (0.812) and ensemble fusion (0.807). The final combined model yielded AUCs of 0.957 (95% CI: 0.928-0.986) in training, 0.916 (95% CI: 0.834-0.998) in validation, and 0.896 (95% CI: 0.797-0.994) in test, showing the most balanced performance. Calibration curves and decision curves validated the model's reliability and potential clinical utility."
+      },
+      {
+        "label": "CONCLUSION",
+        "text": "Compared with traditional methods, the proposed 2.5D Transformer-based multimodal model demonstrated superior performance in differentiating BS from STB. Developed and validated with multi-center data, this framework offers a promising non-invasive adjunctive means to facilitate timely and accurate treatment decision-making in endemic regions, though prospective validation is warranted to further establish its generalizability."
+      }
+    ],
+    "article_types": [
+      "Journal Article",
+      "Multicenter Study"
+    ],
+    "corrections": [],
+    "dates": {
+      "received": "2026-2-19",
+      "accepted": "2026-8-31",
+      "medline": "2026-11-27",
+      "pubmed": "2026-11-27",
+      "entrez": "2026-11-27",
+      "pmc-release": "2026-9-7"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.933874+00:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43099445/",
+    "id": "HPBAI-CAND-850aa0a5987e2294",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "PubMed"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-c27cdd1528c839bc": {
+    "pmid": "43059969",
+    "title": "Deep learning models detect neuromuscular disease and quantify functional impairment from video-derived biomechanics data.",
+    "doi": "10.21203/rs.3.rs-11225286/v1",
+    "pmcid": "PMC13778991",
+    "journal": "Research square",
+    "year": "2026",
+    "authors": [
+      "Covitz Sydney C",
+      "Ruth Parker S",
+      "Vogt-Domke Shelby",
+      "Ong Carmichael",
+      "Tan Tian",
+      "Chun Audrey",
+      "Ismail Sarah",
+      "Karman Lin",
+      "Muccini Julie",
+      "Li Shannon",
+      "Rogers Melina",
+      "Uhlrich Scott",
+      "Day John W",
+      "Hicks Jennifer L",
+      "de Monts Constance",
+      "Duong Tina",
+      "Delp Scott L"
+    ],
+    "abstract": [
+      {
+        "label": "",
+        "text": "Measurements of human movement are critical for evaluating patients with neuromuscular diseases. However, current clinical tools are limited in sensitivity and can fail to detect the full spectrum of movement changes patients may exhibit. These limitations can obscure early signs of decline, delaying interventions that could preserve function and independence. OpenCap--a smartphone application that performs video-based markerless motion capture--can help address this gap by enabling scalable, out-of-lab measurements of human movement. Here, we present a method for both detecting disease and quantifying the severity of impaired movement from smartphone videos of a patient's motion. We used OpenCap to measure kinematics from 337 individuals with diagnoses spanning 12 rare, genetically-defined neuromuscular diseases and 78 age-matched healthy controls. Our dataset is the largest existing publicly available resource of body segment kinematics for this class of diseases. These data were collected in neuromuscular clinics during regular clinic visits as well as at conferences and community events across the United States. We trained deep learning models on these kinematic time series to differentiate between participants with neuromuscular disease and controls (AUROC = 0.97 [0.93-1.00]). We also developed a movement impairment severity score that correlates with both participants' ratings of their own functional abilities (ρ= -0.81, p<0.001) and existing clinical tests of movement capabilities such as run speed (ρ= -0.83, p<0.001). Our methods for detecting disease and deriving quantitative biomarkers of movement impairment from smartphone videos have the potential to complement clinical assessments, inform screening protocols, and improve clinical trial endpoints."
+      }
+    ],
+    "article_types": [
+      "Journal Article",
+      "Preprint"
+    ],
+    "corrections": [],
+    "dates": {
+      "pubmed": "2026-11-20",
+      "medline": "2026-11-20",
+      "entrez": "2026-11-20",
+      "pmc-release": "2026-11-18"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.933911+00:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43059969/",
+    "id": "HPBAI-CAND-c27cdd1528c839bc",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "PubMed"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-3e5e868bcd78fca3": {
+    "pmid": "42731777",
+    "title": "Augmented and mixed reality as auxiliary tools in dental procedures and their integration with artificial intelligence: A scoping review.",
+    "doi": "10.1016/j.jdent.2026.107043",
+    "pmcid": "",
+    "journal": "Journal of dentistry",
+    "year": "2027",
+    "authors": [
+      "Pinós Matheus",
+      "Sesma Newton",
+      "Flach Giovani",
+      "Mukai Eduardo"
+    ],
+    "abstract": [
+      {
+        "label": "OBJECTIVES",
+        "text": "To map and synthesize the scientific evidence regarding the use of Augmented Reality (AR) and Mixed Reality (MR) as auxiliary tools in dental procedures, and to examine the extent to which Artificial Intelligence (AI) has been integrated into these workflows."
+      },
+      {
+        "label": "DATA",
+        "text": "A scoping review was conducted in accordance with the PRISMA-ScR guidelines and the Joanna Briggs Institute (JBI) recommendations. The study selection and data extraction processes were carried out by two independent reviewers, with disagreements resolved by consensus."
+      },
+      {
+        "label": "SOURCES",
+        "text": "Searches were performed in PubMed, Scopus, and Web of Science for studies published up to June 2025."
+      },
+      {
+        "label": "STUDY SELECTION",
+        "text": "Fifteen studies were included from a total of 1,457 records identified. Most of the evidence was concentrated in implant dentistry, where MR-based dynamic navigation achieved sub-millimetric accuracy (e.g., three-dimensional entry deviation of 0.417 mm) and outperformed the freehand technique. Improvements in angular accuracy (up to 72% among inexperienced operators) were observed in orthodontic mini-implant placement, and more conservative tissue removal was reported in endodontic access and in tooth preparation. In zygomatic implant placement, however, the freehand technique was not surpassed in apical or angular accuracy, and accuracy improved only when robotic stabilization was added. Artificial Intelligence was identified in a minority of the included studies and, where present, was restricted to preparatory stages of the workflow, namely automated segmentation, image registration, and planning support, rather than to intraoperative execution."
+      },
+      {
+        "label": "CONCLUSIONS",
+        "text": "AR and MR were applied predominantly as intraoperative visualization and navigation aids and showed accuracy superior to freehand execution, whereas AI functioned as an enabling technology confined to the preparatory stages of the workflow. Given the predominance of in vitro and proof-of-concept designs, these findings indicate technical feasibility rather than established clinical effectiveness, and multicenter randomized trials with independent validation of the systems remain necessary before clinical adoption can be established."
+      }
+    ],
+    "article_types": [
+      "Journal Article",
+      "Scoping Review",
+      "Review"
+    ],
+    "corrections": [],
+    "dates": {
+      "received": "2026-6-16",
+      "revised": "2026-8-1",
+      "accepted": "2026-9-9",
+      "medline": "2026-11-28",
+      "pubmed": "2026-9-13",
+      "entrez": "2026-9-12"
+    },
+    "source": "PubMed EFetch XML",
+    "checked_at": "2026-11-30T10:46:21.934895+00:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42731777/",
+    "id": "HPBAI-CAND-3e5e868bcd78fca3",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
+    "sources": [
+      "PubMed"
+    ],
+    "search_organs": [
+      "可迁移方法"
+    ],
+    "identity_status": "数据库候选；内容与资源页面尚待核对"
+  },
+  "HPBAI-CAND-400d9c96af292b1d": {
+    "title": "A colour-marker tracker for pose estimation of slender surgical instruments: vision-language-model-guided adaptive colour calibration",
+    "arxiv": "2611.29421",
+    "url": "https://arxiv.org/abs/2611.29421v1",
+    "doi": "",
+    "year": "2026",
+    "updated": "2026-11-22T11:56:51Z",
+    "publication_date": "2026-11-22T11:56:51Z",
+    "journal_ref": "",
+    "id": "HPBAI-CAND-400d9c96af292b1d",
+    "kind": "candidate",
+    "collection_id": "hpb-ai-video",
+    "first_discovered": "2026-11-30T10:44:36.026541+00:00",
+    "last_seen": "2026-11-30T10:44:36.026541+00:00",
     "sources": [
       "arXiv"
     ],
