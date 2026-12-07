@@ -5,31 +5,44 @@
     "page_changes": {
       "https://jomi.com/article/485/robotic-hepatectomy-for-a-segment-vvi-suspected-hcc-lesion-with-cholecystectomy-and-evaluation-by-ultrasound-and-excisional-biopsy-of-a-segment-ivb-lesion": {
         "scope": "main",
-        "before": "7270c8eceefd25eaab13e8737039e971bc17df39fdb116aee0a7c07c31f600f3",
-        "after": "18c71c87cfa90ba6eb0ca9de4a355365d1fa1886fd37bb6f1a4ef828a1e587cb",
-        "previous_checked_at": "2026-11-23T09:45:50.102397+00:00",
-        "checked_at": "2026-11-30T10:23:17.771490+00:00",
+        "before": "18c71c87cfa90ba6eb0ca9de4a355365d1fa1886fd37bb6f1a4ef828a1e587cb",
+        "after": "5f13d3a1c258dd51fa61e827b208bbd0b727ca871dcf192099bafd03b771e1aa",
+        "previous_checked_at": "2026-11-30T10:23:17.771490+00:00",
+        "checked_at": "2026-12-07T10:37:06.364036+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:23:17.771490+00:00",
+    "last_detected_at": "2026-12-07T10:37:06.364036+00:00",
     "source": "https://jomi.com/article/485/robotic-hepatectomy-for-a-segment-vvi-suspected-hcc-lesion-with-cholecystectomy-and-evaluation-by-ultrasound-and-excisional-biopsy-of-a-segment-ivb-lesion",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
   "L012": {
     "detected_at": "2026-10-05T07:12:04.222597+00:00",
-    "changes": {},
+    "changes": {
+      "corrections": {
+        "before": [],
+        "after": [
+          {
+            "type": "CommentIn",
+            "pmid": "38684929",
+            "citation": "Nat Rev Clin Oncol. 2024 Jul;21(7):484. doi: 10.1038/s41571-024-00900-3.",
+            "note": ""
+          }
+        ],
+        "source": "PubMed"
+      }
+    },
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11107897/": {
         "scope": "fulltext",
-        "before": "722283e98089c665189719067bcbdcaec8b20672158d2cb4699f2fcf92c4066c",
-        "after": "b0d3e7c2b67bb356a7a9ad46ca996aca67a5fad3882e635638bfab27cfef3f94",
-        "previous_checked_at": "2026-11-23T09:45:52.076730+00:00",
-        "checked_at": "2026-11-30T10:23:20.110336+00:00",
+        "before": "b0d3e7c2b67bb356a7a9ad46ca996aca67a5fad3882e635638bfab27cfef3f94",
+        "after": "36afc11a5fa719533c3bca3e8dea54da02673c585b743eba5c338097d884da00",
+        "previous_checked_at": "2026-11-30T10:23:20.110336+00:00",
+        "checked_at": "2026-12-07T10:37:45.168652+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:23:20.110336+00:00",
+    "last_detected_at": "2026-12-07T10:37:45.168652+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11107897/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -47,14 +60,14 @@
       },
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161259/": {
         "scope": "fulltext",
-        "before": "73050f3f4bac157cb1bf98d993a1d6a821b53bb3c397adfdf6a80b8c94001b33",
-        "after": "5e5b6ce80ea8d6c7b3e32ce745402d6d43d09896c5f352a0b9ed0da64c8bc213",
-        "previous_checked_at": "2026-11-23T09:45:51.205812+00:00",
-        "checked_at": "2026-11-30T10:23:18.641544+00:00",
+        "before": "5e5b6ce80ea8d6c7b3e32ce745402d6d43d09896c5f352a0b9ed0da64c8bc213",
+        "after": "84bf042b5d1916498af5eebd66d86f24083fb595c1c9e9e5cb3d3846e24c3f7d",
+        "previous_checked_at": "2026-11-30T10:23:18.641544+00:00",
+        "checked_at": "2026-12-07T10:37:10.141415+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:23:18.641544+00:00",
+    "last_detected_at": "2026-12-07T10:37:10.141415+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161259/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -64,14 +77,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10408219/": {
         "scope": "fulltext",
-        "before": "ab4bbca076eb8690c014c81357dce4161a11983dcd6a69c888d269f39f01b000",
-        "after": "8184bd0a5e79d4d457d5d46607ad73492a0a1133731a9556ac578552a70c4107",
-        "previous_checked_at": "2026-11-23T09:48:24.055947+00:00",
-        "checked_at": "2026-11-30T10:25:51.445231+00:00",
+        "before": "8184bd0a5e79d4d457d5d46607ad73492a0a1133731a9556ac578552a70c4107",
+        "after": "75fb045b48a6a32d8ea683d86a90f47642e49ac5f4ccdcc4eded301c046d51b2",
+        "previous_checked_at": "2026-11-30T10:25:51.445231+00:00",
+        "checked_at": "2026-12-07T10:40:23.810606+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:25:51.445231+00:00",
+    "last_detected_at": "2026-12-07T10:40:23.810606+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10408219/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -89,14 +102,14 @@
       },
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12199258/": {
         "scope": "fulltext",
-        "before": "8c974cdbaab811d840d0b8ed0bc38e8e365401a080a0468e00e9f46d405282f1",
-        "after": "b3a13a51a955bc4b8daaa951bedb3e063e4daeadcd3eb8295112387a58279a67",
-        "previous_checked_at": "2026-11-23T09:48:46.665968+00:00",
-        "checked_at": "2026-11-30T10:26:13.418900+00:00",
+        "before": "b3a13a51a955bc4b8daaa951bedb3e063e4daeadcd3eb8295112387a58279a67",
+        "after": "4b30de32495e13e650197ade4f41a86ba4113f11a9f98afe94a95ee328de3845",
+        "previous_checked_at": "2026-11-30T10:26:13.418900+00:00",
+        "checked_at": "2026-12-07T10:40:47.110289+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:26:13.418900+00:00",
+    "last_detected_at": "2026-12-07T10:40:47.110289+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12199258/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -106,14 +119,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/en/custom/news/id/0498fe7b-3e8b-4d6a-936d-1577c5a521f1": {
         "scope": "main",
-        "before": "98916d755d3040a757d5a25e59e91ad6e4619a21d58138d5a4f71f17aada12cc",
-        "after": "612c910e5f1ecdbd3f092386b8d2a9c4c0b7f53a120cc09452046fdde8b1ea28",
-        "previous_checked_at": "2026-11-23T09:49:35.675013+00:00",
-        "checked_at": "2026-11-30T10:26:45.929627+00:00",
+        "before": "612c910e5f1ecdbd3f092386b8d2a9c4c0b7f53a120cc09452046fdde8b1ea28",
+        "after": "c638977a38a05bc4de6e1c3387f45b068d6603585aeb1e9fa7089903c970c1a4",
+        "previous_checked_at": "2026-11-30T10:26:45.929627+00:00",
+        "checked_at": "2026-12-07T10:42:04.749440+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:26:45.929627+00:00",
+    "last_detected_at": "2026-12-07T10:42:04.749440+00:00",
     "source": "https://www.lcgdbzz.com/en/custom/news/id/0498fe7b-3e8b-4d6a-936d-1577c5a521f1",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -123,14 +136,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10494765/": {
         "scope": "fulltext",
-        "before": "3df6fb469e8a41c3e4cd4033df2a06f5e17f33d69b9ba1ff6fad04cafa545f24",
-        "after": "c6f86ec5da61e5474fc338454dd3093b3a43a8a5ed8d73ab0b8f6229528daf43",
-        "previous_checked_at": "2026-11-23T09:49:42.426584+00:00",
-        "checked_at": "2026-11-30T10:26:57.326998+00:00",
+        "before": "c6f86ec5da61e5474fc338454dd3093b3a43a8a5ed8d73ab0b8f6229528daf43",
+        "after": "0f21883f206ff7b6f3fbbb364e479ca1ff65d59d10b1505969d0a32a9e4e4841",
+        "previous_checked_at": "2026-11-30T10:26:57.326998+00:00",
+        "checked_at": "2026-12-07T10:42:50.742443+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:26:57.326998+00:00",
+    "last_detected_at": "2026-12-07T10:42:50.742443+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10494765/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -140,10 +153,10 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7407587/": {
         "scope": "fulltext",
-        "before": "50231343fbec797b0e52c8b3a57ff63cf48a6d32a5efca5304972cfe23c47681",
-        "after": "6c25866639ddfa49497777c6983368d3f426afe01cf55f5b3025c4220ec7283b",
-        "previous_checked_at": "2026-11-23T09:49:51.570944+00:00",
-        "checked_at": "2026-11-30T10:27:13.001509+00:00",
+        "before": "6c25866639ddfa49497777c6983368d3f426afe01cf55f5b3025c4220ec7283b",
+        "after": "b4918ce07ee0ee06c15bc91fe19b435cdfa1c4f3cd91e966d6cec77010ff7ab9",
+        "previous_checked_at": "2026-11-30T10:27:13.001509+00:00",
+        "checked_at": "2026-12-07T10:43:09.771840+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       },
       "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7407587/fullTextXML": {
@@ -155,7 +168,7 @@
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:27:13.001509+00:00",
+    "last_detected_at": "2026-12-07T10:43:09.771840+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7407587/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -165,14 +178,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11334013/": {
         "scope": "fulltext",
-        "before": "ed2703a93ddcefcf3bff2509392e3a3b08b677af347042e7a4ebd0e423a7bd07",
-        "after": "7668952d5cb7492ed2c07550b06cf500d4988cdbe3d01f3461fb228d2ccdef1b",
-        "previous_checked_at": "2026-11-23T09:49:59.451112+00:00",
-        "checked_at": "2026-11-30T10:27:16.419816+00:00",
+        "before": "7668952d5cb7492ed2c07550b06cf500d4988cdbe3d01f3461fb228d2ccdef1b",
+        "after": "0e28fffdec1025b77e350f7097a2d0b14c954d1f9d719cc07e2dffd7ce4f39c3",
+        "previous_checked_at": "2026-11-30T10:27:16.419816+00:00",
+        "checked_at": "2026-12-07T10:45:19.344282+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:27:16.419816+00:00",
+    "last_detected_at": "2026-12-07T10:45:19.344282+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11334013/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -182,14 +195,14 @@
     "page_changes": {
       "https://jomi.com/article/500/hepatic-artery-infusion-hai-pump-placement-for-unresectable-intrahepatic-cholangiocarcinoma-with-vessel-abutment-and-intrahepatic-metastasis": {
         "scope": "main",
-        "before": "50fd6593a63e14821f26f0913b7175770b53dbf4bb4b9060599b23bf9316bb28",
-        "after": "9084b835d6dec7d212c55892f39a6d0d25b49cb08a7b9c60193b96ac9144e2e8",
-        "previous_checked_at": "2026-11-23T09:50:00.043054+00:00",
-        "checked_at": "2026-11-30T10:27:16.797003+00:00",
+        "before": "9084b835d6dec7d212c55892f39a6d0d25b49cb08a7b9c60193b96ac9144e2e8",
+        "after": "5c30640cba77c330924cf1d5ace71ad16a81beae13dbce13282f2c41afcac0f3",
+        "previous_checked_at": "2026-11-30T10:27:16.797003+00:00",
+        "checked_at": "2026-12-07T10:45:21.594333+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:27:16.797003+00:00",
+    "last_detected_at": "2026-12-07T10:45:21.594333+00:00",
     "source": "https://jomi.com/article/500/hepatic-artery-infusion-hai-pump-placement-for-unresectable-intrahepatic-cholangiocarcinoma-with-vessel-abutment-and-intrahepatic-metastasis",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -199,14 +212,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/en/custom/news/id/8451": {
         "scope": "main",
-        "before": "2d18b5170be41a2e458db233648e97aba2d8f5b0d10b32cf095804499eb9c62e",
-        "after": "765e94d15fdc1e3b1d544d109be8f980e889baae6c55cb134f29864ba17faccd",
-        "previous_checked_at": "2026-11-23T09:51:30.690983+00:00",
-        "checked_at": "2026-11-30T10:28:42.673773+00:00",
+        "before": "765e94d15fdc1e3b1d544d109be8f980e889baae6c55cb134f29864ba17faccd",
+        "after": "d6474230f2a7d94aed87601e6c4ec9e6723bce1ff7ec3f1ee701d66f87b52984",
+        "previous_checked_at": "2026-11-30T10:28:42.673773+00:00",
+        "checked_at": "2026-12-07T10:45:38.673086+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:28:42.673773+00:00",
+    "last_detected_at": "2026-12-07T10:45:38.673086+00:00",
     "source": "https://www.lcgdbzz.com/en/custom/news/id/8451",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -216,14 +229,14 @@
     "page_changes": {
       "https://jomi.com/article/442/laparoscopic-subtotal-fenestrating-cholecystectomy-in-a-cirrhotic-patient": {
         "scope": "main",
-        "before": "300b0afaef3f11e76819e53b2e79cf69ba0bf95dfc118d74d7238940b7b3a812",
-        "after": "40330c3dc187fcb3aece817346554fff6bb5e2e2ba42af556df9a866ca9cfe81",
-        "previous_checked_at": "2026-11-23T09:51:46.687132+00:00",
-        "checked_at": "2026-11-30T10:28:53.252183+00:00",
+        "before": "40330c3dc187fcb3aece817346554fff6bb5e2e2ba42af556df9a866ca9cfe81",
+        "after": "8e120c4cbee804ada69b9448856f401db87f48d7de8cec354f315fc42110857c",
+        "previous_checked_at": "2026-11-30T10:28:53.252183+00:00",
+        "checked_at": "2026-12-07T10:48:47.268453+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:28:53.252183+00:00",
+    "last_detected_at": "2026-12-07T10:48:47.268453+00:00",
     "source": "https://jomi.com/article/442/laparoscopic-subtotal-fenestrating-cholecystectomy-in-a-cirrhotic-patient",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -233,14 +246,14 @@
     "page_changes": {
       "https://jomi.com/article/524/robotic-cholecystectomy-for-chronic-cholecystitis-for-a-patient-with-recurrent-gallstone-pancreatitis-and-a-percutaneous-cholecystostomy-tube": {
         "scope": "main",
-        "before": "08278925bad97f276459cd4a62e0852c2a771f7197dab56e33609dfcf7e9a20e",
-        "after": "399bd00281c7883649cf8b62e1548489cf25ca54900e1884815320d9a85aa525",
-        "previous_checked_at": "2026-11-23T09:51:47.075950+00:00",
-        "checked_at": "2026-11-30T10:28:53.481964+00:00",
+        "before": "399bd00281c7883649cf8b62e1548489cf25ca54900e1884815320d9a85aa525",
+        "after": "843dbde9af21102ce37eb643239c4bb8dadf311887647e223782019663006c24",
+        "previous_checked_at": "2026-11-30T10:28:53.481964+00:00",
+        "checked_at": "2026-12-07T10:49:33.060557+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:28:53.481964+00:00",
+    "last_detected_at": "2026-12-07T10:49:33.060557+00:00",
     "source": "https://jomi.com/article/524/robotic-cholecystectomy-for-chronic-cholecystitis-for-a-patient-with-recurrent-gallstone-pancreatitis-and-a-percutaneous-cholecystostomy-tube",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -250,14 +263,14 @@
     "page_changes": {
       "https://www.sages.org/publications/guidelines/safe-cholecystectomy-multi-society-practice-guideline/": {
         "scope": "fulltext",
-        "before": "1a9c8beda6e25b5dbe016dd3a27a5b73a9e593e6df219c8c10e963543f66fbcc",
-        "after": "6f39017e18b73818a783061a507d145a686f9b2a6f3d8e3c0daa59544216dc16",
-        "previous_checked_at": "2026-11-23T09:51:47.793141+00:00",
-        "checked_at": "2026-11-30T10:28:54.129123+00:00",
+        "before": "6f39017e18b73818a783061a507d145a686f9b2a6f3d8e3c0daa59544216dc16",
+        "after": "d8885efd048f8d9d21b2dc09c22aec50bbca2583b57392fb50a23d73e601b51b",
+        "previous_checked_at": "2026-11-30T10:28:54.129123+00:00",
+        "checked_at": "2026-12-07T10:49:54.617571+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:28:54.129123+00:00",
+    "last_detected_at": "2026-12-07T10:49:54.617571+00:00",
     "source": "https://www.sages.org/publications/guidelines/safe-cholecystectomy-multi-society-practice-guideline/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -267,14 +280,14 @@
     "page_changes": {
       "https://jomi.com/article/290.12/open-cholecystectomy-for-gallbladder-disease": {
         "scope": "main",
-        "before": "e7575b8e58171d21f2e4c79181e48785d4f5fbc713fd78a860fb9bbf5134f1f8",
-        "after": "b565d00ddfba0ba638038825cf7afffa3d12843197d0b716abbcf5170d973358",
-        "previous_checked_at": "2026-11-23T09:51:48.536236+00:00",
-        "checked_at": "2026-11-30T10:29:03.501443+00:00",
+        "before": "b565d00ddfba0ba638038825cf7afffa3d12843197d0b716abbcf5170d973358",
+        "after": "95159503a0836f1e24bc2099e0475bd9384c8b62483238a86bcc31f661386d69",
+        "previous_checked_at": "2026-11-30T10:29:03.501443+00:00",
+        "checked_at": "2026-12-07T10:50:09.336055+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:03.501443+00:00",
+    "last_detected_at": "2026-12-07T10:50:09.336055+00:00",
     "source": "https://jomi.com/article/290.12/open-cholecystectomy-for-gallbladder-disease",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -284,14 +297,14 @@
     "page_changes": {
       "https://jomi.com/article/278.3/open-cholecystectomy-for-gallstone-disease": {
         "scope": "main",
-        "before": "c61633ba8799f1a37f9e9fe410ccabee70182643eb5f0a3d4e4b4ce00cb8bed2",
-        "after": "e80190ab690c5de11fd6b448b88ddffb92c1127f7a248b11294efe632500d883",
-        "previous_checked_at": "2026-11-23T09:51:48.822597+00:00",
-        "checked_at": "2026-11-30T10:29:03.660502+00:00",
+        "before": "e80190ab690c5de11fd6b448b88ddffb92c1127f7a248b11294efe632500d883",
+        "after": "8c821e3570cf0ccc94201bda95dfbcacde453d8bedc85897d15e6b51ed236256",
+        "previous_checked_at": "2026-11-30T10:29:03.660502+00:00",
+        "checked_at": "2026-12-07T10:50:09.722813+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:03.660502+00:00",
+    "last_detected_at": "2026-12-07T10:50:09.722813+00:00",
     "source": "https://jomi.com/article/278.3/open-cholecystectomy-for-gallstone-disease",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -301,14 +314,14 @@
     "page_changes": {
       "https://jomi.com/article/523/robotic-cholecystectomy-for-recurrent-gallstone-pancreatitis-in-a-patient-with-prior-distal-pancreatectomy-and-splenectomy-for-acinar-cell-carcinoma": {
         "scope": "main",
-        "before": "3d2cef842edd28c864d2fe37e5b026a256c3fc7ac4a2bf11ef26208c4268f2a8",
-        "after": "2f44f125ba7e3b0c6138c8752eb54abfe442ba21ed507fbe5a83e4079e4e8869",
-        "previous_checked_at": "2026-11-23T09:51:49.739473+00:00",
-        "checked_at": "2026-11-30T10:29:04.268255+00:00",
+        "before": "2f44f125ba7e3b0c6138c8752eb54abfe442ba21ed507fbe5a83e4079e4e8869",
+        "after": "d543e0b42696f4891d458c81e8cd14d4452285b9c46d8f151dcd841dc8bf6e1c",
+        "previous_checked_at": "2026-11-30T10:29:04.268255+00:00",
+        "checked_at": "2026-12-07T10:51:24.645596+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:04.268255+00:00",
+    "last_detected_at": "2026-12-07T10:51:24.645596+00:00",
     "source": "https://jomi.com/article/523/robotic-cholecystectomy-for-recurrent-gallstone-pancreatitis-in-a-patient-with-prior-distal-pancreatectomy-and-splenectomy-for-acinar-cell-carcinoma",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -318,14 +331,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/custom/news/id/8d811f80-eeef-4d63-8c6a-2994f695c288": {
         "scope": "main",
-        "before": "11fd99254a28f01542cad6c87ff63420d4c75cd00648c92a4d90fc2a03bc2982",
-        "after": "090dc2a6e7c3c15f4c5c2ef3b217cbae6696ff5d0b51de5329ec8e5483643b5a",
-        "previous_checked_at": "2026-11-23T09:51:50.200225+00:00",
-        "checked_at": "2026-11-30T10:29:04.936507+00:00",
+        "before": "090dc2a6e7c3c15f4c5c2ef3b217cbae6696ff5d0b51de5329ec8e5483643b5a",
+        "after": "a1ae67a87a9c52a9d3f93196de4754a4fdf700d893a7514af4a5f5d890977a38",
+        "previous_checked_at": "2026-11-30T10:29:04.936507+00:00",
+        "checked_at": "2026-12-07T10:51:25.044564+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:04.936507+00:00",
+    "last_detected_at": "2026-12-07T10:51:25.044564+00:00",
     "source": "https://www.lcgdbzz.com/custom/news/id/8d811f80-eeef-4d63-8c6a-2994f695c288",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -335,14 +348,14 @@
     "page_changes": {
       "https://jomi.com/article/501/robotic-cholecystectomy-for-porcelain-gallbladder-and-a-68-cm-stone": {
         "scope": "main",
-        "before": "6b19fbb48df015ad6dacc5d8f5aa3bbcc78dfe78dd58b5d86ce385afe2e1b2db",
-        "after": "0152afaef063525d28fd9f1ef699cfcb70d9c5482ccae0a67a78dea7939db111",
-        "previous_checked_at": "2026-11-23T09:52:09.107061+00:00",
-        "checked_at": "2026-11-30T10:29:49.644263+00:00",
+        "before": "0152afaef063525d28fd9f1ef699cfcb70d9c5482ccae0a67a78dea7939db111",
+        "after": "841f0f7ad5c0116a97e017dcdb82356d2ccfb18e607d84a74439f3636839298f",
+        "previous_checked_at": "2026-11-30T10:29:49.644263+00:00",
+        "checked_at": "2026-12-07T10:52:05.685718+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:49.644263+00:00",
+    "last_detected_at": "2026-12-07T10:52:05.685718+00:00",
     "source": "https://jomi.com/article/501/robotic-cholecystectomy-for-porcelain-gallbladder-and-a-68-cm-stone",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -352,14 +365,14 @@
     "page_changes": {
       "https://jomi.com/article/544/robotic-assisted-transcystic-endoscopic-common-bile-duct-exploration": {
         "scope": "main",
-        "before": "834584560efe1d33d44ed12a8de6026edef38faa42fafee981e5e9bdc5937601",
-        "after": "ea132a25c519f21f5120118e752287b064d1af2864ebebf561e520b9e06260c1",
-        "previous_checked_at": "2026-11-23T09:52:09.389990+00:00",
-        "checked_at": "2026-11-30T10:29:49.724827+00:00",
+        "before": "ea132a25c519f21f5120118e752287b064d1af2864ebebf561e520b9e06260c1",
+        "after": "441478a87710ef2736b6f59b42f16872aae950c031f6a0ee84ea5797f5668615",
+        "previous_checked_at": "2026-11-30T10:29:49.724827+00:00",
+        "checked_at": "2026-12-07T10:52:06.120195+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:49.724827+00:00",
+    "last_detected_at": "2026-12-07T10:52:06.120195+00:00",
     "source": "https://jomi.com/article/544/robotic-assisted-transcystic-endoscopic-common-bile-duct-exploration",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -369,14 +382,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/en/custom/news/id/39e67013-2c47-4d7b-b706-72a63190560f": {
         "scope": "main",
-        "before": "65009b6dfd7817c978489302a5e3d8a7d073a20d074cb25c7fa342a3e854f857",
-        "after": "f0b237bd1c58141c5abf5a4f49d4da4008672d49f3580c3e2f0d2738c8370229",
-        "previous_checked_at": "2026-11-23T09:52:03.218328+00:00",
-        "checked_at": "2026-11-30T10:29:26.109243+00:00",
+        "before": "f0b237bd1c58141c5abf5a4f49d4da4008672d49f3580c3e2f0d2738c8370229",
+        "after": "2044943d5e7e209c9e06b6d1a03eb1e9518ee4f749da7fc0be0ac711bb228741",
+        "previous_checked_at": "2026-11-30T10:29:26.109243+00:00",
+        "checked_at": "2026-12-07T10:51:47.144258+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:26.109243+00:00",
+    "last_detected_at": "2026-12-07T10:51:47.144258+00:00",
     "source": "https://www.lcgdbzz.com/en/custom/news/id/39e67013-2c47-4d7b-b706-72a63190560f",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -386,14 +399,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/custom/news/id/5ef9241c-353b-466f-814d-af36606ac460": {
         "scope": "main",
-        "before": "e4acacdbcd5c83ba583667fa2bea286754cf3817589f883518e477a40c75f936",
-        "after": "13bc92aebde4fb5da64581d6162575b13bd62f50bdd4907fbc3113be0ea11c00",
-        "previous_checked_at": "2026-11-23T09:52:25.839022+00:00",
-        "checked_at": "2026-11-30T10:29:50.537382+00:00",
+        "before": "13bc92aebde4fb5da64581d6162575b13bd62f50bdd4907fbc3113be0ea11c00",
+        "after": "0a0cda1213daed1708f7faec2100669131984fdf33dfe299af984f7744e6bc1d",
+        "previous_checked_at": "2026-11-30T10:29:50.537382+00:00",
+        "checked_at": "2026-12-07T10:52:09.530008+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:50.537382+00:00",
+    "last_detected_at": "2026-12-07T10:52:09.530008+00:00",
     "source": "https://www.lcgdbzz.com/custom/news/id/5ef9241c-353b-466f-814d-af36606ac460",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -403,14 +416,14 @@
     "page_changes": {
       "https://jomi.com/article/251/laparoscopic-cholecystectomy": {
         "scope": "main",
-        "before": "04b0853dec913613b8168dd2a3b8d3dbe17b21f8ab675153bfc096f69f275e45",
-        "after": "cb5ee7f72ebd5fcccc7dd7e3d613dfed76bc922035aa9d09ab00b9c1848930fd",
-        "previous_checked_at": "2026-11-23T09:53:35.295682+00:00",
-        "checked_at": "2026-11-30T10:30:42.562849+00:00",
+        "before": "cb5ee7f72ebd5fcccc7dd7e3d613dfed76bc922035aa9d09ab00b9c1848930fd",
+        "after": "6d35b4355eada8e8605df8c74233677b808de5d27ecbfcca70d1f02ae630b895",
+        "previous_checked_at": "2026-11-30T10:30:42.562849+00:00",
+        "checked_at": "2026-12-07T10:52:52.917465+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:30:42.562849+00:00",
+    "last_detected_at": "2026-12-07T10:52:52.917465+00:00",
     "source": "https://jomi.com/article/251/laparoscopic-cholecystectomy",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -420,14 +433,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11339699/": {
         "scope": "main",
-        "before": "589a9c25e293148bd581760acdb24eec432fd744007dfc8ef4764ef2e6a872c0",
-        "after": "dfdc31bfdfbd49e1e417997da866ef4c6b7ce51a475170d811e685f7896ff420",
-        "previous_checked_at": "2026-11-23T09:53:46.819151+00:00",
-        "checked_at": "2026-11-30T10:30:54.607800+00:00",
+        "before": "dfdc31bfdfbd49e1e417997da866ef4c6b7ce51a475170d811e685f7896ff420",
+        "after": "83862a0df0fe995758775b8c0f1e491fe36dd80efbb3100a217a9b29cfd79ddf",
+        "previous_checked_at": "2026-11-30T10:30:54.607800+00:00",
+        "checked_at": "2026-12-07T10:53:01.749792+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:30:54.607800+00:00",
+    "last_detected_at": "2026-12-07T10:53:01.749792+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11339699/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -437,14 +450,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/cn/article/doi/10.12449/JCH241007?viewType=HTML": {
         "scope": "main",
-        "before": "84e74baa322de496eebe9d1b6849aca05ccbf8f83515640f5176b069535ebe66",
-        "after": "49d7ddde75a527956d32209cf022a58a13714a1403f1f5ef62f4e7b0f4c258ac",
-        "previous_checked_at": "2026-11-23T09:52:51.726655+00:00",
-        "checked_at": "2026-11-30T10:30:26.885439+00:00",
+        "before": "49d7ddde75a527956d32209cf022a58a13714a1403f1f5ef62f4e7b0f4c258ac",
+        "after": "b9ebb2181919f10e7647b50d01ce745b8932cd181d404cb719f3f17cac73bd60",
+        "previous_checked_at": "2026-11-30T10:30:26.885439+00:00",
+        "checked_at": "2026-12-07T10:52:34.300357+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:30:26.885439+00:00",
+    "last_detected_at": "2026-12-07T10:52:34.300357+00:00",
     "source": "https://www.lcgdbzz.com/cn/article/doi/10.12449/JCH241007?viewType=HTML",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -454,14 +467,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/en/custom/news/id/9151": {
         "scope": "main",
-        "before": "e7d13952f308c52a842f2f3fa781ad79fcc9597f8e1b3fe7117bca630d303b8b",
-        "after": "490eab64b28ec5d53db51c222f07bd64fd8cdeee10d0882026886115df8cc20f",
-        "previous_checked_at": "2026-11-23T09:53:35.480540+00:00",
-        "checked_at": "2026-11-30T10:30:42.777538+00:00",
+        "before": "490eab64b28ec5d53db51c222f07bd64fd8cdeee10d0882026886115df8cc20f",
+        "after": "2d123c8820f22eb9ae349712b47dbc83f74f9d163a22a1b4cd254253bf3dcf1a",
+        "previous_checked_at": "2026-11-30T10:30:42.777538+00:00",
+        "checked_at": "2026-12-07T10:52:53.166002+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:30:42.777538+00:00",
+    "last_detected_at": "2026-12-07T10:52:53.166002+00:00",
     "source": "https://www.lcgdbzz.com/en/custom/news/id/9151",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -471,14 +484,14 @@
     "page_changes": {
       "https://jomi.com/article/279/open-radical-cholecystectomy-with-partial-hepatectomy-for-gallbladder-cancer": {
         "scope": "main",
-        "before": "abf8927b8a649a5a63d648b8b9db37804b4f327af93c6e18a6f5c16b2483712e",
-        "after": "d9efbd976573209cc8830031f4238b3f0050b10142526bbd5a3a7ff007b469ba",
-        "previous_checked_at": "2026-11-23T09:54:35.505384+00:00",
-        "checked_at": "2026-11-30T10:31:46.824178+00:00",
+        "before": "d9efbd976573209cc8830031f4238b3f0050b10142526bbd5a3a7ff007b469ba",
+        "after": "676516e60469c94aa215a06cd5f2eb1f6e71bee8c192186aa2e21c7efe8c6733",
+        "previous_checked_at": "2026-11-30T10:31:46.824178+00:00",
+        "checked_at": "2026-12-07T10:53:46.572954+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:31:46.824178+00:00",
+    "last_detected_at": "2026-12-07T10:53:46.572954+00:00",
     "source": "https://jomi.com/article/279/open-radical-cholecystectomy-with-partial-hepatectomy-for-gallbladder-cancer",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -488,14 +501,14 @@
     "page_changes": {
       "https://www.sages.org/publications/guidelines/guideline-for-the-management-of-bdi-following-cholecystectomy/": {
         "scope": "fulltext",
-        "before": "e154035bbf6240cb58efed2bb0038109c34becef66be16aeda43c01e814bcdb2",
-        "after": "befd03dbda742140ed59fb6a027d752e20881db10ec36bf37bded62ee93ae70d",
-        "previous_checked_at": "2026-11-23T09:54:43.754822+00:00",
-        "checked_at": "2026-11-30T10:32:20.756710+00:00",
+        "before": "befd03dbda742140ed59fb6a027d752e20881db10ec36bf37bded62ee93ae70d",
+        "after": "c977a60536d76625f2b60c0cf10e142c179922eeb1a7f6def2576ab58fefecb0",
+        "previous_checked_at": "2026-11-30T10:32:20.756710+00:00",
+        "checked_at": "2026-12-07T10:55:08.544892+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:32:20.756710+00:00",
+    "last_detected_at": "2026-12-07T10:55:08.544892+00:00",
     "source": "https://www.sages.org/publications/guidelines/guideline-for-the-management-of-bdi-following-cholecystectomy/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -505,14 +518,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/cn/article/doi/10.12449/JCH241205?viewType=HTML": {
         "scope": "main",
-        "before": "ea182413494d047b2aeb1bab21e5ea058f0e0bb42aff5b89e01683eb52299c08",
-        "after": "a14f9c7427d56af677b33f020bd47dbdc726f96387d8fb6f742e574709a80152",
-        "previous_checked_at": "2026-11-23T09:54:17.730482+00:00",
-        "checked_at": "2026-11-30T10:31:41.287760+00:00",
+        "before": "a14f9c7427d56af677b33f020bd47dbdc726f96387d8fb6f742e574709a80152",
+        "after": "28692c2489d7286e3d7e6d1ad805c637b5ec010d66ba0797aebae4d2de88b36c",
+        "previous_checked_at": "2026-11-30T10:31:41.287760+00:00",
+        "checked_at": "2026-12-07T10:53:42.497970+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:31:41.287760+00:00",
+    "last_detected_at": "2026-12-07T10:53:42.497970+00:00",
     "source": "https://www.lcgdbzz.com/cn/article/doi/10.12449/JCH241205?viewType=HTML",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -530,14 +543,14 @@
       },
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12975648/": {
         "scope": "main",
-        "before": "41b73ce819725113bf71f082e6792e558779ed8c2ce6bffc8847fbb408fde6e6",
-        "after": "a627e442eceb446574b4fc675e6937ae0fd5f220f1ce44f5668586f4aa1eb190",
-        "previous_checked_at": "2026-11-23T09:55:24.430470+00:00",
-        "checked_at": "2026-11-30T10:32:40.920590+00:00",
+        "before": "a627e442eceb446574b4fc675e6937ae0fd5f220f1ce44f5668586f4aa1eb190",
+        "after": "339f2435db85603e494a0bf5079d4189acc36dec6e39cefb9740292410fe5509",
+        "previous_checked_at": "2026-11-30T10:32:40.920590+00:00",
+        "checked_at": "2026-12-07T10:55:50.604473+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:32:40.920590+00:00",
+    "last_detected_at": "2026-12-07T10:55:50.604473+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12975648/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -547,14 +560,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/custom/news/id/6311": {
         "scope": "main",
-        "before": "846d48caf60cbfc16997b908cf14ebbef9d3dee88ced1f7b5526c74ec4672d02",
-        "after": "1d66fa53470fdb1ad973bff6da1dedb3f71313da01b98ccb8b20bdb3648f3681",
-        "previous_checked_at": "2026-11-23T09:54:44.714368+00:00",
-        "checked_at": "2026-11-30T10:32:21.381218+00:00",
+        "before": "1d66fa53470fdb1ad973bff6da1dedb3f71313da01b98ccb8b20bdb3648f3681",
+        "after": "450005de062405098c2550842d309b9b194f3584f048f740d326a890f430166e",
+        "previous_checked_at": "2026-11-30T10:32:21.381218+00:00",
+        "checked_at": "2026-12-07T10:55:28.662910+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:32:21.381218+00:00",
+    "last_detected_at": "2026-12-07T10:55:28.662910+00:00",
     "source": "https://www.lcgdbzz.com/custom/news/id/6311",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -564,14 +577,14 @@
     "page_changes": {
       "https://ccj.pku.edu.cn/article/info?id=387860072": {
         "scope": "main",
-        "before": "dbf417ee88b19a95a3942e8e089fff0698e6d42e529226c771c917dce9689838",
-        "after": "ab2ef3c6ba2c4b7c95d4f422ed52705ef50b9c1327a7ff4ca2ec7468f3930d05",
-        "previous_checked_at": "2026-11-23T09:55:32.009400+00:00",
-        "checked_at": "2026-11-30T10:33:17.034597+00:00",
+        "before": "ab2ef3c6ba2c4b7c95d4f422ed52705ef50b9c1327a7ff4ca2ec7468f3930d05",
+        "after": "cf52826821029463c7c6933db43526c756a82938aae22dc0d3d9c467e65249fb",
+        "previous_checked_at": "2026-11-30T10:33:17.034597+00:00",
+        "checked_at": "2026-12-07T10:56:13.835047+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:33:17.034597+00:00",
+    "last_detected_at": "2026-12-07T10:56:13.835047+00:00",
     "source": "https://ccj.pku.edu.cn/article/info?id=387860072",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -581,14 +594,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/cn/article/doi/10.3969/j.issn.1001-5256.2017.02.009?viewType=HTML": {
         "scope": "main",
-        "before": "86bc2a4521bde234ebd544e46204224c8f1df52596e8304ea9492948de52211a",
-        "after": "703d3d407a53506c1411511ba8f2853aad08d3677450af91fc4db96167629010",
-        "previous_checked_at": "2026-11-23T09:54:56.947852+00:00",
-        "checked_at": "2026-11-30T10:32:31.710620+00:00",
+        "before": "703d3d407a53506c1411511ba8f2853aad08d3677450af91fc4db96167629010",
+        "after": "8f15af922923805ed0696fdb3a40ce556a78e96de62ec9f7c68c051d55b950d1",
+        "previous_checked_at": "2026-11-30T10:32:31.710620+00:00",
+        "checked_at": "2026-12-07T10:55:40.209692+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:32:31.710620+00:00",
+    "last_detected_at": "2026-12-07T10:55:40.209692+00:00",
     "source": "https://www.lcgdbzz.com/cn/article/doi/10.3969/j.issn.1001-5256.2017.02.009?viewType=HTML",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -598,14 +611,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/custom/news/id/e0706ae3-f49b-4c95-a2c6-d5e58aa82bd2": {
         "scope": "main",
-        "before": "09c79ccb4f790131d0c9c5700f8ac59bf3eab045015a64def4d8283bf483e623",
-        "after": "220e8e0e87e31e2c5ceeb2d1951cfde01dfdbd03060835d4e0d22cf6c50af1b1",
-        "previous_checked_at": "2026-11-23T09:55:47.236191+00:00",
-        "checked_at": "2026-11-30T10:33:51.769299+00:00",
+        "before": "220e8e0e87e31e2c5ceeb2d1951cfde01dfdbd03060835d4e0d22cf6c50af1b1",
+        "after": "c9301c8218bd3d18040387e6e2e1e8cf19666da8f83d7cfccbd5f06452002051",
+        "previous_checked_at": "2026-11-30T10:33:51.769299+00:00",
+        "checked_at": "2026-12-07T10:56:26.160566+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:33:51.769299+00:00",
+    "last_detected_at": "2026-12-07T10:56:26.160566+00:00",
     "source": "https://www.lcgdbzz.com/custom/news/id/e0706ae3-f49b-4c95-a2c6-d5e58aa82bd2",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -615,14 +628,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/en/custom/news/id/75afa7f2-4284-4690-af09-017a2a66202b": {
         "scope": "main",
-        "before": "a06411ad5e367116397cc633a3eb58e4ffb031a76649b97c7a59fe81661c0a70",
-        "after": "fed7dcd04f0a4ddd8ed323c8bd704463b2dc410f5b9dfe0787c53b89159c16dc",
-        "previous_checked_at": "2026-11-23T09:56:06.699495+00:00",
-        "checked_at": "2026-11-30T10:34:00.251494+00:00",
+        "before": "fed7dcd04f0a4ddd8ed323c8bd704463b2dc410f5b9dfe0787c53b89159c16dc",
+        "after": "7caa434eac1eb0f33a9ae8bb3cc62e2d2fe83579f3736965c8f11adfe0ffb576",
+        "previous_checked_at": "2026-11-30T10:34:00.251494+00:00",
+        "checked_at": "2026-12-07T10:56:46.995266+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:34:00.251494+00:00",
+    "last_detected_at": "2026-12-07T10:56:46.995266+00:00",
     "source": "https://www.lcgdbzz.com/en/custom/news/id/75afa7f2-4284-4690-af09-017a2a66202b",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -632,14 +645,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11128785/": {
         "scope": "main",
-        "before": "fa72c89360242dcf0527894652867772bfd2c072741ac9826931621537562150",
-        "after": "b99965507bcdbb856b7ce4de2c7a53374050237f317f6cfde22f8fe1aa13cd45",
-        "previous_checked_at": "2026-11-09T08:14:07.763708+00:00",
-        "checked_at": "2026-11-16T08:15:39.906696+00:00",
+        "before": "ba4097ee68af661a26a5bdfd9d5173790455fec4ed58adc298e740998e75c8e0",
+        "after": "1985087d9cb624863c5d1482fb5f43e0bb7d55d41bd27fbfa04c2968350dcd10",
+        "previous_checked_at": "2026-11-30T10:34:33.427575+00:00",
+        "checked_at": "2026-12-07T10:57:37.841647+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-16T08:15:39.906696+00:00",
+    "last_detected_at": "2026-12-07T10:57:37.841647+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11128785/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -657,14 +670,14 @@
       },
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10715509/": {
         "scope": "main",
-        "before": "85ff9850411104a3cc3259c12a99a949a85e8c1fd12bc997ce4b2d4189f09342",
-        "after": "939e0064ed1494b88773fcd17c7521c01b9186c24d6c574f5c9007bf409e7a33",
-        "previous_checked_at": "2026-11-23T09:57:03.362552+00:00",
-        "checked_at": "2026-11-30T10:34:38.225617+00:00",
+        "before": "939e0064ed1494b88773fcd17c7521c01b9186c24d6c574f5c9007bf409e7a33",
+        "after": "b876330cb607445fcae29618c5c915e6f317fba547ed578a70dc7e0c1af5bb90",
+        "previous_checked_at": "2026-11-30T10:34:38.225617+00:00",
+        "checked_at": "2026-12-07T10:58:27.725449+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:34:38.225617+00:00",
+    "last_detected_at": "2026-12-07T10:58:27.725449+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10715509/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -674,14 +687,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/en/custom/news/id/355919ef-3c0e-463c-be2b-dbc038d9cd92": {
         "scope": "main",
-        "before": "69f1a5fb90b9e869629111d149a07b3592cbe1c4f2e0f09ab26ad8bf9d28a771",
-        "after": "863899f1077bd68654a892b2a443fc9c284aa60a9cfb9333c3165f539a739e18",
-        "previous_checked_at": "2026-11-23T09:56:20.472029+00:00",
-        "checked_at": "2026-11-30T10:34:19.148092+00:00",
+        "before": "863899f1077bd68654a892b2a443fc9c284aa60a9cfb9333c3165f539a739e18",
+        "after": "5ee873f25ad82bca6064b892bb8e5c9628ba95d9f9bc15b85c17cae5d5d7b654",
+        "previous_checked_at": "2026-11-30T10:34:19.148092+00:00",
+        "checked_at": "2026-12-07T10:57:08.880835+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:34:19.148092+00:00",
+    "last_detected_at": "2026-12-07T10:57:08.880835+00:00",
     "source": "https://www.lcgdbzz.com/en/custom/news/id/355919ef-3c0e-463c-be2b-dbc038d9cd92",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -691,14 +704,14 @@
     "page_changes": {
       "https://www.sages.org/publications/guidelines/clinical-spotlight-review-laparoscopic-common-bile-duct-exploration/": {
         "scope": "main",
-        "before": "f3b2c6b43a968dc09d936640d2eb1b9666646d9246af562e05f10f1a9c7f14ef",
-        "after": "9ff4f18c69e37806efa1289da24837ee4f90d50babb6ae0878cb737aff3fd864",
-        "previous_checked_at": "2026-11-23T09:57:20.200479+00:00",
-        "checked_at": "2026-11-30T10:35:40.526555+00:00",
+        "before": "9ff4f18c69e37806efa1289da24837ee4f90d50babb6ae0878cb737aff3fd864",
+        "after": "95378b46b5fa3b4129bd1d06b6b89633354716265599d91bbd693d40d3d97aa6",
+        "previous_checked_at": "2026-11-30T10:35:40.526555+00:00",
+        "checked_at": "2026-12-07T10:59:13.857467+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:35:40.526555+00:00",
+    "last_detected_at": "2026-12-07T10:59:13.857467+00:00",
     "source": "https://www.sages.org/publications/guidelines/clinical-spotlight-review-laparoscopic-common-bile-duct-exploration/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -708,14 +721,14 @@
     "page_changes": {
       "https://jomi.com/article/408/robotic-assisted-laparoscopic-interval-cholecystectomy": {
         "scope": "main",
-        "before": "2a247cae13cce126d9092c1bcd7af016493335b291faf3796e4471a336931f44",
-        "after": "5d22a005e13ad5d3206cc575510ffb06e2f8fe74d03c14e7395657880d461303",
-        "previous_checked_at": "2026-11-23T09:57:20.428958+00:00",
-        "checked_at": "2026-11-30T10:35:40.922511+00:00",
+        "before": "5d22a005e13ad5d3206cc575510ffb06e2f8fe74d03c14e7395657880d461303",
+        "after": "5fee03138eba78a67c70b9fff979337c4f6ff7909a4799ef77d53e14a3f8b152",
+        "previous_checked_at": "2026-11-30T10:35:40.922511+00:00",
+        "checked_at": "2026-12-07T10:59:14.063336+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:35:40.922511+00:00",
+    "last_detected_at": "2026-12-07T10:59:14.063336+00:00",
     "source": "https://jomi.com/article/408/robotic-assisted-laparoscopic-interval-cholecystectomy",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -725,14 +738,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/custom/news/id/9011": {
         "scope": "main",
-        "before": "7bb11cfdabd3433aa6b0163f09e3723e5af21b9c65c0af3923f59990c39c5d19",
-        "after": "31a83684e0098f08ddd0e5ce595f6bea7284c01d3bedc414acb2d78bf4722340",
-        "previous_checked_at": "2026-11-23T09:57:04.775699+00:00",
-        "checked_at": "2026-11-30T10:34:50.585427+00:00",
+        "before": "31a83684e0098f08ddd0e5ce595f6bea7284c01d3bedc414acb2d78bf4722340",
+        "after": "ed30c821bcb7f3450a941aee664e01c71a272384df263a9ab91f00e18d811f05",
+        "previous_checked_at": "2026-11-30T10:34:50.585427+00:00",
+        "checked_at": "2026-12-07T10:59:02.679763+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:34:50.585427+00:00",
+    "last_detected_at": "2026-12-07T10:59:02.679763+00:00",
     "source": "https://www.lcgdbzz.com/custom/news/id/9011",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -742,14 +755,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/cn/article/doi/10.3969/j.issn.1001-5256.2016.05.010?viewType=HTML": {
         "scope": "main",
-        "before": "890c47e240be6a865fa5adb2a2a319dbc847caafb8058981ee7ba9389672b5fd",
-        "after": "e9ccef856e7b821562d5bcef2ec79dd09f21e7305503026f32ba123a3e58d401",
-        "previous_checked_at": "2026-11-23T09:57:20.748066+00:00",
-        "checked_at": "2026-11-30T10:35:41.260076+00:00",
+        "before": "e9ccef856e7b821562d5bcef2ec79dd09f21e7305503026f32ba123a3e58d401",
+        "after": "516cd08961df06ba4f6d083c9e9cbc5ef429b74b7288f573bc1205772baae82d",
+        "previous_checked_at": "2026-11-30T10:35:41.260076+00:00",
+        "checked_at": "2026-12-07T10:59:17.762255+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:35:41.260076+00:00",
+    "last_detected_at": "2026-12-07T10:59:17.762255+00:00",
     "source": "https://www.lcgdbzz.com/cn/article/doi/10.3969/j.issn.1001-5256.2016.05.010?viewType=HTML",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -759,14 +772,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10922655/": {
         "scope": "fulltext",
-        "before": "3c9e77dc19b7a87703da41ad0116e58693c4fff73bdf4f3ca083e5d21657f565",
-        "after": "2001495c8e51c3bb827d6794a46ec44347ef3e176029a0ca50d895aac390a4b4",
-        "previous_checked_at": "2026-11-23T09:58:30.739140+00:00",
-        "checked_at": "2026-11-30T10:35:53.625829+00:00",
+        "before": "2001495c8e51c3bb827d6794a46ec44347ef3e176029a0ca50d895aac390a4b4",
+        "after": "b3e043923cbafb6abee16f9944b7892cbc7083e2cb8a0d7ed86de11fa156bd83",
+        "previous_checked_at": "2026-11-30T10:35:53.625829+00:00",
+        "checked_at": "2026-12-07T11:01:47.381024+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:35:53.625829+00:00",
+    "last_detected_at": "2026-12-07T11:01:47.381024+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10922655/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -776,14 +789,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC5349368/": {
         "scope": "fulltext",
-        "before": "b8b5f0d16b3fecacc8aabd4dcc4129b2a4b7a7d3ac35ec89421357f01a0008d6",
-        "after": "d69038b439cb3dadd4e40c78f766b2fa515bb4b35159510a320b4d9c650e7646",
-        "previous_checked_at": "2026-11-23T09:58:31.142525+00:00",
-        "checked_at": "2026-11-30T10:35:53.868771+00:00",
+        "before": "d69038b439cb3dadd4e40c78f766b2fa515bb4b35159510a320b4d9c650e7646",
+        "after": "a4690a3672d3d3596b86325a70cfdce7d1cd5935bbf9f604a1cc0c76fa6eb1bf",
+        "previous_checked_at": "2026-11-30T10:35:53.868771+00:00",
+        "checked_at": "2026-12-07T11:01:49.970098+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:35:53.868771+00:00",
+    "last_detected_at": "2026-12-07T11:01:49.970098+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5349368/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -793,14 +806,14 @@
     "page_changes": {
       "https://jomi.com/article/505/robotic-whipple-procedure-for-an-ampullary-intramucosal-carcinoma": {
         "scope": "main",
-        "before": "449b3158e692d4a7b2281d6ce5601fe8ce4357f0364ef488a8a5b8838b8a2423",
-        "after": "03d7ef97e6628a834b5cbea0f59bec740e86685a764efce744b16f512bd3552a",
-        "previous_checked_at": "2026-11-23T09:58:53.847666+00:00",
-        "checked_at": "2026-11-30T10:36:29.470289+00:00",
+        "before": "03d7ef97e6628a834b5cbea0f59bec740e86685a764efce744b16f512bd3552a",
+        "after": "26ecb0670e2591003656edd5e50eea4279911712a29bb594919d17bf895b9b99",
+        "previous_checked_at": "2026-11-30T10:36:29.470289+00:00",
+        "checked_at": "2026-12-07T11:03:00.558830+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:36:29.470289+00:00",
+    "last_detected_at": "2026-12-07T11:03:00.558830+00:00",
     "source": "https://jomi.com/article/505/robotic-whipple-procedure-for-an-ampullary-intramucosal-carcinoma",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -810,14 +823,14 @@
     "page_changes": {
       "https://jomi.com/article/15/whipple-procedure-for-carcinoma-of-the-pancreas": {
         "scope": "main",
-        "before": "8f0bab35d1960012497de9b82e73535002d7729a5ea0284c974f66a9c31b5cff",
-        "after": "ce8a264bdbd60b28770d5f723163f21eb1fcafe78299c87888c00ddcee8897fd",
-        "previous_checked_at": "2026-11-23T09:58:54.143465+00:00",
-        "checked_at": "2026-11-30T10:36:29.680492+00:00",
+        "before": "ce8a264bdbd60b28770d5f723163f21eb1fcafe78299c87888c00ddcee8897fd",
+        "after": "1ba9ec53b6d8c50005fcd2d000306e144205d06a3839babd64c2810e1fd40b2d",
+        "previous_checked_at": "2026-11-30T10:36:29.680492+00:00",
+        "checked_at": "2026-12-07T11:03:00.966063+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:36:29.680492+00:00",
+    "last_detected_at": "2026-12-07T11:03:00.966063+00:00",
     "source": "https://jomi.com/article/15/whipple-procedure-for-carcinoma-of-the-pancreas",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -827,14 +840,14 @@
     "page_changes": {
       "https://jomi.com/article/16/whipple-procedure-for-multiple-endocrine-neoplasia-of-the-pancreas": {
         "scope": "main",
-        "before": "0f2f495dbd143529e5bd8876983069ef63308f1afa29058178bacb308b214e2f",
-        "after": "b56ef0e8b09957a96e9f30dc4146a2c03afe8a456d02687f5237d4fb357ac644",
-        "previous_checked_at": "2026-11-23T09:58:54.728081+00:00",
-        "checked_at": "2026-11-30T10:36:30.320454+00:00",
+        "before": "b56ef0e8b09957a96e9f30dc4146a2c03afe8a456d02687f5237d4fb357ac644",
+        "after": "2fd1a8989214468bfd545ba936ef0f3179892574439100bccdf2b6b338fcd5bc",
+        "previous_checked_at": "2026-11-30T10:36:30.320454+00:00",
+        "checked_at": "2026-12-07T11:03:01.763646+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:36:30.320454+00:00",
+    "last_detected_at": "2026-12-07T11:03:01.763646+00:00",
     "source": "https://jomi.com/article/16/whipple-procedure-for-multiple-endocrine-neoplasia-of-the-pancreas",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -844,14 +857,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/en/custom/news/id/b95a3254-3a27-4dfb-8722-e93ddf88f014": {
         "scope": "main",
-        "before": "43c29b802126a2027a1dd0ad7bca1db47487c4bff28cd570dc882c4ff3af05fa",
-        "after": "87751316a20dfd79f22af7cd2a6c121680e3cb3ec4d5865eb8da8f11d2457bed",
-        "previous_checked_at": "2026-11-23T09:58:32.333695+00:00",
-        "checked_at": "2026-11-30T10:35:55.292389+00:00",
+        "before": "87751316a20dfd79f22af7cd2a6c121680e3cb3ec4d5865eb8da8f11d2457bed",
+        "after": "47e3f46b870a2fb347bf35b38673238f32ed6ce49aa57182ab6fd9be3f5fe9fe",
+        "previous_checked_at": "2026-11-30T10:35:55.292389+00:00",
+        "checked_at": "2026-12-07T11:02:32.672690+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:35:55.292389+00:00",
+    "last_detected_at": "2026-12-07T11:02:32.672690+00:00",
     "source": "https://www.lcgdbzz.com/en/custom/news/id/b95a3254-3a27-4dfb-8722-e93ddf88f014",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -861,14 +874,14 @@
     "page_changes": {
       "https://jomi.com/article/250/pancreatic-debridement-via-sinus-tract-endoscopy": {
         "scope": "main",
-        "before": "c0427263287de9dfa82c467f50247ffadd07bbe5ba7751cceb887e59d7a88c4b",
-        "after": "b289d438fb3f2a31f5b1d38b6f37462435929429f29de5b5b092342f3a7b19d3",
-        "previous_checked_at": "2026-11-23T09:59:45.448216+00:00",
-        "checked_at": "2026-11-30T10:37:28.267300+00:00",
+        "before": "b289d438fb3f2a31f5b1d38b6f37462435929429f29de5b5b092342f3a7b19d3",
+        "after": "b192a927f8ac7cd5fcad7388a16e57b6f32fddeb007a6d4950680ba1f3f4f356",
+        "previous_checked_at": "2026-11-30T10:37:28.267300+00:00",
+        "checked_at": "2026-12-07T11:06:54.364649+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:37:28.267300+00:00",
+    "last_detected_at": "2026-12-07T11:06:54.364649+00:00",
     "source": "https://jomi.com/article/250/pancreatic-debridement-via-sinus-tract-endoscopy",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -878,14 +891,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/en/custom/news/id/716b1e15-a541-4637-a506-b65b680dde65": {
         "scope": "main",
-        "before": "5db4623e837ace18d8e6edaa8ec4a11a5cd1303683137cc89e7bd4c937067f3a",
-        "after": "79587446cf50188aa1fcadbcbbf5727bd510ae138a0198532587792ae4f52c6f",
-        "previous_checked_at": "2026-11-23T09:58:55.368944+00:00",
-        "checked_at": "2026-11-30T10:36:30.958150+00:00",
+        "before": "79587446cf50188aa1fcadbcbbf5727bd510ae138a0198532587792ae4f52c6f",
+        "after": "f50623537f23094328bad8813794294d8785ab69928dc436afe68a7d7479fe52",
+        "previous_checked_at": "2026-11-30T10:36:30.958150+00:00",
+        "checked_at": "2026-12-07T11:03:02.477280+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:36:30.958150+00:00",
+    "last_detected_at": "2026-12-07T11:03:02.477280+00:00",
     "source": "https://www.lcgdbzz.com/en/custom/news/id/716b1e15-a541-4637-a506-b65b680dde65",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -895,14 +908,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC9284408/": {
         "scope": "fulltext",
-        "before": "cfe2e2a5df684dc76c407b87c1ab3072314fe8054c97e432042d13ce722131a2",
-        "after": "0eff307e1ae36e9e19970a0e7bab15009ac6a7804f3a11d3ffe8f136018033c4",
-        "previous_checked_at": "2026-11-23T10:00:01.181163+00:00",
-        "checked_at": "2026-11-30T10:37:50.223216+00:00",
+        "before": "0eff307e1ae36e9e19970a0e7bab15009ac6a7804f3a11d3ffe8f136018033c4",
+        "after": "d6ba72f3615ee98e00a0aa3364c978be20ab3601fb742f9ff75127cba4052ad4",
+        "previous_checked_at": "2026-11-30T10:37:50.223216+00:00",
+        "checked_at": "2026-12-07T11:07:19.799467+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:37:50.223216+00:00",
+    "last_detected_at": "2026-12-07T11:07:19.799467+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9284408/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -946,14 +959,14 @@
     "page_changes": {
       "https://www.lcgdbzz.com/cn/article/doi/10.3969/j.issn.1001-5256.2022.05.007?viewType=HTML": {
         "scope": "main",
-        "before": "5c6a258dc4296b6255b773b6e272b6c80a935409d7d623d3306cfd4ac116d402",
-        "after": "4d9a5500cc96f900591c9d32f60bebe389c71e768c50c8f022449c39ef806755",
-        "previous_checked_at": "2026-11-23T09:59:45.695977+00:00",
-        "checked_at": "2026-11-30T10:37:28.543693+00:00",
+        "before": "4d9a5500cc96f900591c9d32f60bebe389c71e768c50c8f022449c39ef806755",
+        "after": "e72c7d00bf86a4d94049772005d9afe5be6a9d5eab0d34c2227bee9bdd6deaf6",
+        "previous_checked_at": "2026-11-30T10:37:28.543693+00:00",
+        "checked_at": "2026-12-07T11:06:54.974607+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:37:28.543693+00:00",
+    "last_detected_at": "2026-12-07T11:06:54.974607+00:00",
     "source": "https://www.lcgdbzz.com/cn/article/doi/10.3969/j.issn.1001-5256.2022.05.007?viewType=HTML",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2136,14 +2149,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC5916470/": {
         "scope": "fulltext",
-        "before": "e54c0a299338dd637cf6fcafdf5f319f883322d4cfb56d0fc2c4f470590d6027",
-        "after": "a72d0f00550b1ed3006803b367162144674fd62f553baafcdee1e627476bed03",
-        "previous_checked_at": "2026-11-23T09:45:50.102019+00:00",
-        "checked_at": "2026-11-30T10:23:17.770533+00:00",
+        "before": "a72d0f00550b1ed3006803b367162144674fd62f553baafcdee1e627476bed03",
+        "after": "3ee56f329b0f341335f5dc845734b57cec2b4d3406916dceeadc8a9a9bbd38b7",
+        "previous_checked_at": "2026-11-30T10:23:17.770533+00:00",
+        "checked_at": "2026-12-07T10:37:06.057911+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:23:17.770533+00:00",
+    "last_detected_at": "2026-12-07T10:37:06.057911+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5916470/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2161,14 +2174,14 @@
       },
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12008670/": {
         "scope": "fulltext",
-        "before": "b60d68530145d975985129ad34784dd4eb47a522bb005fdf8560a1a4be2b8d8c",
-        "after": "3cb01e62253059c948be0e40b328495279464d64fe8391c7eaed111b7ee0aef4",
-        "previous_checked_at": "2026-11-23T09:45:50.501330+00:00",
-        "checked_at": "2026-11-30T10:23:18.024410+00:00",
+        "before": "3cb01e62253059c948be0e40b328495279464d64fe8391c7eaed111b7ee0aef4",
+        "after": "1cd4b539b5a0e00719f53911025ed94090e82385fbe16d9fea4e2f9d197bb3b7",
+        "previous_checked_at": "2026-11-30T10:23:18.024410+00:00",
+        "checked_at": "2026-12-07T10:37:06.732921+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:23:18.024410+00:00",
+    "last_detected_at": "2026-12-07T10:37:06.732921+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12008670/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2195,14 +2208,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11889631/": {
         "scope": "fulltext",
-        "before": "77910b95c8b49b381198b73f9ba424c9c7fad1e834caa23e41602715167433a7",
-        "after": "531e7d2f5aeb20073416eb7ae14b46f5e4db147267388b7e989d12428508ef93",
-        "previous_checked_at": "2026-11-23T09:48:01.652374+00:00",
-        "checked_at": "2026-11-30T10:25:28.797579+00:00",
+        "before": "531e7d2f5aeb20073416eb7ae14b46f5e4db147267388b7e989d12428508ef93",
+        "after": "e83992b78e7f1b098333deb9b02cc1d3d7b73af7c9ed655d12df6e5943c12158",
+        "previous_checked_at": "2026-11-30T10:25:28.797579+00:00",
+        "checked_at": "2026-12-07T10:39:37.862419+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:25:28.797579+00:00",
+    "last_detected_at": "2026-12-07T10:39:37.862419+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11889631/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2212,14 +2225,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC6394680/": {
         "scope": "fulltext",
-        "before": "cc9217a8de73448886a8072ce9c43883fa7eacaf6409bb594d71958ff91acb49",
-        "after": "982de3997a60b51d372bf103787d083bc4a439e01ddbb48e8d54749240b61a0b",
-        "previous_checked_at": "2026-11-23T09:50:00.526921+00:00",
-        "checked_at": "2026-11-30T10:27:17.221257+00:00",
+        "before": "982de3997a60b51d372bf103787d083bc4a439e01ddbb48e8d54749240b61a0b",
+        "after": "1f5d9b1811500eebec01aec80c5d68bb982e63f47717b6d3397fb813e214ebe7",
+        "previous_checked_at": "2026-11-30T10:27:17.221257+00:00",
+        "checked_at": "2026-12-07T10:45:22.239129+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:27:17.221257+00:00",
+    "last_detected_at": "2026-12-07T10:45:22.239129+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6394680/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2229,10 +2242,10 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397793/": {
         "scope": "main",
-        "before": "7e8288d339f96ef909df21155b12cefa02ef39c0f31862a494623d65e23f2bc9",
-        "after": "e5efca77b3025db9b69045790eddda4228eeb41b4b8910e74770b0b74aac0fb3",
-        "previous_checked_at": "2026-11-09T08:11:17.870393+00:00",
-        "checked_at": "2026-11-16T08:12:41.452784+00:00",
+        "before": "30e00786e06450736e7fa48fd9fa9c607a8d845c7961d9d68bbaa489d6173543",
+        "after": "8f407b7517a36942d23ec36b3a353eb6bda201dcfc05670c55deea48a8455f71",
+        "previous_checked_at": "2026-11-30T10:28:54.374243+00:00",
+        "checked_at": "2026-12-07T10:49:56.186869+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       },
       "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6397793/fullTextXML": {
@@ -2244,7 +2257,7 @@
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-16T08:12:41.452784+00:00",
+    "last_detected_at": "2026-12-07T10:49:56.186869+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397793/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2254,14 +2267,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10512167/": {
         "scope": "main",
-        "before": "b2d11b58c0dbc37ef15f8c7f6dc7835d6ce586d09a6f7beb5b5eb221197538d0",
-        "after": "5693d8d91fc7094706a15018c97fd94e2084758559a822af7e396a5dbe8b5ec3",
-        "previous_checked_at": "2026-11-23T09:52:00.093347+00:00",
-        "checked_at": "2026-11-30T10:29:13.129956+00:00",
+        "before": "5693d8d91fc7094706a15018c97fd94e2084758559a822af7e396a5dbe8b5ec3",
+        "after": "d64e35726e50566216c055e6231da2e80640c68022429bc9f3144e0611834359",
+        "previous_checked_at": "2026-11-30T10:29:13.129956+00:00",
+        "checked_at": "2026-12-07T10:51:33.250179+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:13.129956+00:00",
+    "last_detected_at": "2026-12-07T10:51:33.250179+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10512167/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2271,14 +2284,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11650219/": {
         "scope": "main",
-        "before": "068a1e9a40a90e850092b310163cb57bf27e6a059fd2390fe04cbabac6744f7a",
-        "after": "78ebd0a8d666b6ab5e87836bf1a7ce9954da5d0a7762d2ca3b8b79d26cb50071",
-        "previous_checked_at": "2026-11-23T09:52:10.081442+00:00",
-        "checked_at": "2026-11-30T10:29:49.904429+00:00",
+        "before": "78ebd0a8d666b6ab5e87836bf1a7ce9954da5d0a7762d2ca3b8b79d26cb50071",
+        "after": "6f73ae486961e7fa610509febc540deb03d90d5b8242c21d9a85694d71209c2f",
+        "previous_checked_at": "2026-11-30T10:29:49.904429+00:00",
+        "checked_at": "2026-12-07T10:52:06.938275+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:29:49.904429+00:00",
+    "last_detected_at": "2026-12-07T10:52:06.938275+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11650219/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2288,14 +2301,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC4527854/": {
         "scope": "main",
-        "before": "4cd78ff5980ca8c02afc07d9ae67588912a4a6feed56360cc01f1bdca266facb",
-        "after": "9e0bcfcfa344ef5946edcbf6a866be4144881a797342d5e78c0c93af7bcac5ec",
-        "previous_checked_at": "2026-11-23T09:52:51.457143+00:00",
-        "checked_at": "2026-11-30T10:30:26.666809+00:00",
+        "before": "9e0bcfcfa344ef5946edcbf6a866be4144881a797342d5e78c0c93af7bcac5ec",
+        "after": "d4fc092f0084fd2c7c695911c7be31891a36e7b6c693884110a76420c056cce3",
+        "previous_checked_at": "2026-11-30T10:30:26.666809+00:00",
+        "checked_at": "2026-12-07T10:52:32.098135+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:30:26.666809+00:00",
+    "last_detected_at": "2026-12-07T10:52:32.098135+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4527854/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2305,14 +2318,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698555/": {
         "scope": "main",
-        "before": "73b9c9bafeb6d970d829c99af76108105e698e769c97b030774f08365f77877c",
-        "after": "1cb2bfbd61344b56f9bab603bcdc5b953097e60b40f672bb374d987c4d30c901",
-        "previous_checked_at": "2026-11-23T09:53:49.550872+00:00",
-        "checked_at": "2026-11-30T10:31:18.969914+00:00",
+        "before": "1cb2bfbd61344b56f9bab603bcdc5b953097e60b40f672bb374d987c4d30c901",
+        "after": "234bb20ce37d0925808f8e357f2c95b6ef7cff2c92aa64249fec43fef0399629",
+        "previous_checked_at": "2026-11-30T10:31:18.969914+00:00",
+        "checked_at": "2026-12-07T10:53:08.935105+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:31:18.969914+00:00",
+    "last_detected_at": "2026-12-07T10:53:08.935105+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698555/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2322,14 +2335,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10423145/": {
         "scope": "main",
-        "before": "1138f9afd4df6b61bf48af3cfcc778936911b8c83b5976fe3d82c12cb289ff3b",
-        "after": "67ca9512e4ff54d553d2ae17e2370762ccc1a930e897e4a32b0b7dcfe506aa3c",
-        "previous_checked_at": "2026-11-23T09:54:36.195870+00:00",
-        "checked_at": "2026-11-30T10:31:47.093586+00:00",
+        "before": "67ca9512e4ff54d553d2ae17e2370762ccc1a930e897e4a32b0b7dcfe506aa3c",
+        "after": "fb70da7af5c71baadd87e9387e6d37ca51fa5f0d0b9116f99df97e58c0306140",
+        "previous_checked_at": "2026-11-30T10:31:47.093586+00:00",
+        "checked_at": "2026-12-07T10:53:48.111773+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:31:47.093586+00:00",
+    "last_detected_at": "2026-12-07T10:53:48.111773+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10423145/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2339,14 +2352,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7528508/": {
         "scope": "main",
-        "before": "7ca35639fdc47d3768391215df4eeefb2da1950333d224f5aef651e21c9ee11d",
-        "after": "0ef55f16ee0086819c1cfc400bcf9303b189c26cf8bd664d51af1e3a2033df0b",
-        "previous_checked_at": "2026-11-23T09:55:19.084566+00:00",
-        "checked_at": "2026-11-30T10:32:36.394925+00:00",
+        "before": "0ef55f16ee0086819c1cfc400bcf9303b189c26cf8bd664d51af1e3a2033df0b",
+        "after": "38f052eda949487f73f6d070729af22753f092b0ce170433b498cabd933ef8f4",
+        "previous_checked_at": "2026-11-30T10:32:36.394925+00:00",
+        "checked_at": "2026-12-07T10:55:43.259417+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:32:36.394925+00:00",
+    "last_detected_at": "2026-12-07T10:55:43.259417+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7528508/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2356,14 +2369,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10727198/": {
         "scope": "fulltext",
-        "before": "a6c4362d3327e6318fa65d3baf476b237516a53b4bd5166f3fd09a047d8cb754",
-        "after": "080fe22e644e8e44f36b2816968a7c18246336cadaa493c119089bd525cd1c6b",
-        "previous_checked_at": "2026-11-23T09:58:12.640253+00:00",
-        "checked_at": "2026-11-30T10:35:43.456617+00:00",
+        "before": "080fe22e644e8e44f36b2816968a7c18246336cadaa493c119089bd525cd1c6b",
+        "after": "09c3590b9acb129b92f2955467a26c438131366fae995b2fa19fe6ac04b966dd",
+        "previous_checked_at": "2026-11-30T10:35:43.456617+00:00",
+        "checked_at": "2026-12-07T11:00:54.109971+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:35:43.456617+00:00",
+    "last_detected_at": "2026-12-07T11:00:54.109971+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10727198/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2373,14 +2386,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10899052/": {
         "scope": "fulltext",
-        "before": "acad18a133a5c5f5fbebddda297281957ef54b06ebdcd65672be95ba7a768364",
-        "after": "959dc69c105eb593a1da1e549986c284f2e96475e44bac29f0cca68d58a1b91a",
-        "previous_checked_at": "2026-11-23T09:58:31.832350+00:00",
-        "checked_at": "2026-11-30T10:35:54.461275+00:00",
+        "before": "959dc69c105eb593a1da1e549986c284f2e96475e44bac29f0cca68d58a1b91a",
+        "after": "dda62dc622f9c813403644a4ba4ce77c83d2291351b3ee1d3dd6064d08d0d4c6",
+        "previous_checked_at": "2026-11-30T10:35:54.461275+00:00",
+        "checked_at": "2026-12-07T11:01:55.046041+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:35:54.461275+00:00",
+    "last_detected_at": "2026-12-07T11:01:55.046041+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10899052/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2390,14 +2403,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC9891297/": {
         "scope": "fulltext",
-        "before": "0153eebf96cb89ed43ffe5dbecbbe34488c56fed87a641cf3c3875ad89a40320",
-        "after": "9db361d295217d48dd15f1f0ce7d52e241ec0418af584d46be8a27b63c1eebc2",
-        "previous_checked_at": "2026-11-23T09:59:14.002083+00:00",
-        "checked_at": "2026-11-30T10:36:56.159545+00:00",
+        "before": "9db361d295217d48dd15f1f0ce7d52e241ec0418af584d46be8a27b63c1eebc2",
+        "after": "ece9ef042f375b43c1ee8d397002acabd23fced0edf1a316bda907fbe31172d2",
+        "previous_checked_at": "2026-11-30T10:36:56.159545+00:00",
+        "checked_at": "2026-12-07T11:03:42.479663+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:36:56.159545+00:00",
+    "last_detected_at": "2026-12-07T11:03:42.479663+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9891297/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2407,14 +2420,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC6325750/": {
         "scope": "fulltext",
-        "before": "a6f28464eb0ab6cac908c0ff8385d09b125c78e22a35150ff34aaacbc0c828b6",
-        "after": "e058860e68b8b4747f207a2a20fa280729bea20aac5f56794fa96d97b40a5e7f",
-        "previous_checked_at": "2026-11-23T09:59:14.553956+00:00",
-        "checked_at": "2026-11-30T10:36:56.817369+00:00",
+        "before": "e058860e68b8b4747f207a2a20fa280729bea20aac5f56794fa96d97b40a5e7f",
+        "after": "414057544d42f4d391c40c74236db7bc04576ac211b1222109533a45cc61b0f3",
+        "previous_checked_at": "2026-11-30T10:36:56.817369+00:00",
+        "checked_at": "2026-12-07T11:04:15.378449+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:36:56.817369+00:00",
+    "last_detected_at": "2026-12-07T11:04:15.378449+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6325750/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2424,14 +2437,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10389642/": {
         "scope": "fulltext",
-        "before": "409ae01144c245c795d2e9f2353ea16ec67231078f6ebacbd7af207315006f95",
-        "after": "6b78d29f3c3bc40c63d65746a50cbd6d139889ee79c65a9c171b4881143a79f2",
-        "previous_checked_at": "2026-11-23T09:59:19.345432+00:00",
-        "checked_at": "2026-11-30T10:36:58.915161+00:00",
+        "before": "6b78d29f3c3bc40c63d65746a50cbd6d139889ee79c65a9c171b4881143a79f2",
+        "after": "597c2dc3006e3df012267060f5fa48c4baa72cbf18edf7651a3665d918355b82",
+        "previous_checked_at": "2026-11-30T10:36:58.915161+00:00",
+        "checked_at": "2026-12-07T11:05:02.942078+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:36:58.915161+00:00",
+    "last_detected_at": "2026-12-07T11:05:02.942078+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10389642/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2441,14 +2454,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC5890653/": {
         "scope": "fulltext",
-        "before": "82b1bbf8da569c3c7da9a95b2f043182e8ee679b5767f178c87f3a2ee29986aa",
-        "after": "594a5de106dff0dee3b3ae868ac2867154618f3cd7810d9cf9eb851e5a9a2477",
-        "previous_checked_at": "2026-11-23T09:59:45.129108+00:00",
-        "checked_at": "2026-11-30T10:37:28.098184+00:00",
+        "before": "594a5de106dff0dee3b3ae868ac2867154618f3cd7810d9cf9eb851e5a9a2477",
+        "after": "3263324d4fc451e0807642918d8567e062416181da0896f086d45d773fd5f741",
+        "previous_checked_at": "2026-11-30T10:37:28.098184+00:00",
+        "checked_at": "2026-12-07T11:06:53.944648+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:37:28.098184+00:00",
+    "last_detected_at": "2026-12-07T11:06:53.944648+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5890653/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2458,14 +2471,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC8825491/": {
         "scope": "fulltext",
-        "before": "a0e93759081110450d41217338990d4be69e9f1374e970d888871627a0e2238e",
-        "after": "9dc8582bba0e9bed16f6e29b8ff2688b60e538683cf02f0b3130c042f75defee",
-        "previous_checked_at": "2026-11-23T10:00:02.005206+00:00",
-        "checked_at": "2026-11-30T10:37:50.714086+00:00",
+        "before": "9dc8582bba0e9bed16f6e29b8ff2688b60e538683cf02f0b3130c042f75defee",
+        "after": "ad05307acfc4027b0aa64221c5e8b5c0d106bd9752c5d613de6062d258853d14",
+        "previous_checked_at": "2026-11-30T10:37:50.714086+00:00",
+        "checked_at": "2026-12-07T11:07:33.265443+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:37:50.714086+00:00",
+    "last_detected_at": "2026-12-07T11:07:33.265443+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8825491/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2475,14 +2488,14 @@
     "page_changes": {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11573048/": {
         "scope": "fulltext",
-        "before": "7ce0ab70d1660a2e3be8ae37362684578f064823ae76236140f96c375fa90956",
-        "after": "9231cd69ced3f94f51b70a275ff5c29b93e535ba4fe0a23b2e3b9bf248b1515d",
-        "previous_checked_at": "2026-11-23T10:01:16.128120+00:00",
-        "checked_at": "2026-11-30T10:37:59.098057+00:00",
+        "before": "9231cd69ced3f94f51b70a275ff5c29b93e535ba4fe0a23b2e3b9bf248b1515d",
+        "after": "8f36344f7542d56a974003e9d1ee61b60fa3bf60b0bd455de16e381c600deefe",
+        "previous_checked_at": "2026-11-30T10:37:59.098057+00:00",
+        "checked_at": "2026-12-07T11:07:58.156631+00:00",
         "reason": "页面字节变化，可能排版/广告，科学内容待复核"
       }
     },
-    "last_detected_at": "2026-11-30T10:37:59.098057+00:00",
+    "last_detected_at": "2026-12-07T11:07:58.156631+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11573048/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   },
@@ -2814,6 +2827,897 @@
     },
     "last_detected_at": "2026-11-30T10:43:17.027643+00:00",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P056": {
+    "detected_at": "2026-12-07T10:37:03.952893+00:00",
+    "changes": {
+      "corrections": {
+        "before": [
+          {
+            "type": "CommentIn",
+            "pmid": "42273554",
+            "citation": "Hepatobiliary Surg Nutr. 2026 Jun 1;15(3):73. doi: 10.21037/hbsn-2025-1-914.",
+            "note": ""
+          }
+        ],
+        "after": [
+          {
+            "type": "CommentIn",
+            "pmid": "43141132",
+            "citation": "Hepatobiliary Surg Nutr. 2026 Dec 1;15(6):193. doi: 10.21037/hbsn-2026-0481.",
+            "note": ""
+          },
+          {
+            "type": "CommentIn",
+            "pmid": "42273554",
+            "citation": "Hepatobiliary Surg Nutr. 2026 Jun 1;15(3):73. doi: 10.21037/hbsn-2025-1-914.",
+            "note": ""
+          }
+        ],
+        "source": "PubMed"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:37:03.952893+00:00",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31502658%2C35580661%2C30452918%2C29108721%2C30391468%2C20410514%2C38407228%2C20622661%2C41288428%2C30685489%2C30080726%2C37485920%2C37450702%2C31567509%2C37450701%2C34614330%2C15798460%2C31870802%2C28344786%2C39565607%2C31961419%2C28901935%2C17301298%2C17629996%2C34596077%2C42386316%2C38420108%2C17981197%2C24374513%2C27513157%2C40897878%2C28040257%2C16003309%2C38926000%2C24849084%2C33914473%2C29240007%2C23122535%2C21368658%2C40747945%2C26135690%2C36199490%2C29697455%2C37300889%2C29574408%2C38237621%2C36521500%2C35084987%2C35834226%2C32105518%2C25061003%2C41060640%2C37457332%2C31856076%2C35155544%2C39172725%2C33915091%2C39907004%2C38499019%2C40114539%2C35983583%2C21529927%2C31210778%2C40957230%2C34242915%2C15273542%2C23728278%2C27549599%2C25059275%2C39826234&retmode=xml",
+    "status": "待专业复核；保留现有题名和阅读笔记"
+  },
+  "L041": {
+    "detected_at": "2026-12-07T10:37:07.851842+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8370912/": {
+        "scope": "fulltext",
+        "before": "53834bae7cabda7f98d8ab3158c099b06c57aaeeb86c4d804c9e1197ddcc000b",
+        "after": "25cebbf504d7b6635c051243f40e7a84828e4c7d0a1a97e6a58e42e7fe43729d",
+        "previous_checked_at": "2026-11-09T08:08:17.189463+00:00",
+        "checked_at": "2026-12-07T10:37:07.851842+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:37:07.851842+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8370912/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L014": {
+    "detected_at": "2026-12-07T10:37:18.431335+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148447/": {
+        "scope": "fulltext",
+        "before": "51ec4c8667e9e58afbdf1777d932f076d176d1902670c3875cea34333a14651e",
+        "after": "ea8c2e5a5269144cc0d6510bb5fae8083d2ac5f90c645c394e55a1fc4275f488",
+        "previous_checked_at": "2026-11-16T08:10:06.714544+00:00",
+        "checked_at": "2026-12-07T10:37:18.431335+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:37:18.431335+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148447/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L004": {
+    "detected_at": "2026-12-07T10:40:00.837316+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9726826/": {
+        "scope": "fulltext",
+        "before": "40376ca24157099d6e010a31de423c6566bff9818809ac5c31031777b7d8f82b",
+        "after": "0d7490dd6112ee3258e1e785b7884961b265811a76d1621a26a08eace238396b",
+        "previous_checked_at": "2026-11-16T08:10:47.289637+00:00",
+        "checked_at": "2026-12-07T10:40:00.837316+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:40:00.837316+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9726826/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L069": {
+    "detected_at": "2026-12-07T10:41:07.619099+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5299460/": {
+        "scope": "fulltext",
+        "before": "1c3fdd5fac73417e31fbec88f567b9b24145d981926b57fa65f12dd02a0adf80",
+        "after": "dd2264edee7b8ef5ae7c5ae936f5b5de8105a96f4de3bbbc36e383204209a4f5",
+        "previous_checked_at": "2026-11-16T08:11:24.752915+00:00",
+        "checked_at": "2026-12-07T10:41:07.619099+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:41:07.619099+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5299460/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L017": {
+    "detected_at": "2026-12-07T10:42:22.301678+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11161239/": {
+        "scope": "fulltext",
+        "before": "528a2b9962e809dde5638ed4397abf69b3d92d67be99cace764ce85a70d0ab0c",
+        "after": "96731f5f596ae16f858bb563d79afc0de35cc9172f4c6c4b79c7174f87b4f412",
+        "previous_checked_at": "2026-11-23T09:49:40.576924+00:00",
+        "checked_at": "2026-12-07T10:42:22.301678+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:42:22.301678+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11161239/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L018": {
+    "detected_at": "2026-12-07T10:42:22.855918+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11661729/": {
+        "scope": "fulltext",
+        "before": "b3524e631b8a4494d59547fc86968ac8b6a7fb1b99a8b16c3a6820d911537a7d",
+        "after": "ba3dcac1f848700c1c5577f14d4edd17132c16b771fc1144d48db28f438d8778",
+        "previous_checked_at": "2026-11-23T09:49:40.928364+00:00",
+        "checked_at": "2026-12-07T10:42:22.855918+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:42:22.855918+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11661729/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L067": {
+    "detected_at": "2026-12-07T10:42:50.144267+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11360176/": {
+        "scope": "fulltext",
+        "before": "0bfa636f4e49bd887d1c283e0f072e1e853ad3d1496cb9e46e06520ddd3b0ee1",
+        "after": "260ca25cd3091fbff2a9202718521df32988abe6f7c458fa0964f95912d91645",
+        "previous_checked_at": "2026-11-23T09:49:41.625915+00:00",
+        "checked_at": "2026-12-07T10:42:50.144267+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:42:50.144267+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11360176/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L019": {
+    "detected_at": "2026-12-07T10:42:52.595701+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129897/": {
+        "scope": "fulltext",
+        "before": "cefd20e84bad53dd267291f4c252eff22a244193b0988a8f723ddddf7fc2c5d9",
+        "after": "c55cdc765d10f741ba1770dab3927510670198db211c362c6d51979125921a53",
+        "previous_checked_at": "2026-11-23T09:49:50.957200+00:00",
+        "checked_at": "2026-12-07T10:42:52.595701+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:42:52.595701+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129897/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L034": {
+    "detected_at": "2026-12-07T10:43:30.056764+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3719914/": {
+        "scope": "fulltext",
+        "before": "37e40e240ff24cf0c63937f1bc2a62d80f7787846dd277e5ef42bb43f76b700e",
+        "after": "cb461c55846b6f5a794b4475b97bc6a20cf711e543e5770fca0f7545ff6b54c6",
+        "previous_checked_at": "2026-11-30T10:27:14.771256+00:00",
+        "checked_at": "2026-12-07T10:43:30.056764+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:43:30.056764+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3719914/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L029": {
+    "detected_at": "2026-12-07T10:43:30.730978+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7052737/": {
+        "scope": "fulltext",
+        "before": "c6df5a040cfada37ab1f960b55f21c14e6bf92364d22b3a982098fd32651afd3",
+        "after": "9a98bd241fa773d99abb0336ad1d34d3e90789cb4e84eb43b9f858dd007043aa",
+        "previous_checked_at": "2026-11-30T10:27:15.011986+00:00",
+        "checked_at": "2026-12-07T10:43:30.730978+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:43:30.730978+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7052737/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L027": {
+    "detected_at": "2026-12-07T10:43:36.388602+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2277487/": {
+        "scope": "fulltext",
+        "before": "4e942b9df857c6dcb291f8d2c0f866cf1e6378749dc277148c0cf6ba825d0602",
+        "after": "af47603c0dd886cdb7d2bdafce040075abcaa5b0ae54ef2bd9acd23beceb4b99",
+        "previous_checked_at": "2026-11-30T10:27:15.626553+00:00",
+        "checked_at": "2026-12-07T10:43:36.388602+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:43:36.388602+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2277487/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L031": {
+    "detected_at": "2026-12-07T10:43:47.842603+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13185729/": {
+        "scope": "fulltext",
+        "before": "5de7c345b3dcd89756343b709a0b55c5b09ceb1f1dfa9d1de472cc52041090d5",
+        "after": "4d7850a4d0154aabdf6cf761e274bc08ec2fbe3907253c3939befae6c4312bec",
+        "previous_checked_at": "2026-11-23T09:49:58.605365+00:00",
+        "checked_at": "2026-12-07T10:43:47.842603+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:43:47.842603+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13185729/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L056": {
+    "detected_at": "2026-12-07T10:45:19.898012+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8899757/": {
+        "scope": "fulltext",
+        "before": "08f8e05ded5440ee2962d7324b8ca170ae3fb1d6f042bcad148aeda51aafeb66",
+        "after": "ec0cfd9c19079a373b9b4be1fc3a63e190546d96054e02988ff58ad63ac71655",
+        "previous_checked_at": "2026-11-09T08:10:26.758922+00:00",
+        "checked_at": "2026-12-07T10:45:19.898012+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:45:19.898012+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8899757/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L045": {
+    "detected_at": "2026-12-07T10:45:20.455652+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3163274/": {
+        "scope": "fulltext",
+        "before": "5c3e4d4bb59969f4630e68b3cd90cb990be8da6d8c63fb31d86cc5c57818dff6",
+        "after": "018e0162a485e63191e44da70002641d2dbaffa2bd533d0dc640d1c8f7e04293",
+        "previous_checked_at": "2026-11-09T08:10:27.339294+00:00",
+        "checked_at": "2026-12-07T10:45:20.455652+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:45:20.455652+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3163274/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L047": {
+    "detected_at": "2026-12-07T10:45:20.932782+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6120608/": {
+        "scope": "fulltext",
+        "before": "75769a41ebe1ba7fdfb7df41eb194a92f7d1fb1379613fc513e660f44c931818",
+        "after": "6674ba15b98647b7499958b34ccc35f93d275e56405fdee5b196a2eb5e115f31",
+        "previous_checked_at": "2026-11-09T08:10:28.003758+00:00",
+        "checked_at": "2026-12-07T10:45:20.932782+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:45:20.932782+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6120608/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L022": {
+    "detected_at": "2026-12-07T10:45:25.149862+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9218617/": {
+        "scope": "fulltext",
+        "before": "2dcf612bc98228ad3430e67ba1a2cc2556a64685265905847c65cdc6d755ec83",
+        "after": "84cf646aff5893c02e609b83b6864dd095351238d96799e4e93cf65456d0e235",
+        "previous_checked_at": "2026-11-23T09:50:10.133969+00:00",
+        "checked_at": "2026-12-07T10:45:25.149862+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:45:25.149862+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9218617/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L021": {
+    "detected_at": "2026-12-07T10:45:26.028842+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9970867/": {
+        "scope": "fulltext",
+        "before": "eea179e309cd59877f756bcf0a076f7cc0ecdd5fdfdc514ed3647052290c9a61",
+        "after": "41c5fdfd3b7a5b196f2bd98c846cbb65a4683b5d0c705c8af641532ca1319514",
+        "previous_checked_at": "2026-11-23T09:50:10.492065+00:00",
+        "checked_at": "2026-12-07T10:45:26.028842+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:45:26.028842+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9970867/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L024": {
+    "detected_at": "2026-12-07T10:45:30.481727+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/10663390/": {
+        "scope": "fulltext",
+        "before": "348f153de3528cd5e9220c15a4648beffbe2c6ae5cd02e599f182ae786e34bd4",
+        "after": "98271d67912ef1d6449f2533b9875945af6234cd69039000a0370bc7e997c1f3",
+        "previous_checked_at": "2026-11-09T08:10:56.454629+00:00",
+        "checked_at": "2026-12-07T10:45:30.481727+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:45:30.481727+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/10663390/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L057": {
+    "detected_at": "2026-12-07T10:45:31.597754+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8866082/": {
+        "scope": "fulltext",
+        "before": "a611f07a6e0d01b313b4736ba18bc9192a40dbbcd3e7db1c24b644590dbc6e90",
+        "after": "7b63c3086609c7775a4fb76d81644187c855013176dc020c3b9a05beb39427e0",
+        "previous_checked_at": "2026-11-09T08:10:57.557152+00:00",
+        "checked_at": "2026-12-07T10:45:31.597754+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:45:31.597754+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8866082/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L054": {
+    "detected_at": "2026-12-07T10:45:35.475478+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9366102/": {
+        "scope": "fulltext",
+        "before": "fab7b2b00483196acd3414d27ffbec9d7a8572b6c9bbde1e2cd96d03edf6c9c7",
+        "after": "702c99ae2233898a8f1321e1457602eb743e182422246141b2995b4c586b244d",
+        "previous_checked_at": "2026-11-23T09:51:30.435931+00:00",
+        "checked_at": "2026-12-07T10:45:35.475478+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:45:35.475478+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9366102/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L066": {
+    "detected_at": "2026-12-07T10:45:49.111780+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10017637/": {
+        "scope": "fulltext",
+        "before": "61296376f2b750443cb219271d9815d1a39b9288d3a7196c7a75303e294fab69",
+        "after": "b5956f3e8282dfab2defd3ff6c7eab910b6fea32a5bc139593e7de671b6ac8fe",
+        "previous_checked_at": "2026-11-23T09:51:42.077887+00:00",
+        "checked_at": "2026-12-07T10:45:49.111780+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:45:49.111780+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10017637/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L039": {
+    "detected_at": "2026-12-07T10:46:15.607951+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3549243/": {
+        "scope": "fulltext",
+        "before": "8de70d433878d085caddd343705f4ec1ce34ddca986e7613e29039a82a386912",
+        "after": "3e836508c5c8fa5b20300528dc9f8f6308eef05d99cb2f0ebdfef4d86c6328cc",
+        "previous_checked_at": "2026-11-23T09:51:44.197050+00:00",
+        "checked_at": "2026-12-07T10:46:15.607951+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:46:15.607951+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3549243/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "L040": {
+    "detected_at": "2026-12-07T10:46:41.090862+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303578/": {
+        "scope": "fulltext",
+        "before": "aab8c931f706fa87fee085d3b41a48f0ba42f96420c223421017e4e6c55fde97",
+        "after": "82a59cad1ec86c0dbe844a1b2f76488e3483d764237328a09b354724f0d707e0",
+        "previous_checked_at": "2026-11-23T09:51:45.117233+00:00",
+        "checked_at": "2026-12-07T10:46:41.090862+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:46:41.090862+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303578/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B051": {
+    "detected_at": "2026-12-07T10:46:53.727417+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10818783/": {
+        "scope": "main",
+        "before": "8301d83f839ee7440213bb4d297065000e8fd5ff01ed3c85cd572b95827343dd",
+        "after": "470f6f4469dc75c269e3089dcdfae3bffe2601487c8383436f487c2ac3ec8ad9",
+        "previous_checked_at": "2026-11-23T09:51:45.358307+00:00",
+        "checked_at": "2026-12-07T10:46:53.727417+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:46:53.727417+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10818783/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B025": {
+    "detected_at": "2026-12-07T10:47:39.334791+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800764/": {
+        "scope": "main",
+        "before": "df0f612478edbcb54d81010409d97f6a72da2d2c948a6b0f4441a1d112906a80",
+        "after": "33fbfb23996b8f13ee1d03fe462fefea855d2c07c701a116bdd4ceb34d6f5246",
+        "previous_checked_at": "2026-11-23T09:51:45.688366+00:00",
+        "checked_at": "2026-12-07T10:47:39.334791+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:47:39.334791+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800764/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B055": {
+    "detected_at": "2026-12-07T10:47:40.524058+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5900735/": {
+        "scope": "main",
+        "before": "8f507c13f45ae9b7c3de10695ff6e715df744812061414bb66378ec1aeee4058",
+        "after": "4af8c933b474dcea0854af781b4d8e1bddd150ae7ceddc51e8c7e82dedf2ec42",
+        "previous_checked_at": "2026-11-30T10:28:53.074909+00:00",
+        "checked_at": "2026-12-07T10:47:40.524058+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:47:40.524058+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5900735/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B053": {
+    "detected_at": "2026-12-07T10:48:46.970393+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4332770/": {
+        "scope": "main",
+        "before": "6bdee5e5602bbf8ffe946065e2813629896a2a56297dce820dac4041cde03c71",
+        "after": "19da2a57a1bd540911945a3b7c4c737099b15a561fdb00dfd7790ef909a75f2d",
+        "previous_checked_at": "2026-11-09T08:11:15.950728+00:00",
+        "checked_at": "2026-12-07T10:48:46.970393+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:48:46.970393+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4332770/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B010": {
+    "detected_at": "2026-12-07T10:48:47.661307+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10162495/": {
+        "scope": "main",
+        "before": "721891e5cab036f01f18e56f5a3febf3bef35248b2e7151ae2154c8aea028dd3",
+        "after": "337ad92ef675b1f739c8e507fe29171116599beccaa970bc8b6cdbd7fc8bd667",
+        "previous_checked_at": "2026-11-09T08:11:16.703208+00:00",
+        "checked_at": "2026-12-07T10:48:47.661307+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:48:47.661307+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10162495/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B011": {
+    "detected_at": "2026-12-07T10:49:33.353504+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10201064/": {
+        "scope": "main",
+        "before": "4a8c704ac4c7a4e3275736f8c4dfb7d138f1f9a3519c4873e31811731aaa9a79",
+        "after": "b1637b5a5d19e41499a15469ec2049e8c7dc7a581be9cf9ca5c9ecd7964caba6",
+        "previous_checked_at": "2026-11-09T08:11:17.258663+00:00",
+        "checked_at": "2026-12-07T10:49:33.353504+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:49:33.353504+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10201064/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B003": {
+    "detected_at": "2026-12-07T10:50:10.558991+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643471/": {
+        "scope": "main",
+        "before": "5389c9098b674c918ceb10fabf0afc2f8844460ef9a327b9ea4ed21f5b857588",
+        "after": "fb1a71d163b59667c6a76fb5b0094901e802ac4380521fc0467247f7f5c4639f",
+        "previous_checked_at": "2026-11-09T08:11:18.675194+00:00",
+        "checked_at": "2026-12-07T10:50:10.558991+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:50:10.558991+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643471/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B007": {
+    "detected_at": "2026-12-07T10:51:08.624841+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6174331/": {
+        "scope": "main",
+        "before": "c4f0665397c4b7f661e2dc9b4708df19b192ed0deb15085d94bbcc40a5505f50",
+        "after": "87f8a65b1359a9e71e530a1d15154f1776fe16e232956c4d8b894eac52ac54c0",
+        "previous_checked_at": "2026-11-23T09:51:49.481765+00:00",
+        "checked_at": "2026-12-07T10:51:08.624841+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:51:08.624841+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6174331/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B026": {
+    "detected_at": "2026-12-07T10:53:19.379252+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038818/": {
+        "scope": "main",
+        "before": "582b30ecb70c15e4133475b180f8612c7151aa3786aa9f8aa6b07188d6230036",
+        "after": "a07f5e4549800f9d587d637640ab166f40e19cab4c4bb76995d634a0613bf5a8",
+        "previous_checked_at": "2026-11-23T09:54:17.495537+00:00",
+        "checked_at": "2026-12-07T10:53:19.379252+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:53:19.379252+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038818/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B018": {
+    "detected_at": "2026-12-07T10:53:42.240908+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4527853/": {
+        "scope": "main",
+        "before": "df602e55b638d326f99f36dee42a8682829bc68f38694b240722ae77fa16e941",
+        "after": "e3ca0fe4870118925e79ab3f2b1d3ff3320ac3972ebea36d321b9cd71f5f6bed",
+        "previous_checked_at": "2026-11-02T08:02:10.635517+00:00",
+        "checked_at": "2026-12-07T10:53:42.240908+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:53:42.240908+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4527853/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B012": {
+    "detected_at": "2026-12-07T10:53:47.015547+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/": {
+        "scope": "main",
+        "before": "f16b009d16a727f5a97850ad18675379b6e19aca97f48411c45f6cd89d2687a7",
+        "after": "7878612370ed64ce47311916765e6d6da92674e5636884efbe08597d00372523",
+        "previous_checked_at": "2026-11-23T09:54:35.820798+00:00",
+        "checked_at": "2026-12-07T10:53:47.015547+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:53:47.015547+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B002": {
+    "detected_at": "2026-12-07T10:55:09.087316+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8190978/": {
+        "scope": "main",
+        "before": "ddcb131bac46a4f8f0635e1eedabb73a5112a8b7afb99d6c5cf60465c3de57d6",
+        "after": "86075e44b57f817f36105f83ed491be66acf31364517c51d03da2c2a59772c63",
+        "previous_checked_at": "2026-11-23T09:54:44.303625+00:00",
+        "checked_at": "2026-12-07T10:55:09.087316+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:55:09.087316+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8190978/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B050": {
+    "detected_at": "2026-12-07T10:57:00.303477+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10052492/": {
+        "scope": "main",
+        "before": "0599a5340205476c6927aab74391890b83f9d02290b46261b41590ef1b7a4ee7",
+        "after": "8beb912c99f1ce85874f623892ff6d15498702daf82ea73c9b2919f56a54589d",
+        "previous_checked_at": "2026-11-02T08:04:08.113066+00:00",
+        "checked_at": "2026-12-07T10:57:00.303477+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:57:00.303477+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10052492/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "B021": {
+    "detected_at": "2026-12-07T10:58:20.214664+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441919/": {
+        "scope": "fulltext",
+        "before": "478e4f299b60527d41a1c92f78b6729bf07b70a66758afb7ea692e080850fb2b",
+        "after": "d8d8190d8aa17170a1fa7000b848ef00a27c7e65ac8b567bdeda954dced72e1b",
+        "previous_checked_at": "2026-11-23T09:57:03.022097+00:00",
+        "checked_at": "2026-12-07T10:58:20.214664+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:58:20.214664+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441919/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P022": {
+    "detected_at": "2026-12-07T10:59:14.391916+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pubmed.ncbi.nlm.nih.gov/38182527/": {
+        "scope": "main",
+        "before": "b28d94c5597dc739e9fd1463a006b9077c6c77688b56e649b813e66d1e7c37f9",
+        "after": "0c77e732043a7e5c4eb5d4a0f7e254d476d340d5a4bc0f2f39723d9f94dd1b08",
+        "previous_checked_at": "2026-11-02T08:09:02.524094+00:00",
+        "checked_at": "2026-12-07T10:59:14.391916+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:59:14.391916+00:00",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38182527/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P024": {
+    "detected_at": "2026-12-07T10:59:14.825685+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pubmed.ncbi.nlm.nih.gov/28735806/": {
+        "scope": "main",
+        "before": "182ef2a5a5b66b208cf46b5d8b7e38c022fe26676dea9cfe5c3bac358fecd7b7",
+        "after": "34a0e98476eb0e595e0f229d783b517cce310e0a8d6a3edc90d5016f2aaba11d",
+        "previous_checked_at": "2026-11-02T08:09:02.942144+00:00",
+        "checked_at": "2026-12-07T10:59:14.825685+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:59:14.825685+00:00",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28735806/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P016": {
+    "detected_at": "2026-12-07T10:59:16.776498+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pubmed.ncbi.nlm.nih.gov/27692778/": {
+        "scope": "main",
+        "before": "bfe1ae919e3ba73c316bee83d70e00b1d236cf02712dd96c6afacb9663372720",
+        "after": "de157cf8732d893f130d238d381db8732bbc8efb9c0d2b257ff9a22c42cdb29d",
+        "previous_checked_at": "2026-11-02T08:09:05.407257+00:00",
+        "checked_at": "2026-12-07T10:59:16.776498+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:59:16.776498+00:00",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27692778/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P062": {
+    "detected_at": "2026-12-07T10:59:19.151569+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146889/": {
+        "scope": "fulltext",
+        "before": "98db639cea35d063bff428e90039c28b086684c357821a8dfb2871c5395db8e5",
+        "after": "25d65674f25a5d31b712035c2f7c5d6cda1e4eb99e77e8f193e1e2be7bdc4cfa",
+        "previous_checked_at": "2026-11-16T08:16:29.892461+00:00",
+        "checked_at": "2026-12-07T10:59:19.151569+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:59:19.151569+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146889/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P069": {
+    "detected_at": "2026-12-07T10:59:20.488281+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9850868/": {
+        "scope": "fulltext",
+        "before": "07c589cd20fc616e8f7836e7cf7979006e2374460c93fa776ad4dd60fa444fe2",
+        "after": "acdb8d6d78f51fc25f649d0280635200a6e1a1c44a9e7b5a2969de3d8be9d267",
+        "previous_checked_at": "2026-11-16T08:16:30.452667+00:00",
+        "checked_at": "2026-12-07T10:59:20.488281+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      },
+      "https://pubmed.ncbi.nlm.nih.gov/36687559/": {
+        "scope": "main",
+        "before": "018962631d1985877352e61ec7e2e54b18a56622e60bb2adee942146f840e09b",
+        "after": "fd7d860a03245e66ec8d44849be322b2c2192f052241862a4ffcd67ad5193acd",
+        "previous_checked_at": "2026-11-02T08:15:14.232956+00:00",
+        "checked_at": "2026-12-07T10:59:19.974316+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:59:19.974316+00:00",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/36687559/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P067": {
+    "detected_at": "2026-12-07T10:59:21.917007+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6899549/": {
+        "scope": "fulltext",
+        "before": "c6cdfd34451356a6c59bf226050a89fe386f4258bbd7f1276f03882f280d1af3",
+        "after": "0dbb76094286cba4c5858a891284a1479c4278b4284d8a1dada9dc595723b3bf",
+        "previous_checked_at": "2026-11-02T08:15:16.835329+00:00",
+        "checked_at": "2026-12-07T10:59:21.917007+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T10:59:21.917007+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6899549/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P021": {
+    "detected_at": "2026-12-07T11:00:03.969168+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11161250/": {
+        "scope": "fulltext",
+        "before": "e413d8f354c5a72ffb9988032918a1f14517b64098ad5c4e7abfda3491a2528f",
+        "after": "8e180cce144b613b310a54508dff5792d65a028bb49a121420368cdb5ea3ce50",
+        "previous_checked_at": "2026-11-16T08:16:30.743068+00:00",
+        "checked_at": "2026-12-07T11:00:03.969168+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T11:00:03.969168+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11161250/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P068": {
+    "detected_at": "2026-12-07T11:00:12.037065+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10389377/": {
+        "scope": "fulltext",
+        "before": "2a46232982e0e091c94e53886002d1ef4112f910998e91799f5a101ef074df35",
+        "after": "636f733d3600a09ef2d183f217744ad011a80aafad4650497049bfa94c51d5a7",
+        "previous_checked_at": "2026-11-16T08:16:31.146652+00:00",
+        "checked_at": "2026-12-07T11:00:12.037065+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T11:00:12.037065+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10389377/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P066": {
+    "detected_at": "2026-12-07T11:03:26.356916+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12500762/": {
+        "scope": "fulltext",
+        "before": "42eb73e83ff48ac2a76d2b1c63168af748bdf3e2f41c30b96be6131849769ed4",
+        "after": "335abc0ff700911bb49a812a52be92c1f09260c3a84faa56efab799f91875c30",
+        "previous_checked_at": "2026-11-16T08:16:57.460159+00:00",
+        "checked_at": "2026-12-07T11:03:26.356916+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T11:03:26.356916+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12500762/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P048": {
+    "detected_at": "2026-12-07T11:03:46.379752+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4741417/": {
+        "scope": "fulltext",
+        "before": "ff41c6a05e9e285dabde76f4b742052d8839ce28d7abe0336e62821efce96f5e",
+        "after": "937c14a03eef7cd6de7c3a38f6d4e45075426aaed0a77fda1fa6b857383a6176",
+        "previous_checked_at": "2026-11-16T08:16:59.119707+00:00",
+        "checked_at": "2026-12-07T11:03:46.379752+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T11:03:46.379752+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4741417/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P049": {
+    "detected_at": "2026-12-07T11:04:02.722872+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9508971/": {
+        "scope": "fulltext",
+        "before": "3d775dfbd03007bdccd68f00309938ac400aeb9de54ce0dfeef9396c17f5d475",
+        "after": "3c2376bec5e9b8d6e54e8a72844aae43f9344c68e6370b00a9bdc21dcadb5ad9",
+        "previous_checked_at": "2026-11-16T08:16:59.247315+00:00",
+        "checked_at": "2026-12-07T11:04:02.722872+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T11:04:02.722872+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9508971/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P039": {
+    "detected_at": "2026-12-07T11:07:20.990023+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8265386/": {
+        "scope": "fulltext",
+        "before": "61c2f91f9b1cc41e31cfd08e0c004e228b64d9d9fbc277aa072c5ac9fd9c307d",
+        "after": "11db53db10d91aef8497f1ef57d715722d68f187718dffe5c7313c7970085eda",
+        "previous_checked_at": "2026-11-16T08:17:14.284834+00:00",
+        "checked_at": "2026-12-07T11:07:20.990023+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T11:07:20.990023+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8265386/",
+    "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
+  },
+  "P003": {
+    "detected_at": "2026-12-07T11:07:25.200318+00:00",
+    "changes": {},
+    "page_changes": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10339208/": {
+        "scope": "fulltext",
+        "before": "055e991fab6cdad527c8a9bce889c1baa89618b0844534b30b33f95715ad8edb",
+        "after": "e565f1ef7eeb251d68b791666e67a8dbc7f6330d4b85757fce87db7c8176191a",
+        "previous_checked_at": "2026-11-16T08:17:14.509605+00:00",
+        "checked_at": "2026-12-07T11:07:25.200318+00:00",
+        "reason": "页面字节变化，可能排版/广告，科学内容待复核"
+      }
+    },
+    "last_detected_at": "2026-12-07T11:07:25.200318+00:00",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10339208/",
     "status": "页面字节变化，可能排版/广告，科学内容待复核；保留现有阅读笔记"
   }
 }

@@ -1,17 +1,128 @@
 {
   "domain_id": "hpb-surgery",
   "schema_version": 1,
-  "status": "running",
+  "status": "failed",
   "started_at": "2026-12-07T09:52:56.075180+00:00",
-  "finished_at": null,
+  "finished_at": "2026-12-07T11:08:16.489176+00:00",
   "event": "schedule",
   "run_id": "47794434733",
   "run_url": "https://github.com/Cindy151629/hpb-surgery-library/actions/runs/47794434733",
   "observed_scheduled_run": "2026-12-07T09:52:56.075180+00:00",
-  "steps": {},
-  "rollback": {
-    "status": "not_checked"
+  "steps": {
+    "authorization": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "started": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "start_saved": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "dependencies": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "node": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "recovery": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "update": {
+      "outcome": "failure",
+      "conclusion": "failure"
+    },
+    "tests": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "pages_config": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "upload": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "deployment": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "verification": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "pin": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "recovery_upload": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "rollback": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "rollback_check": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    }
   },
-  "last_errors": [],
-  "last_counts": {}
+  "rollback": {
+    "available": true,
+    "status": "ready",
+    "commit": "01f938b7f19ce61df324d1e7eefb8cb39a3c58fa",
+    "data_version": "hpb-12cb0672fabd4583"
+  },
+  "last_errors": [
+    {
+      "source": "Europe PMC:liver-resection",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:liver-hcc",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:biliary-chole",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:biliary-difficult",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:common-eras",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:extended-liver-transplant",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:extended-pediatric",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "Europe PMC:extended-intervention",
+      "reason": "request, parsing or pagination incomplete"
+    },
+    {
+      "source": "update",
+      "reason": "Workflow step failure"
+    }
+  ],
+  "last_counts": {
+    "added": 356,
+    "revised": 1946,
+    "existing": 32,
+    "duplicates": 7588,
+    "pending_total": 49357
+  }
 }
