@@ -1546,77 +1546,10 @@
     "2026-12-07T095304-247098+0000",
     "2026-12-14T154417-073564+0000"
   ],
-  "last_attempt_status": "failed",
-  "last_errors": [
-    {
-      "source": "Europe PMC:liver-resection",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:biliary-chole",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:biliary-difficult",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:biliary-stones",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:biliary-repair",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:pancreas-whipple",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:pancreas-distal",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:pancreas-anastomosis",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:common-quality",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:extended-liver-transplant",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:extended-pediatric",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:extended-intervention",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:extended-trauma",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "Europe PMC:pancreas-approach",
-      "reason": "request, parsing or pagination incomplete"
-    },
-    {
-      "source": "update",
-      "reason": "Workflow step failure"
-    }
-  ],
-  "last_attempt": "2026-12-14T15:44:06.691585+00:00",
-  "last_counts": {
-    "added": 385,
-    "revised": 1193,
-    "existing": 30,
-    "duplicates": 11484,
-    "pending_total": 49742
-  },
+  "last_attempt_status": "running",
+  "last_errors": [],
+  "last_attempt": "2026-12-21T07:19:11.020594+00:00",
+  "last_counts": {},
   "last_run_id": "2026-12-14T154417-073564+0000",
   "last_partial_search": "2026-12-14T16:31:05.722302+00:00",
   "initial_link_sweep_evidence": {
